@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 26 de novembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 2 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa. Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -9,14 +9,15 @@ Esta política descreve como o **Bufunfa** trata as informações de quem o usa.
 - **O app funciona sem cadastro.** É um conjunto de arquivos estáticos executados no seu navegador.
 - **Os dados financeiros ficam no seu aparelho**, no armazenamento local do navegador. O autor não recebe, não vê e não guarda esses dados.
 - **A conta é opcional.** Quem cria uma conta para sincronizar entre aparelhos envia ao servidor (Supabase) apenas o **e-mail**, a **senha da conta** (para o login) e o **backup criptografado no próprio aparelho**. A senha de criptografia nunca sai do aparelho, e nem o autor nem o Supabase conseguem ler o backup. Entrar com o Google também é opcional: nesse caso, o Google informa apenas o nome e o e-mail da conta Google.
-- **Não há cookies, ferramentas de análise (analytics), anúncios nem rastreamento.**
+- **O Premium é opcional e o pagamento é processado pelo Mercado Pago.** O Bufunfa não recebe nem guarda dados de cartão; guarda apenas o plano, a situação, a validade e os números do pagamento e da assinatura.
+- **O app não usa cookies, ferramentas de análise (analytics), anúncios nem rastreamento.** O formulário de cartão e a página de pagamento do Mercado Pago, abertos só quando você assina, seguem as regras do Mercado Pago.
 - Alguns recursos **consultam serviços públicos na internet** (cotações e taxas) ou **enviam uma mensagem quando você usa o formulário de feedback**. Esses envios estão descritos abaixo.
 
 ## Onde os dados ficam
 
 | Armazenamento do navegador | O que guarda |
 |---|---|
-| `localStorage` | Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com conta, guarda também o e-mail, os tokens de acesso da sessão e a versão e a data da última sincronização. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las. |
+| `localStorage` | Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com conta, guarda também o e-mail, os tokens de acesso da sessão e a versão e a data da última sincronização. Com o Premium, guarda uma cópia do plano, da situação e da validade, apenas para exibir na tela. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las. |
 | `sessionStorage` | Apenas a posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização. |
 | `IndexedDB` | A referência da pasta escolhida para o backup automático e, se você tiver conta e marcar "Lembrar neste aparelho", a chave de criptografia da sincronização, guardada de forma que não pode ser copiada para fora do navegador. Não guarda valores financeiros. |
 | Cache do service worker | Os arquivos do próprio app (para funcionar sem internet), inclusive as fontes, e, se você ativar os lembretes, uma lista com o nome, o valor e a data das contas que vencem nos próximos dias, usada para mostrar as notificações no próprio aparelho. |
@@ -32,6 +33,7 @@ Esses dados ficam **no navegador e no endereço em que o app foi aberto**. Sem c
 | Investimento com "Endpoint REST" | O endereço que você mesmo configurar | Um pedido ao endereço informado, feito pelo seu navegador. |
 | Criar conta, entrar, sincronizar e apagar a conta (opcional) | Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`), conforme a [política de privacidade do Supabase](https://supabase.com/privacy) | O e-mail e a senha da conta (no cadastro e no login) e o backup **criptografado no aparelho** antes do envio, com os dados técnicos necessários para abri-lo (vetor de inicialização, sal e número da versão). O Supabase registra a data de cada envio. |
 | Entrar com Google (opcional) | Google, conforme a [política de privacidade do Google](https://policies.google.com/privacy), e Supabase | O Google confirma sua identidade e informa ao Supabase o e-mail e o nome da conta Google. A senha da conta Google não passa pelo app. A senha de criptografia continua sendo pedida e nunca sai do aparelho. |
+| Assinar o Premium (opcional) | Mercado Pago, conforme a [política de privacidade do Mercado Pago](https://www.mercadopago.com.br/privacidade), e Supabase | Para criar o pagamento, o Bufunfa informa ao Mercado Pago o plano, o valor e o e-mail da conta. Os dados do cartão são digitados no formulário do próprio Mercado Pago (plano mensal, dentro do app) ou na página do Mercado Pago (planos anual e vitalício, com Pix ou cartão) e **não passam pelo Bufunfa**. Ao abrir o formulário do cartão, o app carrega o script do Mercado Pago (`sdk.mercadopago.com`), que pode coletar dados técnicos do aparelho para prevenção de fraude. O Mercado Pago avisa o servidor do Bufunfa (Supabase) quando o pagamento muda de situação, e o servidor guarda o plano, a situação, a validade, o valor e os números do pagamento e da assinatura. |
 | Enviar feedback | Web3Forms, que repassa ao autor por e-mail | O tipo da mensagem, o texto escrito, a versão do app e se o envio foi feito pelo celular ou pelo computador. Nome e e-mail não são pedidos. |
 
 Nenhum desses envios inclui suas despesas, receitas, saldos, metas ou investimentos em forma legível. Na sincronização, eles só saem do aparelho criptografados.
@@ -50,7 +52,14 @@ Nenhum desses envios inclui suas despesas, receitas, saldos, metas ou investimen
 - **Esqueceu a senha de criptografia, perde o backup da nuvem; os dados do aparelho continuam.** A chave de recuperação, exibida no app, permite abrir o backup sem a senha. Guarde-a fora do aparelho.
 - **Conflitos:** quando o aparelho e a nuvem foram alterados separadamente, o app pergunta qual versão manter e baixa antes um arquivo de segurança da versão descartada. Esse arquivo não é criptografado.
 - **Sair:** encerra a sessão neste aparelho. Os dados do aparelho continuam.
-- **Apagar a conta:** o botão "Apagar minha conta e meus dados da nuvem" apaga a conta e o backup do servidor. Os dados do aparelho continuam.
+- **Apagar a conta:** o botão "Apagar minha conta e meus dados da nuvem" apaga a conta, o backup e o registro do Premium do servidor. Se houver assinatura mensal ativa, ela é cancelada antes. Os registros de pagamentos (plano, situação e valor) continuam no servidor sem ligação com a conta, para controle financeiro, e o Mercado Pago mantém os dele conforme a política dele. Os dados do aparelho continuam.
+
+## Premium (opcional)
+
+- **Quem processa o pagamento:** o Mercado Pago. O Bufunfa não recebe, não vê e não guarda número de cartão, código de segurança ou dados bancários.
+- **O que o servidor do Bufunfa guarda:** o plano (mensal, anual ou vitalício), a situação (ativo, pendente, recusado ou cancelado), a data de validade e os números do pagamento e da assinatura no Mercado Pago. Cada pessoa só lê o próprio registro; só o servidor grava.
+- **Confirmação:** o Premium só é ativado depois que o servidor confere o pagamento diretamente na API do Mercado Pago.
+- As regras de cobrança, renovação e cancelamento estão nos [termos de uso](../terms/).
 
 ## Notificações
 

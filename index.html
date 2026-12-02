@@ -6,10 +6,10 @@
 <!-- Landing da v3. Visual: _projeto/referencias/landing-referencia.html (aprovada em 27/11/2026). Sem o JS e o CSS do app. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <!-- Quem já usa o app (dados, sessão, tutorial visto ou app instalado) vai direto para app/, antes de pintar -->
-<script src="landing.js?v=18.69"></script>
-<script src="transicao.js?v=18.69"></script>
-<script src="rendimento.js?v=18.69" defer></script>
-<script src="elastico.js?v=18.69" defer></script>
+<script src="landing.js?v=18.72"></script>
+<script src="transicao.js?v=18.72"></script>
+<script src="rendimento.js?v=18.72" defer></script>
+<script src="elastico.js?v=18.72" defer></script>
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Bufunfa: planilha de gastos automática e grátis</title>
     <!-- v17.7: SEO e pré-visualização de links -->
@@ -277,7 +277,7 @@ section[id]{scroll-margin-top:102px}
 .l-pxb.l-espera tr[style]{opacity:1}
 .l-pxb.l-feito .l-monta,.l-pxb.l-feito tr[style]{transition:opacity .5s var(--curva-entrada),transform .5s var(--curva-entrada);transition-delay:calc(var(--i) * 160ms)}
 .l-pxb.l-feito tr[style]{opacity:.15;transform:translateX(14px)}
-@media (max-width:860px){.l-pxb{grid-template-columns:1fr;justify-items:stretch;gap:12px}.l-seta{justify-self:center;width:40px;height:40px;rotate:90deg}.l-planilha{overflow-x:auto;font-size:12px}.l-planilha td,.l-planilha th{padding:5px 6px}.l-tela{padding:16px}.l-tela-item{padding:9px 12px;margin-top:7px;font-size:13px}.l-pxb-fixo{padding-top:84px}.l-pxb-fixo .l-h2-como{font-size:28px!important}.l-pxb-fixo>div:first-child{margin-bottom:18px!important}}
+@media (max-width:860px){.l-pxb{grid-template-columns:1fr;justify-items:stretch;gap:12px}.l-seta{justify-self:center;width:40px;height:40px;rotate:90deg}.l-planilha{overflow-x:auto;font-size:12px}.l-planilha td,.l-planilha th{padding:5px 6px}.l-tela{padding:16px}.l-tela-item{padding:9px 12px;margin-top:7px;font-size:13px}.l-pxb-fixo .l-h2-como{font-size:28px!important}.l-pxb-fixo>div:first-child{margin-bottom:18px!important}}
 /* FAQ em sanfona */
 :root{interpolate-size:allow-keywords}
 .l-faq details{border-bottom:1px solid rgba(255,255,255,.1)}
@@ -394,9 +394,10 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 @keyframes m-pisca{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @keyframes m-acena-e{0%,100%{transform:rotate(118deg)}50%{transform:rotate(138deg)}}
 @keyframes m-acena-d{0%,100%{transform:rotate(-118deg)}50%{transform:rotate(-138deg)}}
-/* v18.65: um só ritmo vertical entre seções (antes de 16 a 72 px, com vãos desiguais) */
-#recursos,#privacidade,.l-bento,#simulador,#como,#perguntas,#escolha{padding-top:40px!important;padding-bottom:40px!important}
-@media (max-width:760px){#recursos,#privacidade,.l-bento,#simulador,#como,#perguntas,#escolha{padding-top:32px!important;padding-bottom:32px!important}}
+/* v18.70: uma escala só entre seções: 64 px no PC e 48 no celular (metade em cima, metade embaixo de cada seção) */
+:root{--secao:32px}
+@media (max-width:760px){:root{--secao:24px}}
+#recursos,#privacidade,.l-bento,#simulador,#como,#perguntas,#escolha,.l-pxb-fixo{padding-top:var(--secao)!important;padding-bottom:var(--secao)!important}
 /* v18.65: rodapé centralizado no celular */
 @media (max-width:760px){.l-rodape{flex-direction:column;justify-content:center!important;text-align:center}.l-rodape-links{justify-content:center}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[style*="animation:varre"],.l-selo-novo>span{display:none}.l-plano{transform:none!important}html{scroll-behavior:auto}.l-topo{transition:none}}
@@ -448,8 +449,8 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 </header>
 
 <main>
-<section style="max-width:1200px;margin:0 auto;padding:40px 32px 48px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<div style="flex:1 1 500px;min-width:0">
+<section style="max-width:1200px;margin:0 auto;padding:40px 32px var(--secao);display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:1 1 440px;min-width:0">
 <a class="l-selo" href="#privacidade"><span class="l-selo-dentro"><span class="l-selo-novo">Novo<span aria-hidden="true"></span></span><span>Sincronização na nuvem com criptografia</span><svg class="l-selo-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a>
 <h1 class="l-h1" style="margin:22px 0 0;font-size:80px;line-height:1;font-weight:600;letter-spacing:-.035em">Seu dinheiro<br><span class="serif ouro l-h1-serif" style="font-size:96px">em ordem.</span></h1>
 <p style="margin:22px 0 0;font-size:20px;line-height:1.55;color:#B5B1A8;max-width:520px">Despesas, cartões, metas e investimentos num só lugar. Grátis, funciona sem internet e os seus dados ficam com você.</p>
@@ -912,7 +913,7 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 <div class="l-gigante" aria-hidden="true">Bufunfa</div>
 <div class="l-rodape" style="max-width:1200px;margin:0 auto;padding:24px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:14px;color:#8a867e">
 <span>Bufunfa · Controle financeiro grátis e offline</span>
-<span class="l-rodape-links" style="display:flex;flex-wrap:wrap;gap:8px 24px"><a href="about/" style="color:#8a867e;text-decoration:none">Sobre</a><a href="docs/" style="color:#8a867e;text-decoration:none">Documentação</a><a href="privacy/" style="color:#8a867e;text-decoration:none">Privacidade</a><a href="contact/" style="color:#8a867e;text-decoration:none">Contato</a></span>
+<span class="l-rodape-links" style="display:flex;flex-wrap:wrap;gap:8px 24px"><a href="about/" style="color:#8a867e;text-decoration:none">Sobre</a><a href="docs/" style="color:#8a867e;text-decoration:none">Documentação</a><a href="privacy/" style="color:#8a867e;text-decoration:none">Privacidade</a><a href="terms/" style="color:#8a867e;text-decoration:none">Termos</a><a href="contact/" style="color:#8a867e;text-decoration:none">Contato</a></span>
 </div>
 </footer>
 </div>

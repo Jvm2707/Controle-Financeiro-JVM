@@ -53,7 +53,7 @@ Para evitar confusão: o projeto **não oferece API própria, SDK, CLI, servidor
 ├── contact/                Contato (index.html e index.md)
 ├── privacy/                Política de privacidade (index.html e index.md)
 ├── docs/                   Esta documentação (index.html e index.md)
-└── assets/                 Imagens, ícones, fundos, fontes e o estilo das páginas institucionais
+└── assets/                 Imagens, fundos, fontes, o estilo das páginas institucionais e icones.svg (todos os ícones do app, usados com <use>)
 ```
 
 Na publicação, o JavaScript e o CSS do app vão minificados. A versão legível fica com o autor. Os arquivos `index.md` têm o mesmo conteúdo das páginas HTML correspondentes.

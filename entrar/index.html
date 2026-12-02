@@ -15,10 +15,10 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#050507">
 <link rel="preload" href="assets/fontes/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="conta.css?v=18.73">
+<link rel="stylesheet" href="conta.css?v=18.74">
 <!-- v18.62: o primeiro quadro (e a foto da transição) só sai depois que o nuvem.js preenche o cartão: defer roda com o documento lido, blocking=render segura a pintura (rel=expect não é suportado) -->
-<script src="Controlefinanceiro-nuvem.js?v=18.73" defer blocking="render"></script>
-<script src="transicao.js?v=18.73"></script>
+<script src="Controlefinanceiro-nuvem.js?v=18.74" defer blocking="render"></script>
+<script src="transicao.js?v=18.74"></script>
 </head>
 <body data-conta-pagina="entrar">
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
@@ -40,8 +40,15 @@
 <a class="conta-marca" href="./"><img src="assets/icones/icone-192.png" alt="" width="42" height="42">Bufunfa</a>
 </header>
 <main class="conta-meio">
+<section class="conta-lado" aria-label="Sobre a conta">
+<a class="conta-lado-marca" href="./"><img src="assets/icones/icone-192.png" alt="" width="56" height="56">Bufunfa</a>
+<p class="conta-frase">Seu controle financeiro no celular e no computador.</p>
+<p class="conta-apoio">O app é grátis e funciona sem conta. Com a conta, os dados ficam iguais nos aparelhos, com criptografia de ponta a ponta.</p>
+</section>
+<div class="conta-coluna">
 <div id="conta-cartao" class="conta-cartao"></div>
 <p class="conta-abaixo" hidden><a href="app/">Continuar sem conta</a><span>Os dados ficam só neste aparelho. Dá para criar a conta depois.</span></p>
+</div>
 
 </main>
 </div>

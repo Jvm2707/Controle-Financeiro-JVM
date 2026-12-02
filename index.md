@@ -35,12 +35,12 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 ## Como os dados são armazenados
 
-Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização**. Com conta, o servidor (Supabase) recebe apenas o e-mail e o backup criptografado no próprio aparelho com uma senha de criptografia que nunca é enviada. Detalhes na [política de privacidade](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/).
+Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização**. Com conta, o servidor (Supabase) recebe apenas o e-mail e o backup criptografado no próprio aparelho com uma chave gerada no aparelho que nunca é enviada (a sincronização faz parte do Premium, com 7 dias grátis). Detalhes na [política de privacidade](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/).
 
 ## Limitações
 
 - A sincronização entre aparelhos exige conta e é feita pelo backup inteiro: em caso de alteração nos dois lados, o app pergunta qual versão manter.
-- Quem esquecer a senha de criptografia e não tiver a chave de recuperação perde o backup da nuvem; os dados do aparelho continuam.
+- Sem a chave de recuperação, o backup da nuvem não abre num aparelho novo; os dados do aparelho continuam.
 - Os dados no aparelho e o arquivo de backup JSON não são criptografados; só o backup enviado à nuvem é.
 - Limpar os dados do navegador apaga os dados do app.
 - Cotações dependem de serviços públicos de terceiros e podem falhar.

@@ -21,7 +21,7 @@ Para evitar confusão: o projeto **não oferece API própria, SDK, CLI, servidor
 | Backup automático | File System Access API, com a pasta escolhida guardada no IndexedDB |
 | Lembretes | Notifications API e Periodic Background Sync, quando o navegador permite |
 | Dados externos | APIs públicas de cotações: Banco Central do Brasil (SGS), AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi e Yahoo Finance |
-| Conta e sincronização (opcional) | Supabase (Auth e tabela `backups` com RLS), chamado pela API REST com `fetch`, sem SDK; Premium opcional pelo Mercado Pago (Checkout Pro e assinaturas), com a Edge Function `pagamento` conferindo o webhook (`x-signature`) e gravando a tabela `premium` (o app só lê o próprio registro); criptografia com Web Crypto (PBKDF2 + AES-GCM) e compactação com `CompressionStream` |
+| Conta e sincronização (opcional) | Supabase (Auth e tabela `backups` com RLS), chamado pela API REST com `fetch`, sem SDK; Premium opcional pelo Mercado Pago (Checkout Pro e assinaturas), com a Edge Function `pagamento` conferindo o webhook (`x-signature`) e gravando a tabela `premium` (o app só lê o próprio registro); criptografia com Web Crypto (AES-GCM com chave aleatória gerada no aparelho) e compactação com `CompressionStream` |
 | Feedback | Web3Forms (envio da mensagem por e-mail ao autor) |
 | Fontes | Geist, Geist Mono, Instrument Serif e Space Grotesk (licença OFL), hospedadas no próprio site em `assets/fontes/` |
 | Hospedagem | GitHub Pages, como site estático |
@@ -111,8 +111,8 @@ O arquivo de backup não é criptografado.
 ## Conta e sincronização (opcional)
 
 - **O que vai para o servidor:** o e-mail e a senha da conta (Supabase Auth, com confirmação por e-mail) e uma linha na tabela `backups` com `dados_cifrados`, `iv`, `sal` e `versao`. Cada pessoa só lê e altera a própria linha (Row Level Security).
-- **Entrar com Google (opcional):** pelo OAuth do Supabase (`/auth/v1/authorize?provider=google`). O botão só aparece quando o provedor está ativo no painel (`/auth/v1/settings`). A senha de criptografia continua obrigatória.
-- **Criptografia:** o mesmo JSON do backup é compactado (gzip) e criptografado no aparelho com AES-GCM de 256 bits e um vetor de inicialização novo a cada envio. A chave vem de PBKDF2 com SHA-256, 600 mil iterações e sal aleatório de 16 bytes, a partir da senha de criptografia, que é diferente da senha da conta e nunca é enviada. A chave de recuperação é a própria chave em Base64.
+- **Entrar com Google (opcional):** pelo OAuth do Supabase (`/auth/v1/authorize?provider=google`). O botão só aparece quando o provedor está ativo no painel (`/auth/v1/settings`). A chave de recuperação continua necessária num aparelho novo.
+- **Criptografia:** o mesmo JSON do backup é compactado (gzip) e criptografado no aparelho com AES-GCM de 256 bits e um vetor de inicialização novo a cada envio. Desde a v3, a chave é gerada aleatoriamente no aparelho (`generateKey`), guardada no IndexedDB sem poder ser exportada e mostrada uma vez como chave de recuperação (a própria chave em Base64); a coluna `sal` recebe o marcador `chave-aleatoria`. Contas antigas, com chave derivada da senha de criptografia (PBKDF2), são recriptografadas com uma chave nova quando a senha é digitada uma última vez. A sincronização exige Premium (teste grátis de 7 dias pela ação `teste` da função `pagamento`).
 - **Limite:** o backup criptografado precisa caber em 5 MB; acima disso, o app avisa e não envia.
 - **Quando sincroniza:** ao entrar, quando a internet volta, ao voltar para a aba e 5 segundos depois de uma alteração nos dados. Só a aba visível envia.
 - **Conflitos:** o envio só é aceito se a nuvem ainda estiver na versão conhecida pelo aparelho. Se os dois lados mudaram, o app pergunta qual manter e baixa antes um arquivo de segurança da versão descartada (`backup-financeiro-AAAA-MM-DD-antes-da-nuvem.json` ou `-antes-do-aparelho.json`).

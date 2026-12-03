@@ -72,7 +72,7 @@
 <ul>
 <li><strong>O app funciona sem cadastro.</strong> É um conjunto de arquivos estáticos executados no seu navegador.</li>
 <li><strong>Os dados financeiros ficam no seu aparelho</strong>, no armazenamento local do navegador. O autor não recebe, não vê e não guarda esses dados.</li>
-<li><strong>A conta é opcional.</strong> Quem cria uma conta para sincronizar entre aparelhos envia ao servidor (Supabase) apenas o <strong>e-mail</strong>, a <strong>senha da conta</strong> (para o login) e o <strong>backup criptografado no próprio aparelho</strong>. A chave de recuperação, gerada no aparelho, nunca é enviada, e nem o autor nem o Supabase conseguem ler o backup. Entrar com o Google também é opcional: nesse caso, o Google informa apenas o nome e o e-mail da conta Google. Se você preencher em Editar perfil, a conta guarda também o nome de exibição, como o Bufunfa te chama e o acabamento do cartão Bufunfa.</li>
+<li><strong>A conta é opcional.</strong> Quem cria uma conta para sincronizar entre aparelhos envia ao servidor (Supabase) apenas o <strong>e-mail</strong> e o <strong>backup criptografado no próprio aparelho</strong>. Não há senha: o login é por um <strong>código de 6 dígitos enviado ao e-mail</strong> (ou pelo link do mesmo e-mail). A chave dos dados, gerada no aparelho, nunca é enviada em claro, e nem o autor nem o Supabase conseguem ler o backup. Entrar com o Google também é opcional: nesse caso, o Google informa apenas o nome e o e-mail da conta Google. Se você preencher em Editar perfil, a conta guarda também o nome de exibição, como o Bufunfa te chama e o acabamento do cartão Bufunfa.</li>
 <li><strong>O Premium é opcional e o pagamento é processado pelo Mercado Pago.</strong> O Bufunfa não pede CPF e não recebe nem guarda dados de cartão; quem pede o CPF, quando exige, é o Mercado Pago. O Bufunfa guarda apenas o plano, a situação, a validade, o valor, a data e os números do pagamento e da assinatura.</li>
 <li><strong>O app não usa cookies, ferramentas de análise (analytics), anúncios nem rastreamento.</strong> O formulário de cartão e a página de pagamento do Mercado Pago, abertos só quando você assina, seguem as regras do Mercado Pago.</li>
 <li>Alguns recursos <strong>consultam serviços públicos na internet</strong> (cotações e taxas) ou <strong>enviam uma mensagem quando você usa o formulário de feedback</strong>. Esses envios estão descritos abaixo.</li>
@@ -133,12 +133,12 @@
 <tr>
 <td>Criar conta, entrar, sincronizar e apagar a conta (opcional)</td>
 <td>Supabase (<code>qlstbdvlofczlgkjeqbe.supabase.co</code>), conforme a <a href="https://supabase.com/privacy">política de privacidade do Supabase</a></td>
-<td>O e-mail e a senha da conta (no cadastro e no login), o nome de exibição, o apelido e o acabamento do cartão (se você preencher em Editar perfil) e o backup <strong>criptografado no aparelho</strong> antes do envio, com os dados técnicos necessários para abri-lo (vetor de inicialização, o tipo da chave e o número da versão). A chave não é enviada. O Supabase registra a data de cada envio.</td>
+<td>O e-mail da conta (o Supabase envia a ele o código de login), o nome de exibição, o apelido e o acabamento do cartão (se você preencher em Editar perfil) e o backup <strong>criptografado no aparelho</strong> antes do envio, com os dados técnicos necessários para abri-lo (vetor de inicialização, o tipo da chave e o número da versão). A chave não é enviada em claro. O Supabase registra a data de cada envio. Para abrir os dados num aparelho novo: o pedido de aprovação (nome do aparelho, como "Chrome no Windows", e uma chave pública temporária), apagado depois de usado, recusado ou vencido em 10 minutos. Para o código de emergência: um verificador derivado do código, guardado só como HMAC com um segredo do servidor, e uma cópia da chave cifrada com o próprio código. Em "Perdi o acesso ao meu e-mail", as tentativas guardam só um HMAC do e-mail e do IP, por até 1 dia, para limitar tentativas.</td>
 </tr>
 <tr>
 <td>Entrar com Google (opcional)</td>
 <td>Google, conforme a <a href="https://policies.google.com/privacy">política de privacidade do Google</a>, e Supabase</td>
-<td>O Google confirma sua identidade e informa ao Supabase o e-mail e o nome da conta Google. A senha da conta Google não passa pelo app. A chave de recuperação continua sendo necessária para abrir o backup num aparelho novo e nunca sai do aparelho.</td>
+<td>O Google confirma sua identidade e informa ao Supabase o e-mail e o nome da conta Google. A senha da conta Google não passa pelo app. Num aparelho novo, os dados abrem pela aprovação no outro aparelho ou pelo código de emergência.</td>
 </tr>
 <tr>
 <td>Assinar o Premium (opcional)</td>
@@ -162,10 +162,12 @@
 </ul>
 <h2 id="conta-e-sincronizacao-opcional">Conta e sincronização (opcional)</h2>
 <ul>
-<li><strong>Criptografia de ponta a ponta:</strong> o backup é compactado e criptografado no aparelho com AES-GCM de 256 bits. A chave é gerada aleatoriamente no próprio aparelho, fica guardada nele e é mostrada <strong>uma única vez</strong> como <strong>chave de recuperação</strong>, para você copiar ou baixar em arquivo. Ela é diferente da senha da conta e nunca é enviada.</li>
-<li><strong>Quem consegue ler:</strong> apenas quem tem a chave de recuperação. O autor do app e o Supabase guardam só o texto criptografado.</li>
-<li><strong>Aparelho novo:</strong> o app pede a chave de recuperação uma vez. <strong>Sem ela, o backup da nuvem não pode ser aberto; os dados do aparelho continuam.</strong> Guarde-a fora do aparelho.</li>
-<li><strong>Contas criadas antes da versão 3.0:</strong> quem usava uma senha de criptografia digita essa senha uma última vez; o app recriptografa o backup com uma chave nova no aparelho e mostra a chave de recuperação.</li>
+<li><strong>Criptografia de ponta a ponta:</strong> o backup é compactado e criptografado no aparelho com AES-GCM de 256 bits. A chave é gerada aleatoriamente no próprio aparelho, fica guardada nele e nunca é enviada em claro. O código do e-mail só prova quem você é: ele não abre os dados.</li>
+<li><strong>Aprovação entre aparelhos:</strong> o aparelho novo mostra um código de 4 dígitos; no aparelho que já tem os dados, você confere o código e toca em Aprovar. A chave viaja <strong>cifrada</strong> entre os dois (ECDH P-256 + HKDF + AES-GCM) e só o aparelho novo consegue abri-la. Nada é aprovado sem o seu toque.</li>
+<li><strong>Código de emergência:</strong> 20 caracteres, mostrado <strong>uma única vez</strong> ao ativar a sincronização, para você copiar ou baixar em arquivo. Ele entra na conta sem o e-mail e abre seus dados se você perder todos os aparelhos. O código <strong>não é guardado</strong>: o servidor guarda só um verificador que não o revela e uma cópia da chave cifrada com ele. Gerar um código novo invalida o anterior.</li>
+<li><strong>Quem consegue ler:</strong> apenas os seus aparelhos e quem tem o código de emergência. O autor do app e o Supabase guardam só o texto criptografado.</li>
+<li><strong>Se você perder todos os aparelhos e o código de emergência, os dados da nuvem não podem ser recuperados, nem por nós. Os dados de cada aparelho continuam nele.</strong></li>
+<li><strong>Contas criadas antes da versão 3.0:</strong> quem usava uma senha de criptografia digita essa senha uma última vez; o app recriptografa o backup com uma chave nova no aparelho e cria o código de emergência.</li>
 <li><strong>Sincronização:</strong> faz parte do Premium. Sem Premium, o backup em arquivo continua disponível de graça.</li>
 <li><strong>Baixar meus dados:</strong> em Conta, gera na hora um arquivo com tudo o que o servidor tem sobre você (dados da conta, registro do Premium, pagamentos e backups criptografados) e os dados deste aparelho.</li>
 <li><strong>Conflitos:</strong> quando o aparelho e a nuvem foram alterados separadamente, o app pergunta qual versão manter e baixa antes um arquivo de segurança da versão descartada. Esse arquivo não é criptografado.</li>
@@ -195,7 +197,7 @@
 <ul>
 <li><strong>Os dados guardados no aparelho não são criptografados</strong> (a criptografia vale para o backup enviado à nuvem). Qualquer pessoa com acesso ao seu aparelho e ao seu navegador consegue ver os dados. Use o bloqueio do próprio aparelho.</li>
 <li>Os dados podem ser perdidos se você limpar o navegador, trocar de aparelho sem backup ou se o navegador remover dados do site por falta de espaço. <strong>Fazer backups é responsabilidade de quem usa.</strong></li>
-<li>O app não tem como recuperar dados apagados nem abrir o backup da nuvem sem a chave de recuperação, porque o autor não tem cópia legível deles.</li>
+<li>O app não tem como recuperar dados apagados nem abrir o backup da nuvem sem um aparelho seu ou o código de emergência, porque o autor não tem cópia legível deles.</li>
 <li>Cotações dependem de serviços de terceiros e podem estar indisponíveis ou atrasadas. Simulações e comparações de taxas são estimativas e não constituem recomendação de investimento.</li>
 </ul>
 <h2 id="alteracoes-nesta-politica">Alterações nesta política</h2>

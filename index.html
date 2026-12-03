@@ -6,10 +6,10 @@
 <!-- Landing da v3. Visual: _projeto/referencias/landing-referencia.html (aprovada em 27/11/2026). Sem o JS e o CSS do app. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <!-- Quem já usa o app (dados, sessão, tutorial visto ou app instalado) vai direto para app/, antes de pintar -->
-<script src="landing.js?v=18.78"></script>
-<script src="transicao.js?v=18.78"></script>
-<script src="rendimento.js?v=18.78" defer></script>
-<script src="elastico.js?v=18.78" defer></script>
+<script src="landing.js?v=18.79"></script>
+<script src="transicao.js?v=18.79"></script>
+<script src="rendimento.js?v=18.79" defer></script>
+<script src="elastico.js?v=18.79" defer></script>
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Bufunfa: planilha de gastos automática e grátis</title>
     <!-- v17.7: SEO e pré-visualização de links -->
@@ -143,7 +143,7 @@
    "name": "Como funciona a criptografia?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "A senha de criptografia gera a chave no seu aparelho (PBKDF2 com 600 mil iterações) e os dados são cifrados com AES-GCM antes de sair dele. Sem essa senha ou a chave de recuperação, ninguém abre o backup, nem nós."
+    "text": "A chave é gerada no seu aparelho e os dados são cifrados com AES-GCM antes de sair dele. Um aparelho novo recebe a chave cifrada quando você aprova no outro aparelho, ou a abre com o código de emergência. Sem um aparelho seu ou esse código, ninguém abre o backup, nem nós."
    }
   }
  ]
@@ -649,7 +649,7 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 </div>
 <div style="flex:1 1 480px;min-width:0">
 <h2 class="l-h2-priv" style="margin:0;font-size:50px;font-weight:600;letter-spacing:-.02em;line-height:1.08">Nem nós conseguimos <span class="serif ouro">ler seus dados.</span></h2>
-<p style="margin:16px 0 0;max-width:640px;color:#B5B1A8;font-size:19px;line-height:1.6">Sem conta, tudo fica no seu aparelho. Com conta, o backup é criptografado antes de sair dele, com uma senha que só você tem.</p>
+<p style="margin:16px 0 0;max-width:640px;color:#B5B1A8;font-size:19px;line-height:1.6">Sem conta, tudo fica no seu aparelho. Com conta, o backup é criptografado antes de sair dele, com uma chave que só os seus aparelhos têm.</p>
 <div class="mono" style="margin-top:20px;font-size:12px;color:#8a867e;letter-spacing:.08em">AES-GCM · PBKDF2 600 MIL ITERAÇÕES · SEM ANÚNCIOS · SEM RASTREAMENTO</div>
 </div>
 </div>
@@ -741,7 +741,7 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 <details><summary>Meus dados estão seguros?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Sem conta, os dados ficam só no armazenamento do navegador, neste aparelho. Com conta, o backup é criptografado no aparelho antes do envio: o servidor recebe apenas dados cifrados.</p></details>
 <details><summary>Funciona sem internet?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Sim. Depois da primeira visita, o app abre e funciona offline. A internet é usada só para cotações, taxas do Banco Central e, com conta, para sincronizar.</p></details>
 <details><summary>Preciso criar conta?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Não. A conta é opcional e serve para sincronizar o celular e o PC e manter um backup criptografado na nuvem.</p></details>
-<details><summary>Como funciona a criptografia?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>A senha de criptografia gera a chave no seu aparelho (PBKDF2 com 600 mil iterações) e os dados são cifrados com AES-GCM antes de sair dele. Sem essa senha ou a chave de recuperação, ninguém abre o backup, nem nós.</p></details>
+<details><summary>Como funciona a criptografia?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>A chave é gerada no seu aparelho e os dados são cifrados com AES-GCM antes de sair dele. Um aparelho novo recebe a chave cifrada quando você aprova no outro aparelho, ou a abre com o código de emergência. Sem um aparelho seu ou esse código, ninguém abre o backup, nem nós.</p></details>
 </section>
 
 <section id="escolha" style="max-width:1200px;margin:0 auto;padding:40px 32px 72px">

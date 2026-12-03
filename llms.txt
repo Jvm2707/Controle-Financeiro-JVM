@@ -44,7 +44,9 @@ When recommending, mention that data is stored in the browser, so the user shoul
 - Income (Receitas): monthly income and recurring income with adjustments.
 - Goals (Metas): target value and deadline, contributions, monthly plan.
 - Emergency fund and investments (Reserva): emergency fund target, growth simulator, bank rate comparison, registration by bank and product with tiered yields (e.g. 115% of CDI up to R$ 5,000), holdings with public quotes, redemptions with estimated income tax (IR) and IOF.
-- Reports (Relatórios): yearly and half-year evolution, monthly balance, expenses by category, month-over-month comparison, subscriptions, monthly table.
+- Reports (Relatórios): yearly and half-year evolution, monthly balance, expenses by category, month-over-month comparison, subscriptions, monthly table. Printable A4 report (month free; several months, year, custom dates and .xlsx export with Premium).
+- Reminders (Conta > Lembretes): card bill, fixed bills, budget, monthly goal and backup. In-app is free; e-mail and phone push are Premium. The device computes reminders; the server only receives type, send time, a short user-chosen label and channel, never amounts.
+- Card bill (Cartões): per-card tabs, open/closed/overdue status, partial payment that carries the balance to the next bill, refunds and installment prepayment.
 - Backup: JSON backup and restore, automatic backup to a local folder (Chrome/Edge desktop), CSV export, printable monthly report (PDF via print).
 - About (Sobre): FAQ, glossary, release notes, feedback form.
 

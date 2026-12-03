@@ -22,7 +22,8 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 - **Metas:** objetivos com valor, prazo, aportes e valor mensal sugerido.
 - **Reserva e investimentos:** reserva de emergência, simulador de evolução, comparação de taxas de bancos, cadastro por banco e produto (com faixas de rendimento, como "115% do CDI até R$ 5 mil"), carteira com cotações públicas e resgates com estimativa de IR e IOF.
 - **Relatórios:** evolução anual e semestral, balanço do mês, despesas por categoria, comparação entre meses e relatório mensal.
-- **Backup e exportação:** arquivo de backup, restauração, backup automático em pasta, CSV das despesas e relatório para PDF.
+- **Backup e exportação:** arquivo de backup, restauração, backup automático em pasta, CSV das despesas, relatório para imprimir ou salvar em PDF e, no Premium, planilha do Excel.
+- **Lembretes:** fatura, contas fixas, orçamento, meta do mês e backup, no sino do app e, no Premium, por e-mail ou notificação no celular, sem valores no texto.
 - **App instalável (PWA):** funciona sem internet depois de aberto uma vez e pode avisar sobre vencimentos.
 
 ## Como usar

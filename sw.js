@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "18.82";
+const VERSAO = "18.84";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -16,6 +16,7 @@ const NUCLEO = [
     "./Controlefinanceiro.js?v=" + VERSAO,
     "./Controlefinanceiro-sobre.js?v=" + VERSAO, // v18.31: Novidades da tela Sobre (carregadas sob demanda)
     "./Controlefinanceiro-nuvem.js?v=" + VERSAO, // v18.43: conta e sincronização (carregada sob demanda)
+    "./Controlefinanceiro-relatorio.js?v=" + VERSAO, // v18.83: relatório para imprimir e Excel (sob demanda)
     "./manifest.webmanifest",
     "./assets/icones.svg", // v18.76: conjunto único de ícones (sprite)
     "./assets/fontes/geist.woff2", // v18.40: fontes no próprio site
@@ -142,6 +143,16 @@ async function verificarLembretes() {
 
 self.addEventListener("periodicsync", function(evento) {
     if (evento.tag === "lembretes-vencimento") evento.waitUntil(verificarLembretes());
+});
+
+// Lembretes por notificação (Web Push da função "lembretes"): o texto vem cifrado e nunca tem valores
+self.addEventListener("push", function(evento) {
+    let dados = {};
+    try { dados = evento.data ? evento.data.json() : {}; } catch (erro) { /* corpo inválido: usa o texto padrão */ }
+    evento.waitUntil(self.registration.showNotification(String(dados.titulo || "Bufunfa").slice(0, 80), {
+        body: String(dados.corpo || "Você tem um lembrete. Abra o Bufunfa para ver.").slice(0, 200),
+        icon: "assets/icones/icone-192.png", badge: "assets/icones/icone-192.png", tag: "lembrete-" + String(dados.titulo || "")
+    }));
 });
 
 self.addEventListener("notificationclick", function(evento) {

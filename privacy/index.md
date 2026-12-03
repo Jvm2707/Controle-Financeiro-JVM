@@ -71,7 +71,13 @@ Nenhum desses envios inclui suas despesas, receitas, saldos, metas ou investimen
 
 ## Notificações
 
-Os lembretes de vencimento são opcionais e gerados pelo próprio navegador, a partir dos dados salvos no aparelho. Não existe servidor de notificações.
+Os lembretes são opcionais e configurados em **Conta → Lembretes**. Quem calcula os avisos é o próprio aparelho, a partir dos dados salvos nele.
+
+- **No app (grátis):** os avisos aparecem no sino e, se você permitir, como notificação do navegador. Nada vai para o servidor.
+- **Por e-mail ou notificação no celular (Premium, com conta):** o aparelho envia ao servidor (Supabase) só o tipo do aviso (por exemplo, "fatura vence"), a data e hora do envio, um rótulo curto que você escolheu (o apelido do cartão ou o nome da meta) e o canal. **Valores, saldos, compras e categorias nunca são enviados.** Para a notificação no celular, o navegador também entrega ao servidor o endereço de inscrição do aparelho (Web Push), que é apagado quando você desliga a opção.
+- **Envio:** os e-mails saem pelo Resend, conforme a [política de privacidade do Resend](https://resend.com/legal/privacy-policy), e a notificação pelo serviço de push do seu navegador (Google, Apple ou Mozilla). O texto diz só o que vence, sem valores. No máximo 20 e-mails por dia.
+- **Descadastro:** todo e-mail tem "Parar estes lembretes" e "Parar todos os e-mails", em 1 clique e sem login.
+- **Renovação ou fim do Premium:** todo assinante recebe um e-mail 7 dias antes, com a data e o valor. Esse aviso fica sempre ligado.
 
 ## Como apagar seus dados
 

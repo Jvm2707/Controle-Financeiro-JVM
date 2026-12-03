@@ -19,7 +19,7 @@ Para evitar confusão: o projeto **não oferece API própria, SDK, CLI, servidor
 | Dados | `localStorage` do navegador (JSON) |
 | Offline e instalação | Service worker (`sw.js`) e Web App Manifest (PWA) |
 | Backup automático | File System Access API, com a pasta escolhida guardada no IndexedDB |
-| Lembretes | Notifications API e Periodic Background Sync, quando o navegador permite |
+| Lembretes | Notifications API e Periodic Background Sync no aparelho; e-mail (Resend) e Web Push (VAPID) pela Edge Function `lembretes`, só com tipo, data, rótulo e canal |
 | Dados externos | APIs públicas de cotações: Banco Central do Brasil (SGS), AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi e Yahoo Finance |
 | Conta e sincronização (opcional) | Supabase (Auth e tabela `backups` com RLS), chamado pela API REST com `fetch`, sem SDK; Premium opcional pelo Mercado Pago (Checkout Pro e assinaturas), com a Edge Function `pagamento` conferindo o webhook (`x-signature`) e gravando a tabela `premium` (o app só lê o próprio registro); criptografia com Web Crypto (AES-GCM com chave aleatória gerada no aparelho) e compactação com `CompressionStream` |
 | Feedback | Web3Forms (envio da mensagem por e-mail ao autor) |
@@ -104,7 +104,7 @@ As despesas recorrentes são mantidas com 12 meses de ocorrências à frente. Ca
 - **Fazer backup** (tela Backup) gera `backup-financeiro-AAAA-MM-DD.json` com receitas, receitas recorrentes, despesas, metas, investimentos, aportes, resgates, meta da reserva, exclusões de ocorrências, categorias, orçamentos e cartões. O arquivo leva o campo `versao` (formato atual: 15) e a data de geração.
 - **Restaurar backup** valida o arquivo (listas obrigatórias, datas no formato `AAAA-MM-DD`, valores numéricos positivos) e substitui os dados atuais depois da confirmação. Backups de versões anteriores continuam aceitos.
 - **Backup automático** grava `backup-auto-financeiro-AAAA-MM-DD.json` na pasta escolhida, nos navegadores com suporte à File System Access API (Chrome e Edge no computador).
-- **Exportar despesas** gera um CSV que abre no Excel ou no Google Planilhas. **Relatório do mês** abre a impressão, de onde é possível salvar em PDF.
+- **Exportar despesas** gera um CSV que abre no Excel ou no Google Planilhas. **Relatório para imprimir** monta um documento A4 do mês (grátis) ou de vários meses, do ano ou de datas escolhidas (Premium), em tema claro ou escuro, com a opção de esconder os valores. O Premium também baixa uma planilha do Excel (.xlsx) com as abas Resumo, Categorias, Lançamentos e Metas.
 
 O arquivo de backup não é criptografado.
 

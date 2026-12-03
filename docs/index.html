@@ -105,7 +105,7 @@
 </tr>
 <tr>
 <td>Lembretes</td>
-<td>Notifications API e Periodic Background Sync, quando o navegador permite</td>
+<td>Notifications API e Periodic Background Sync no aparelho; e-mail (Resend) e Web Push (VAPID) pela Edge Function <code>lembretes</code>, só com tipo, data, rótulo e canal</td>
 </tr>
 <tr>
 <td>Dados externos</td>
@@ -235,7 +235,7 @@ npx serve .
 <li><strong>Fazer backup</strong> (tela Backup) gera <code>backup-financeiro-AAAA-MM-DD.json</code> com receitas, receitas recorrentes, despesas, metas, investimentos, aportes, resgates, meta da reserva, exclusões de ocorrências, categorias, orçamentos e cartões. O arquivo leva o campo <code>versao</code> (formato atual: 15) e a data de geração.</li>
 <li><strong>Restaurar backup</strong> valida o arquivo (listas obrigatórias, datas no formato <code>AAAA-MM-DD</code>, valores numéricos positivos) e substitui os dados atuais depois da confirmação. Backups de versões anteriores continuam aceitos.</li>
 <li><strong>Backup automático</strong> grava <code>backup-auto-financeiro-AAAA-MM-DD.json</code> na pasta escolhida, nos navegadores com suporte à File System Access API (Chrome e Edge no computador).</li>
-<li><strong>Exportar despesas</strong> gera um CSV que abre no Excel ou no Google Planilhas. <strong>Relatório do mês</strong> abre a impressão, de onde é possível salvar em PDF.</li>
+<li><strong>Exportar despesas</strong> gera um CSV que abre no Excel ou no Google Planilhas. <strong>Relatório para imprimir</strong> monta um documento A4 do mês (grátis) ou de vários meses, do ano ou de datas escolhidas (Premium), em tema claro ou escuro, com a opção de esconder os valores. O Premium também baixa uma planilha do Excel (.xlsx) com as abas Resumo, Categorias, Lançamentos e Metas.</li>
 </ul>
 <p>O arquivo de backup não é criptografado.</p>
 <h2 id="conta-e-sincronizacao-opcional">Conta e sincronização (opcional)</h2>

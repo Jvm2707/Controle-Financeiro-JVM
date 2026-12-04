@@ -5,7 +5,7 @@ Bufunfa (antigo Controle Financeiro JVM): aplicação web gratuita de **controle
 - **Página inicial:** <https://jvm2707.github.io/Controle-Financeiro-JVM/>
 - **Abrir o app:** <https://jvm2707.github.io/Controle-Financeiro-JVM/app/>
 - **Versão:** 3.0.0 (novembro de 2026)
-- **Preço:** gratuito, sem anúncios e sem assinatura
+- **Preço:** grátis, sem anúncios. Premium opcional: R$ 14,90 por mês, R$ 99,90 por ano ou vitalício de fundador, com 7 dias grátis
 - **Idioma e moeda:** português (Brasil), valores em reais (R$)
 - **Autor:** JVM ([github.com/jvm2707](https://github.com/jvm2707))
 

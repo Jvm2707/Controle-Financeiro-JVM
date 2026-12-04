@@ -7,7 +7,7 @@
 - Sign in: https://jvm2707.github.io/Controle-Financeiro-JVM/entrar/ (optional account for encrypted sync)
 - Create account: https://jvm2707.github.io/Controle-Financeiro-JVM/criar-conta/
 - Version: 3.0.0 (November 2026)
-- Price: free, no ads, no subscription
+- Price: free, no ads. Optional Premium: R$ 14.90/month, R$ 99.90/year or a founder lifetime plan, with a 7-day free trial without card
 - Interface language: Portuguese (Brazil). Currency: Brazilian real (BRL, R$)
 - Platforms: any modern browser on desktop or mobile; installable as a PWA; works offline after the first visit
 - Source code: https://github.com/jvm2707/Controle-Financeiro-JVM

@@ -62,11 +62,11 @@
             "dateModified": "2026-11-27",
             "inLanguage": "pt-BR",
             "isAccessibleForFree": true,
-            "offers": {
-                "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "BRL"
-            },
+            "offers": [
+                { "@type": "Offer", "name": "Grátis", "price": "0", "priceCurrency": "BRL" },
+                { "@type": "Offer", "name": "Premium mensal (opcional)", "price": "14.90", "priceCurrency": "BRL" },
+                { "@type": "Offer", "name": "Premium anual (opcional)", "price": "99.90", "priceCurrency": "BRL" }
+            ],
             "featureList": [
                 "Despesas únicas, recorrentes e parceladas",
                 "Cartões de crédito com fatura, limite e melhor dia de compra",
@@ -111,7 +111,7 @@
    "name": "É grátis mesmo?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Sim. Todas as funções do app são gratuitas, sem anúncios e sem cadastro obrigatório."
+    "text": "Sim. Lançamentos, cartões, faturas, metas, investimentos, relatório do mês e backup em arquivo são grátis, sem anúncios e sem cadastro. O Premium, opcional, acrescenta a sincronização entre aparelhos, lembretes por e-mail e no celular e relatórios completos, com 7 dias grátis."
    }
   },
   {
@@ -135,7 +135,7 @@
    "name": "Preciso criar conta?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Não. A conta é opcional e serve para sincronizar o celular e o PC e manter um backup criptografado na nuvem."
+    "text": "Não. A conta é opcional. Com a conta e o Premium, o celular e o PC ficam sincronizados, com backup criptografado de ponta a ponta na nuvem."
    }
   },
   {
@@ -686,7 +686,7 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 <div class="vidro" style="border-radius:28px;padding:28px">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.8" aria-hidden="true"><use href="assets/icones.svg#aparelhos"/></svg>
 <h3 style="margin:14px 0 0;font-size:21px;font-weight:600">Celular e PC</h3>
-<p style="margin:8px 0 0;color:#B5B1A8;font-size:15px;line-height:1.55">Com conta, tudo sincronizado.</p>
+<p style="margin:8px 0 0;color:#B5B1A8;font-size:15px;line-height:1.55">Com o Premium, tudo sincronizado.</p>
 </div>
 <div class="vidro" style="border-radius:28px;padding:28px">
 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E8C766" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg>
@@ -737,10 +737,10 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 
 <section id="perguntas" class="l-faq" style="max-width:860px;margin:0 auto;padding:56px 32px 24px">
 <h2 class="l-h2-como" style="margin:0 0 18px;text-align:center;font-size:44px;font-weight:600;letter-spacing:-.02em">Perguntas <span class="serif ouro">frequentes.</span></h2>
-<details><summary>É grátis mesmo?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Sim. Todas as funções do app são gratuitas, sem anúncios e sem cadastro obrigatório.</p></details>
+<details><summary>É grátis mesmo?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Sim. Lançamentos, cartões, faturas, metas, investimentos, relatório do mês e backup em arquivo são grátis, sem anúncios e sem cadastro. O Premium, opcional, acrescenta a sincronização entre aparelhos, lembretes por e-mail e no celular e relatórios completos, com 7 dias grátis.</p></details>
 <details><summary>Meus dados estão seguros?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Sem conta, os dados ficam só no armazenamento do navegador, neste aparelho. Com conta, o backup é criptografado no aparelho antes do envio: o servidor recebe apenas dados cifrados.</p></details>
 <details><summary>Funciona sem internet?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Sim. Depois da primeira visita, o app abre e funciona offline. A internet é usada só para cotações, taxas do Banco Central e, com conta, para sincronizar.</p></details>
-<details><summary>Preciso criar conta?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Não. A conta é opcional e serve para sincronizar o celular e o PC e manter um backup criptografado na nuvem.</p></details>
+<details><summary>Preciso criar conta?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>Não. A conta é opcional. Com a conta e o Premium, o celular e o PC ficam sincronizados, com backup criptografado de ponta a ponta na nuvem.</p></details>
 <details><summary>Como funciona a criptografia?<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="assets/icones.svg#i-d81010"/></svg></summary><p>A chave é gerada no seu aparelho e os dados são cifrados com AES-GCM antes de sair dele. Um aparelho novo recebe a chave cifrada quando você aprova no outro aparelho, ou a abre com o código de emergência. Sem um aparelho seu ou esse código, ninguém abre o backup, nem nós.</p></details>
 </section>
 

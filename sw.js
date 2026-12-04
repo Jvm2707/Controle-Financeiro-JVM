@@ -155,6 +155,13 @@ self.addEventListener("push", function(evento) {
     }));
 });
 
+// v18.87 (A15): o navegador trocou o endereço do push. Inscreve de novo com a mesma chave; o app envia o endereço novo ao servidor na próxima abertura.
+self.addEventListener("pushsubscriptionchange", function(evento) {
+    const antiga = evento.oldSubscription;
+    const chave = antiga && antiga.options && antiga.options.applicationServerKey;
+    if (chave) evento.waitUntil(self.registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: chave }).catch(function() {}));
+});
+
 self.addEventListener("notificationclick", function(evento) {
     evento.notification.close();
     evento.waitUntil(

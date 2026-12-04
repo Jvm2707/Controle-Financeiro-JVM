@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 2 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 4 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -10,10 +10,23 @@ Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o
 - A conta é opcional e serve para sincronizar aparelhos com backup criptografado.
 - Simulações, comparações de taxas e cotações são estimativas e não constituem recomendação de investimento.
 
+## Idade
+
+- Para usar o Bufunfa, é preciso ter 18 anos ou mais, ou a autorização dos pais ou responsáveis.
+- A contratação do Premium é só para maiores de 18 anos.
+
 ## Premium
 
 - **Planos:** mensal (R$ 14,90 por mês, com ou sem renovação automática), anual (R$ 99,90, pagamento único por 12 meses) e vitalício de fundador (pagamento único: R$ 99,90 para as 50 primeiras vagas e R$ 149,00 da 51ª à 100ª). O plano vitalício é limitado a 100 vagas, contadas pelo servidor.
-- **O que o Premium inclui:** a sincronização entre aparelhos, com criptografia de ponta a ponta, e os acabamentos ouro, prata e grafite do cartão Bufunfa (o plano grátis usa o básico). Recursos marcados como "Em breve" ainda não existem e não entram no preço; quando existirem, entram no Premium sem aumento. Lançamentos, cartões, faturas, metas, investimentos, importação, resumo e backup em arquivo continuam grátis.
+- **O que o Premium inclui:**
+  - sincronização entre aparelhos, com criptografia de ponta a ponta;
+  - lembretes por e-mail e no celular (no plano grátis, os lembretes aparecem só no app);
+  - relatórios do ano, de vários meses ou de datas escolhidas, e a planilha do Excel;
+  - fatura do cartão por categoria e os próximos 12 meses já comprometidos;
+  - os acabamentos ouro, prata e grafite do cartão Bufunfa (o plano grátis usa o básico).
+
+  Recursos marcados como "Em breve" ainda não existem e não entram no preço; quando existirem, entram no Premium sem aumento. Lançamentos, cartões, faturas, metas, investimentos, importação, relatório do mês com PDF e backup em arquivo continuam grátis.
+- **Teste grátis:** 7 dias de Premium, sem cartão e sem pagamento, uma vez por pessoa (o mesmo e-mail ou a mesma conta Google não repetem o teste, mesmo depois de apagar a conta). Uma conta que já teve um plano pago não tem o teste. Ao fim dos 7 dias, o app volta ao plano grátis sem perder nada: o teste nunca vira cobrança.
 - **Pagamento:** processado pelo Mercado Pago. O mensal com renovação é cobrado no cartão de crédito; o anual, o vitalício e o mês sem renovação aceitam Pix ou cartão. O Bufunfa não recebe nem guarda dados de cartão.
 - **Ativação:** o Premium é ativado quando o Mercado Pago confirma o pagamento. Pagamentos com Pix podem levar alguns minutos.
 - **Renovação:** só o mensal renova sozinho, a cada mês, no mesmo cartão, enquanto a renovação estiver ligada. O anual vale por 12 meses e não renova; pagar de novo antes do fim soma mais 12 meses. O mês sem renovação também soma ao período que você já tem. O vitalício vale enquanto o Bufunfa estiver em operação.

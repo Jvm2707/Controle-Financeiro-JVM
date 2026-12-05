@@ -39,7 +39,7 @@
         "name": "Bufunfa",
         "url": "https://jvm2707.github.io/Controle-Financeiro-JVM/"
     },
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-05"
 }
     </script>
     <meta name="theme-color" content="#030304">
@@ -118,6 +118,10 @@
 <tr>
 <td>Feedback</td>
 <td>Web3Forms (envio da mensagem por e-mail ao autor)</td>
+</tr>
+<tr>
+<td>Relatórios de erro</td>
+<td>Sentry, SDK oficial servido pelo próprio site (<code>assets/sentry/</code>), configurado em <code>erros.js</code>: só erros, sem dados pessoais</td>
 </tr>
 <tr>
 <td>Fontes</td>
@@ -259,7 +263,7 @@ npx serve .
 <ul>
 <li>A página do app declara uma Content-Security-Policy que só permite scripts do próprio site.</li>
 <li>Textos digitados pelo usuário são inseridos como texto, não como HTML.</li>
-<li>Não há cookies nem ferramentas de rastreamento.</li>
+<li>Não há cookies nem ferramentas de rastreamento. Os relatórios de erro (Sentry) passam por um filtro em <code>erros.js</code> que tira números, textos, e-mails, tokens e parâmetros de endereço antes do envio.</li>
 </ul>
 <h2 id="como-contribuir">Como contribuir</h2>
 <p>O repositório é público e o histórico de alterações pode ser acompanhado pelos commits. Sugestões e relatos de problemas podem ser enviados pelo formulário <strong>Contato e feedback</strong>, dentro do app (veja a página de <a href="../contact/">contato</a>).</p>

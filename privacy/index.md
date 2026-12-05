@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 4 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 5 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -13,7 +13,7 @@ Esta política descreve como o **Bufunfa** trata as informações de quem o usa,
 - **O app funciona sem cadastro.** Os dados financeiros ficam no seu aparelho. O responsável não recebe, não vê e não guarda esses dados.
 - **A conta é opcional.** Com ela, o servidor recebe o e-mail e um backup **criptografado no seu aparelho**, que nem o responsável nem o Supabase conseguem ler.
 - **O Bufunfa não pede CPF.** O pagamento do Premium é feito pelo Mercado Pago, que pode pedir o CPF conforme as regras dele.
-- **Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.** O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio.
+- **Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.** O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio. O único serviço de monitoramento é o Sentry, que recebe só relatórios técnicos de erro (veja [Serviços externos](#servicos-externos)).
 - Você pode **baixar, corrigir e apagar** os seus dados pelo próprio app, a qualquer momento.
 
 ## O que fica só no seu aparelho
@@ -62,9 +62,8 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Serviço de push do navegador (Google, Apple ou Mozilla) | Entregar a notificação no celular | O texto curto do aviso, sem valores. |
 | Web3Forms, que repassa ao responsável por e-mail | Formulário de sugestões, no Sobre | O tipo da mensagem, o texto escrito, a versão do app e se o envio foi pelo celular ou pelo computador. Nome e e-mail não são pedidos. |
 | Banco Central do Brasil, AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi e Yahoo Finance | Cotações de moedas, taxas e investimentos | Só códigos públicos (por exemplo `USD-BRL`, `PETR4`, `bitcoin`) e datas, **sem dados pessoais**. Na Brapi, o token informado por você acompanha o pedido. |
+| Sentry (Functional Software, Inc.), conforme a [política do Sentry](https://sentry.io/privacy/) | Relatórios de erro do app, para encontrar e corrigir falhas | Só dados técnicos do erro: o tipo e a mensagem (sem números, textos digitados, e-mails nem tokens), o arquivo e a linha do código, o endereço da página sem parâmetros, o navegador e o sistema, a versão do app e, quando o app sabe, se a conta tem Premium (sim ou não). **Não recebe** valores, descrições, nomes de cartões, e-mail, identificação da conta, cliques nem o texto dos campos. O endereço IP não é guardado. Os servidores ficam nos EUA, e os relatórios são apagados pelo Sentry ao fim do prazo de retenção do plano. |
 | Endereço que você configurar ("Endpoint REST" em investimentos) | Cotação personalizada | Um pedido ao endereço informado, feito pelo seu navegador. |
-
-**Planejado:** o Sentry, para receber relatórios de erro do app. Ele ainda não está no código. Antes de entrar, esta política será atualizada, e ele não vai receber dados financeiros.
 
 ## Para que usamos e com qual base legal
 
@@ -73,6 +72,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Conta, sincronização, lembretes e Premium | Execução do contrato que você aceita ao usar esses recursos (inciso V) |
 | Registros de pagamento | Cumprimento de obrigação legal (inciso II) |
 | Proteção contra abuso do teste grátis e contra tentativas de acesso | Legítimo interesse (inciso IX), com dados reduzidos a códigos que não revelam o e-mail |
+| Relatórios de erro (Sentry) | Legítimo interesse (inciso IX): manter o app funcionando, só com dados técnicos e sem dados financeiros ou de identificação |
 | Notificação no celular e formulário de sugestões | Consentimento (inciso I): você liga ou envia, e pode desligar quando quiser |
 
 O Bufunfa **não vende, não aluga e não compartilha** dados para publicidade. Os serviços acima só recebem o necessário para fazer a parte deles.

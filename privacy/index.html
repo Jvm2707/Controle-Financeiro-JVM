@@ -39,7 +39,7 @@
         "name": "Bufunfa",
         "url": "https://jvm2707.github.io/Controle-Financeiro-JVM/"
     },
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-05"
 }
     </script>
     <meta name="theme-color" content="#030304">
@@ -66,7 +66,7 @@
         <article class="cartao">
             <p class="sobretitulo">Privacidade</p>
 <h1 id="politica-de-privacidade">Política de privacidade</h1>
-<p><em>Última atualização: 4 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
+<p><em>Última atualização: 5 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
 <p>Esta política descreve como o <strong>Bufunfa</strong> trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no <a href="https://github.com/jvm2707/Controle-Financeiro-JVM">repositório do projeto</a>.</p>
 <p><strong>Responsável pelos dados (controlador):</strong> [NOME], CPF/CNPJ [CPF/CNPJ], [ENDEREÇO]. Contato para privacidade: [E-MAIL].</p>
 <nav class="toc" aria-label="Nesta página"><span class="toctitle">Nesta página</span><ul>
@@ -90,7 +90,7 @@
 <li><strong>O app funciona sem cadastro.</strong> Os dados financeiros ficam no seu aparelho. O responsável não recebe, não vê e não guarda esses dados.</li>
 <li><strong>A conta é opcional.</strong> Com ela, o servidor recebe o e-mail e um backup <strong>criptografado no seu aparelho</strong>, que nem o responsável nem o Supabase conseguem ler.</li>
 <li><strong>O Bufunfa não pede CPF.</strong> O pagamento do Premium é feito pelo Mercado Pago, que pode pedir o CPF conforme as regras dele.</li>
-<li><strong>Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.</strong> O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio.</li>
+<li><strong>Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.</strong> O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio. O único serviço de monitoramento é o Sentry, que recebe só relatórios técnicos de erro (veja <a href="#servicos-externos">Serviços externos</a>).</li>
 <li>Você pode <strong>baixar, corrigir e apagar</strong> os seus dados pelo próprio app, a qualquer momento.</li>
 </ul>
 <h2 id="o-que-fica-so-no-seu-aparelho">O que fica só no seu aparelho</h2>
@@ -270,13 +270,17 @@
 <td>Só códigos públicos (por exemplo <code>USD-BRL</code>, <code>PETR4</code>, <code>bitcoin</code>) e datas, <strong>sem dados pessoais</strong>. Na Brapi, o token informado por você acompanha o pedido.</td>
 </tr>
 <tr>
+<td>Sentry (Functional Software, Inc.), conforme a <a href="https://sentry.io/privacy/">política do Sentry</a></td>
+<td>Relatórios de erro do app, para encontrar e corrigir falhas</td>
+<td>Só dados técnicos do erro: o tipo e a mensagem (sem números, textos digitados, e-mails nem tokens), o arquivo e a linha do código, o endereço da página sem parâmetros, o navegador e o sistema, a versão do app e, quando o app sabe, se a conta tem Premium (sim ou não). <strong>Não recebe</strong> valores, descrições, nomes de cartões, e-mail, identificação da conta, cliques nem o texto dos campos. O endereço IP não é guardado. Os servidores ficam nos EUA, e os relatórios são apagados pelo Sentry ao fim do prazo de retenção do plano.</td>
+</tr>
+<tr>
 <td>Endereço que você configurar ("Endpoint REST" em investimentos)</td>
 <td>Cotação personalizada</td>
 <td>Um pedido ao endereço informado, feito pelo seu navegador.</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Planejado:</strong> o Sentry, para receber relatórios de erro do app. Ele ainda não está no código. Antes de entrar, esta política será atualizada, e ele não vai receber dados financeiros.</p>
 <h2 id="para-que-usamos-e-com-qual-base-legal">Para que usamos e com qual base legal</h2>
 <div class="tabela"><table>
 <thead>
@@ -297,6 +301,10 @@
 <tr>
 <td>Proteção contra abuso do teste grátis e contra tentativas de acesso</td>
 <td>Legítimo interesse (inciso IX), com dados reduzidos a códigos que não revelam o e-mail</td>
+</tr>
+<tr>
+<td>Relatórios de erro (Sentry)</td>
+<td>Legítimo interesse (inciso IX): manter o app funcionando, só com dados técnicos e sem dados financeiros ou de identificação</td>
 </tr>
 <tr>
 <td>Notificação no celular e formulário de sugestões</td>

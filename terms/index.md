@@ -38,17 +38,20 @@ O plano vitalício é limitado a 100 vagas, contadas pelo servidor, e vale enqua
 
 ### O que o Premium inclui
 
+O grátis faz tudo; o Premium sincroniza seus aparelhos, avisa você por e-mail e celular e deixa o app com a sua cara:
+
 - sincronização entre aparelhos, com criptografia de ponta a ponta;
 - lembretes por e-mail e no celular (no plano grátis, os lembretes aparecem só no app);
-- relatórios do ano, de vários meses ou de datas escolhidas, e a planilha do Excel;
-- fatura do cartão por categoria e os próximos 12 meses já comprometidos;
-- os acabamentos ouro, prata e grafite do cartão Bufunfa (o plano grátis usa o básico).
+- os acabamentos ouro, prata e grafite do cartão Bufunfa (o plano grátis usa o básico);
+- temas e roupas do Bufunfa (em breve);
+- a planilha do Excel (.xlsx);
+- o relatório para imprimir de vários meses, de datas escolhidas e do ano.
 
-Lançamentos, cartões, faturas, metas, investimentos, importação de extrato, relatório do mês com PDF e backup em arquivo continuam grátis.
+Ver e entender os seus dados é sempre grátis: lançamentos, cartões, faturas, a fatura do cartão por categoria, os próximos 12 meses do cartão, metas, investimentos, importação de extrato, o relatório do mês para imprimir ou salvar em PDF, o CSV das despesas e o backup em arquivo.
 
 ### O que é "Em breve"
 
-Recursos marcados como **"Em breve"** ainda não existem e **não entram no preço**. Hoje são: temas e roupas do Bufunfa, e perguntas sobre seus gastos com IA. Quando existirem, entram no Premium sem aumento para quem já assina. As respostas com IA vão mostrar o aviso "não é recomendação financeira".
+Recursos marcados como **"Em breve"** ainda não existem e **não entram no preço**. Hoje são os temas e roupas do Bufunfa. Quando existirem, entram no Premium sem aumento para quem já assina.
 
 ### Teste grátis de 7 dias
 

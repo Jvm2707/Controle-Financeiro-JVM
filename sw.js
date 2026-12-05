@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "18.94";
+const VERSAO = "18.95";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -27,6 +27,7 @@ const NUCLEO = [
     "./assets/fontes/jetbrains-mono.woff2", // v18.56: números da landing
     "./assets/logo-jvm.png",
     "./assets/logo-jvm-128.png",
+    "./assets/pix-qr.svg", // v18.95: QR do Pix no card Apoie o Bufunfa
     "./assets/fundo-liquid-escuro.webp",
     "./assets/fundo-liquid-claro.webp",
     "./assets/fundo-liquid-escuro-retrato.webp", // v18.37: fundo do celular em pé

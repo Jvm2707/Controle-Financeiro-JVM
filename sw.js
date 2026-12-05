@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "18.96";
+const VERSAO = "18.97";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -37,6 +37,9 @@ const NUCLEO = [
     "./assets/icones/icone-192.png",
     "./assets/icones/icone-512.png",
     "./assets/icones/apple-touch-icon.png",
+    "./assets/icones/favicon.svg", // v18.97: ícone novo (aba do navegador)
+    "./assets/icones/favicon-32.png",
+    "./assets/icones/favicon-16.png",
     "./assets/bandeiras/visa.png",
     "./assets/bandeiras/mastercard.png",
     "./assets/bandeiras/elo.png",

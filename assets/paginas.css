@@ -218,3 +218,26 @@ td { color: var(--texto-2); }
 @media (prefers-reduced-motion: reduce) {
     * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+/* v18.94: sumário clicável dos Termos e da Privacidade ([TOC] no .md) */
+.toc {
+    margin: 20px 0 8px;
+    padding: 16px 20px;
+    background: var(--dourado-suave);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+}
+.toc .toctitle {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--texto-3);
+    font-family: var(--fonte-mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+.toc ul { margin: 0; padding-left: 18px; }
+.toc ul ul { margin-top: 2px; }
+.toc li { margin: 2px 0; }
+.toc a { display: block; padding: 4px 0; } /* alvo de toque maior no celular */
+h2, h3 { scroll-margin-top: 16px; }

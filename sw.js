@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "18.99";
+const VERSAO = "19.01";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -19,6 +19,7 @@ const NUCLEO = [
     "./Controlefinanceiro-sobre.js?v=" + VERSAO, // v18.31: Novidades da tela Sobre (carregadas sob demanda)
     "./Controlefinanceiro-nuvem.js?v=" + VERSAO, // v18.43: conta e sincronização (carregada sob demanda)
     "./Controlefinanceiro-relatorio.js?v=" + VERSAO, // v18.83: relatório para imprimir e Excel (sob demanda)
+    "./Controlefinanceiro-emotes.js?v=" + VERSAO, // v19.00: emotes do Bufunfa (sob demanda; cenas e sons entram no cache no primeiro uso)
     "./manifest.webmanifest",
     "./assets/icones.svg", // v18.76: conjunto único de ícones (sprite)
     "./assets/fontes/geist.woff2", // v18.40: fontes no próprio site

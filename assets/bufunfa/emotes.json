@@ -1,0 +1,304 @@
+{
+ "ancora": {
+  "viewBox": "0 0 460 260",
+  "mascote": {
+   "x": 44,
+   "y": 78,
+   "w": 140,
+   "h": 135
+  },
+  "nota": "No viewBox 0 0 460 260 o Bufunfa ocupa o retângulo mascote. Alinhe esse retângulo ao Bufunfa parado do card Sobre."
+ },
+ "emotes": [
+  {
+   "n": 1,
+   "id": "rena",
+   "evento": "natal",
+   "roupa": "papai-noel-falido",
+   "titulo": "Atropelado pela rena",
+   "duracao": 4.25,
+   "classe": "tocando1",
+   "deixas": [
+    {
+     "t": 0,
+     "som": "rena-sinos.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.37,
+     "som": "rena-pancada.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.6,
+     "som": "rena-rasgo.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.62,
+     "som": "rena-mortal.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "id": "lingua",
+   "evento": "ano-novo",
+   "roupa": "cheio-de-promessas",
+   "titulo": "Língua de sogra",
+   "duracao": 3.8,
+   "classe": "tocando2",
+   "deixas": [
+    {
+     "t": 0.45,
+     "som": "lingua-sopro.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.66,
+     "som": "lingua-toc.mp3",
+     "volume": 1
+    },
+    {
+     "t": 3.0,
+     "som": "fogos-2.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "id": "saco",
+   "evento": "natal",
+   "roupa": "papai-noel-falido",
+   "titulo": "Saco furado",
+   "duracao": 4.2,
+   "classe": "tocando3",
+   "deixas": [
+    {
+     "t": 0.85,
+     "som": "saco-chacoalha.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.75,
+     "som": "saco-moeda.mp3",
+     "volume": 1
+    },
+    {
+     "t": 2.75,
+     "som": "traca-voo-curto.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "id": "neve",
+   "evento": "natal",
+   "roupa": "papai-noel-falido",
+   "titulo": "Guerra de neve",
+   "duracao": 4.4,
+   "classe": "tocando4",
+   "deixas": [
+    {
+     "t": 1.0,
+     "som": "neve-bola.mp3",
+     "volume": 1
+    },
+    {
+     "t": 3.0,
+     "som": "neve-bola.mp3",
+     "volume": 1
+    },
+    {
+     "t": 3.02,
+     "som": "neve-risada.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "id": "carta",
+   "evento": "natal",
+   "roupa": "papai-noel-falido",
+   "titulo": "Ho-ho-cof",
+   "duracao": 4.0,
+   "classe": "tocando5",
+   "deixas": [
+    {
+     "t": 0.44,
+     "som": "carta-hohoho.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.85,
+     "som": "carta-gole.mp3",
+     "volume": 1
+    },
+    {
+     "t": 2.55,
+     "som": "carta-foca.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "id": "traca",
+   "evento": "natal",
+   "roupa": "papai-noel-falido",
+   "titulo": "Traça na carteira",
+   "duracao": 4.6,
+   "classe": "tocando6",
+   "deixas": [
+    {
+     "t": 1.72,
+     "som": "traca-ziper.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.9,
+     "som": "traca-voo-longo.mp3",
+     "volume": 1
+    },
+    {
+     "t": 2.85,
+     "som": "traca-palma.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "id": "fogos",
+   "evento": "ano-novo",
+   "roupa": "cheio-de-promessas",
+   "titulo": "Dança dos fogos",
+   "duracao": 4.2,
+   "classe": "tocando7",
+   "deixas": [
+    {
+     "t": 0.35,
+     "som": "fogos-1.mp3",
+     "volume": 1
+    },
+    {
+     "t": 1.4,
+     "som": "fogos-2.mp3",
+     "volume": 1
+    },
+    {
+     "t": 2.4,
+     "som": "fogos-3.mp3",
+     "volume": 1
+    },
+    {
+     "t": 3.42,
+     "som": "fogos-1.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "id": "ondas",
+   "evento": "ano-novo",
+   "roupa": "cheio-de-promessas",
+   "titulo": "Sete ondas",
+   "duracao": 4.4,
+   "classe": "tocando8",
+   "deixas": [
+    {
+     "t": 0.59,
+     "som": "ondas-tchibum.mp3",
+     "volume": 0.45
+    },
+    {
+     "t": 1.04,
+     "som": "ondas-tchibum.mp3",
+     "volume": 0.45
+    },
+    {
+     "t": 1.49,
+     "som": "ondas-tchibum.mp3",
+     "volume": 0.45
+    },
+    {
+     "t": 1.94,
+     "som": "ondas-tchibum.mp3",
+     "volume": 0.45
+    },
+    {
+     "t": 2.39,
+     "som": "ondas-tchibum.mp3",
+     "volume": 0.45
+    },
+    {
+     "t": 2.84,
+     "som": "ondas-tchibum.mp3",
+     "volume": 0.45
+    },
+    {
+     "t": 3.12,
+     "som": "ondas-queda.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "id": "contagem",
+   "evento": "ano-novo",
+   "roupa": "cheio-de-promessas",
+   "titulo": "Contagem regressiva",
+   "duracao": 4.4,
+   "classe": "tocando9",
+   "deixas": [
+    {
+     "t": 0.3,
+     "som": "contagem-pavio.mp3",
+     "volume": 1
+    },
+    {
+     "t": 2.2,
+     "som": "contagem-falha.mp3",
+     "volume": 1
+    },
+    {
+     "t": 3.4,
+     "som": "fogos-1.mp3",
+     "volume": 1
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "id": "lista",
+   "evento": "ano-novo",
+   "roupa": "cheio-de-promessas",
+   "titulo": "Lista de promessas",
+   "duracao": 4.6,
+   "classe": "tocando10",
+   "deixas": [
+    {
+     "t": 0.45,
+     "som": "lista-papel.mp3",
+     "volume": 1
+    },
+    {
+     "t": 2.85,
+     "som": "lista-papel.mp3",
+     "volume": 1
+    },
+    {
+     "t": 4.0,
+     "som": "fogos-3.mp3",
+     "volume": 0.35
+    }
+   ]
+  }
+ ]
+}

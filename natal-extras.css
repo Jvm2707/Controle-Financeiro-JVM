@@ -1,0 +1,2 @@
+/* Bufunfa v3.0.0 (build 19.10) · arquivo minificado para publicação. Não editar: o código legível fica na pasta do projeto. */
+.nx-defs{position:absolute;width:0;height:0;overflow:hidden}.painel-card>.nx-neve{position:absolute;z-index:2;pointer-events:none;overflow:visible}.nx-luzes{position:fixed;z-index:3;pointer-events:none;overflow:visible}.nx-pisca{animation:nx-pisca 2.4s ease-in-out infinite alternate}@keyframes nx-pisca{0%{opacity:.75}to{opacity:1}}.nx-parado .nx-pisca{animation:none}@media(prefers-reduced-motion:reduce){.nx-pisca{animation:none}}

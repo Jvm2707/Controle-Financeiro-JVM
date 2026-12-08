@@ -44,7 +44,7 @@ O grátis faz tudo; o Premium sincroniza seus aparelhos, avisa você por e-mail 
 - lembretes por e-mail e no celular (no plano grátis, os lembretes aparecem só no app);
 - os acabamentos ouro, prata e grafite do cartão Bufunfa (o plano grátis usa o básico);
 - as roupas Premium do Bufunfa (Magnata, Barão e Moletom);
-- temas de cor (Esmeralda, Ametista e Rubi);
+- 8 temas de cor com fundo próprio (Ametista Real, Rubi, Esmeralda, Aurora, Pôr do sol, Neon, Sakura e Solar; Escuro dourado e Claro são grátis);
 - a planilha do Excel (.xlsx);
 - o relatório para imprimir de vários meses, de datas escolhidas e do ano.
 
@@ -52,7 +52,7 @@ Ver e entender os seus dados é sempre grátis: lançamentos, cartões, faturas,
 
 ### O que é "Em breve"
 
-Recursos marcados como **"Em breve"** ainda não existem e **não entram no preço**. Quando existirem, entram no Premium sem aumento para quem já assina. Temas e roupas de evento não são vendidos: se ganham por missão, na época do evento, e ficam com quem ganhou.
+Recursos marcados como **"Em breve"** ainda não existem e **não entram no preço**. Quando existirem, entram no Premium sem aumento para quem já assina. Temas e roupas de evento não são vendidos: se ganham por missão, na época do evento (em Conta › Missões de evento), e ficam com quem ganhou.
 
 ### Teste grátis de 7 dias
 

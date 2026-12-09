@@ -105,10 +105,10 @@
     <!-- v18.40: fontes no próprio site (assets/fontes). Aqui só a Geist, do texto da primeira pintura; as outras estão no início do Controlefinanceiro.css, para não disputar a rede com o JS -->
     <link rel="preload" href="assets/fontes/geist.woff2" as="font" type="font/woff2" crossorigin>
     <style>@font-face{font-family:'Geist';font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fontes/geist.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
-    <link rel="preload" href="Controlefinanceiro.js?v=19.15" as="script"> <!-- v18.37: baixa o JS em paralelo com o CSS (LCP) -->
+    <link rel="preload" href="Controlefinanceiro.js?v=19.18" as="script"> <!-- v18.37: baixa o JS em paralelo com o CSS (LCP) -->
     <!-- v18.40: CSS crítico (primeira pintura do Início e do balão do tutorial). O CSS completo carrega no fim do <body>, sem bloquear a pintura.
          Gerar de novo quando mudar o HTML ou o CSS do Início ou do balão (ver REGRA 3 em REGRAS-DO-PROJETO.md). -->
-    <link rel="preload" href="Controlefinanceiro.css?v=19.15" as="style">
+    <link rel="preload" href="Controlefinanceiro.css?v=19.18" as="style">
     <style id="css-critico">:root { color-scheme: dark; --esp-1: 4px; --esp-2: 8px; --esp-3: 12px; --esp-4: 16px; --esp-5: 20px; --esp-6: 24px; --esp-card-y: clamp(var(--esp-4), 4vw, var(--esp-6)); --esp-card-x: clamp(var(--esp-3), 4.2vw, 26px); --pagina: #050506; --fundo: #09090B; --cartao: #111114; --icone: #1C1C21; --borda: #26262B; --texto: #F4F4F5; --texto-2: #A1A1AA; --dourado: #F0B93B; --roxo: #8B7CF6; --sucesso: #34D399; --erro: #FB7185; --texto-botao: #1A1405; }
 * { box-sizing: border-box; }
 body { margin: 0px; padding: 0px; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.6; text-rendering: optimizelegibility; color: var(--texto); background-color: var(--pagina); }
@@ -250,7 +250,7 @@ header .header-acoes { display: flex; align-items: center; gap: 8px; }
 .tut-foco.sem { outline: 0px; }
 #tutorial[hidden] { display: none; }
 #tutorial { position: fixed; inset: 0px; z-index: 190; }
-.tut-balao { position: fixed; z-index: 210; width: min(350px, -24px + 100vw); padding: 16px 18px 14px; background-color: var(--fundo); border: 1px solid var(--borda); border-radius: 18px; box-shadow: rgba(0, 0, 0, 0.55) 0px 24px 60px; transition: left 0.35s, top 0.35s; }
+.tut-balao { position: fixed; z-index: 210; width: min(350px, -24px + 100vw); padding: 16px 18px 14px; border-radius: 18px; transition: left 0.35s, top 0.35s; }
 .tut-balao.centro { width: min(410px, -24px + 100vw); text-align: center; }
 .tut-corpo { display: flex; align-items: flex-start; gap: 14px; }
 .tut-balao.centro .tut-corpo { flex-direction: column; align-items: center; }
@@ -327,10 +327,10 @@ a { color: var(--dourado); }
 svg { stroke-width: 1.8; }
 section { margin: 0px 0px 32px; padding: 0px; background: none; border: 0px; border-radius: 0px; }
 .vidro, .painel-card, .card-resumo, .item-menu, .config-box, .lista-despesas > li:not(.vazio), .sb-hero, .tela-corpo { position: relative; background: var(--vidro); border: 1px solid var(--vidro-borda); border-radius: 26px; backdrop-filter: var(--vidro-blur); box-shadow: var(--vidro-sombra); }
-.vidro::before, .painel-card::before, .card-resumo::before, .item-menu::before, .config-box::before, .lista-despesas > li:not(.vazio)::before, .sb-hero::before, .tela-corpo::before, .menu-lateral::before, .modal-caixa::before, .dialogo::before, .notificacao::before, .tut-balao::before, .barra-abas-interna::before, .pilula-mes::before, .botao-redondo::before, .botao-receita::before, form button[type="submit"]::before, .botao-icone::before, .botao-voltar::before, .tema-indicador::before, .vencimento::before, .vencimento-dia::before, .cot-resultado::before { content: ""; position: absolute; inset: 0px; z-index: 0; border-radius: inherit; pointer-events: none; padding: 1.2px; background: var(--reflexo); mask: linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px) content-box exclude, linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px); }
+.vidro::before, .painel-card::before, .card-resumo::before, .item-menu::before, .config-box::before, .lista-despesas > li:not(.vazio)::before, .sb-hero::before, .tela-corpo::before, .dialogo-detalhe .detalhe-item::before, .menu-lateral::before, .modal-caixa::before, .dialogo::before, .notificacao::before, .tut-balao::before, .faixa-outra-aba::before, .barra-abas-interna::before, .pilula-mes::before, .botao-redondo::before, .botao-receita::before, form button[type="submit"]::before, .botao-icone::before, .botao-voltar::before, .tema-indicador::before, .vencimento::before, .vencimento-dia::before, .cot-resultado::before { content: ""; position: absolute; inset: 0px; z-index: 0; border-radius: inherit; pointer-events: none; padding: 1.2px; background: var(--reflexo); mask: linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px) content-box exclude, linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px); }
 [data-tilt] { transition: transform 0.5s var(--curva), border-color 0.3s ease, background-color 0.25s ease; will-change: transform; }
 [data-tilt]::after { content: ""; position: absolute; inset: 0px; z-index: 0; border-radius: inherit; pointer-events: none; opacity: var(--luz, 0); transition: opacity 0.4s; background: radial-gradient(480px circle at var(--mx, 50%) var(--my, 50%), var(--luz-cor), transparent var(--luz-fim, 45%)); }
-.painel-card > *, .card-resumo > *, .item-menu > *, .config-box > *, .lista-despesas > li > *, .sb-hero > *, .tela-corpo > *, .vidro > * { position: relative; z-index: 1; }
+.painel-card > *, .card-resumo > *, .item-menu > *, .config-box > *, .lista-despesas > li > *, .sb-hero > *, .tela-corpo > *, .dialogo-detalhe .detalhe-item > *, .vidro > * { position: relative; z-index: 1; }
 @media (hover: hover) {
 .painel-card:hover, .vidro:hover { border-color: rgba(255, 255, 255, 0.16); }
 }
@@ -459,7 +459,7 @@ input:hover, select:hover, textarea:hover { border-color: var(--borda-forte); }
 }
 input:focus, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 0px; border-color: var(--dourado); box-shadow: 0 0 0 4px var(--dourado-suave); }
 input::placeholder, textarea::placeholder { color: var(--texto-3); opacity: 1; }
-.tut-balao { position: relative; background: var(--pop-bg); border: 1px solid var(--vidro-borda); border-radius: 26px; box-shadow: var(--vidro-sombra), 0 30px 70px -20px rgba(0, 0, 0, 0.6); }
+.tut-balao { position: relative; border-radius: 26px; }
 .tut-balao > * { position: relative; z-index: 1; }
 button:focus-visible, .item-menu:focus-visible, .menu-item:focus-visible, .aba:focus-visible, [role="button"]:focus-visible, .fluxo-coluna:focus-visible { outline: 2px solid var(--dourado); outline-offset: 3px; }
 @media (max-width: 1023px) {
@@ -578,6 +578,8 @@ body::after { content: none; }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
 .app-conteudo :is(.painel-card, .hero, .tela-corpo, .item-menu, .sb-hero), .menu-lateral, .barra-abas-interna { background-color: var(--lg-veu-sem-blur) !important; }
 }
+:is(.dialogo, .modal-caixa, .notificacao, .faixa-outra-aba, .tut-balao, .vb-dica, .ls-dica, .fluxo-dica, .cal-dica, .aviso-campo, .cs-janela, .dp-janela, .info-pop, .dica-app, .menu-dica) { background-color: var(--lg-veu-sem-blur); background-image: var(--lg-brilho); border: 1px solid var(--lg-borda); box-shadow: var(--lg-sombra); }
+:is(.dialogo, .modal:not(#conta) .modal-caixa, .notificacao, .faixa-outra-aba, .tut-balao, .dp-janela)::before { background: var(--lg-aro); padding: 1.3px; }
 :root { --halo: transparent; --luz-cor: rgba(255, 255, 255, 0.045); }
 .hero-halo { display: none !important; }
 .campos-receita-fixa[hidden], .receitas-fixas[hidden] { display: none !important; }
@@ -2780,7 +2782,7 @@ svg[viewbox="0 0 24 24"] { overflow: visible; stroke-linecap: round; stroke-line
 
     <!-- v18.3: gaveta do botão + (cada opção leva à tela que já existe) -->
     <div id="gaveta-novo" class="modal gaveta" hidden>
-        <div class="modal-caixa vidro" role="dialog" aria-modal="true" aria-labelledby="gaveta-novo-titulo" tabindex="-1">
+        <div class="modal-caixa" role="dialog" aria-modal="true" aria-labelledby="gaveta-novo-titulo" tabindex="-1">
             <div class="modal-topo">
                 <h3 id="gaveta-novo-titulo" class="titulo-com-ladrilho"><span class="ladrilho tom-dourado"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-aace9d"/></svg></span>Novo registro</h3>
                 <button type="button" id="fechar-gaveta-novo" class="botao-icone" aria-label="Fechar">
@@ -2835,13 +2837,13 @@ svg[viewbox="0 0 24 24"] { overflow: visible; stroke-linecap: round; stroke-line
 
     <!-- JavaScript do aplicativo -->
     <!-- v18.40: o JS só roda depois deste CSS (o navegador espera a folha anterior ao script) -->
-    <link rel="stylesheet" href="Controlefinanceiro.css?v=19.15">
-    <script src="rendimento.js?v=19.15"></script> <!-- v18.58: catálogo e cálculo de rendimento, os mesmos do simulador da landing -->
+    <link rel="stylesheet" href="Controlefinanceiro.css?v=19.18">
+    <script src="rendimento.js?v=19.18"></script> <!-- v18.58: catálogo e cálculo de rendimento, os mesmos do simulador da landing -->
     <script src="assets/sentry/sentry-browser-11.23.0.min.js"></script> <!-- v18.96: relatórios de erro (só erros, sem dados pessoais; ver erros.js) -->
-    <script src="erros.js?v=19.15"></script>
-    <script src="Controlefinanceiro-transicao.js?v=19.15"></script> <!-- v19.08: círculo da troca de tema (trocarTema) -->
-    <script src="Controlefinanceiro.js?v=19.15"></script>
-    <script src="elastico.js?v=19.15" defer></script>
+    <script src="erros.js?v=19.18"></script>
+    <script src="Controlefinanceiro-transicao.js?v=19.18"></script> <!-- v19.08: círculo da troca de tema (trocarTema) -->
+    <script src="Controlefinanceiro.js?v=19.18"></script>
+    <script src="elastico.js?v=19.18" defer></script>
 
 </body>
 </html>

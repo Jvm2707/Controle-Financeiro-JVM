@@ -23,6 +23,7 @@ Para evitar confusão: o projeto **não oferece API própria, SDK, CLI, servidor
 | Dados externos | APIs públicas de cotações: Banco Central do Brasil (SGS), AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi e Yahoo Finance |
 | Conta e sincronização (opcional) | Supabase (Auth e tabela `backups` com RLS), chamado pela API REST com `fetch`, sem SDK; Premium opcional pelo Mercado Pago (Checkout Pro e assinaturas), com a Edge Function `pagamento` conferindo o webhook (`x-signature`) e gravando a tabela `premium` (o app só lê o próprio registro); criptografia com Web Crypto (AES-GCM com chave aleatória gerada no aparelho) e compactação com `CompressionStream` |
 | Feedback | Web3Forms (envio da mensagem por e-mail ao autor) |
+| Detecção de cópias | Canarytoken "CSS cloned website" (canarytokens.org): uma imagem invisível pedida pelo CSS publicado do app e das telas de login avisa o responsável se o site for servido em outro domínio. Só na publicação; a pasta de testes não tem |
 | Relatórios de erro | Sentry, SDK oficial servido pelo próprio site (`assets/sentry/`), configurado em `erros.js`: só erros, sem dados pessoais |
 | Fontes | Geist, Geist Mono, Instrument Serif e Space Grotesk (licença OFL), hospedadas no próprio site em `assets/fontes/` |
 | Hospedagem | GitHub Pages, como site estático |

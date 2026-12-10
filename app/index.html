@@ -2163,7 +2163,9 @@ svg[viewbox="0 0 24 24"] { overflow: visible; stroke-linecap: round; stroke-line
                             <span>Rendimento (juros): <strong id="sim-juros" class="valor-positivo">R$ 0,00</strong></span>
                             <span tabindex="0" data-ajuda="Imposto de renda da renda fixa no resgate ao fim do prazo, pela tabela regressiva (22,5% até 180 dias, 20% até 360, 17,5% até 720 e 15% depois). Cada aporte conta pelo próprio prazo.">IR estimado: <strong id="sim-ir" class="valor-negativo">R$ 0,00</strong></span>
                             <span>Líquido no resgate: <strong id="sim-liquido">R$ 0,00</strong></span>
+                            <span tabindex="0" data-ajuda="O mesmo saldo e os mesmos aportes na poupança, que é isenta de IR. Usa a taxa publicada pelo Banco Central (0,5% ao mês mais a TR quando a Selic passa de 8,5% ao ano; Lei 8.177/1991, art. 12).">Na poupança: <strong id="sim-poupanca">R$ 0,00</strong></span>
                         </div>
+                        <p id="sim-poupanca-nota" class="sim-ajuda" aria-live="polite"></p>
                     </div>
 
                     <button type="button" id="sim-abrir-detalhe" class="botao-detalhe botao-com-icone" aria-expanded="false">

@@ -22,7 +22,7 @@ Planilhas exigem montar fórmulas e manter tudo à mão. Muitos aplicativos de f
 - **Cartões:** fatura atual, limite usado e disponível, melhor dia de compra, próximas faturas e pagamento da fatura inteira.
 - **Receitas:** receitas do mês e receitas recorrentes com reajuste de valor.
 - **Metas:** objetivos com valor e prazo, aportes e plano de quanto guardar por mês.
-- **Reserva e investimentos:** reserva de emergência, simulador de evolução, comparação de taxas ("Onde render mais"), cadastro por banco e produto com faixas de rendimento, investimentos com cotações públicas e resgates com estimativa de IR e IOF.
+- **Reserva e investimentos:** reserva de emergência, simulador de evolução, comparação de taxas ("Onde render mais"), cadastro por banco e produto com faixas de rendimento, investimentos com cotações públicas, resgates com estimativa de IR e IOF e a calculadora "Quanto preciso investir?" (quanto ter aplicado para o rendimento pagar um valor por mês).
 - **Relatórios:** evolução anual e semestral, balanço do mês, despesas por categoria, comparação entre meses, assinaturas e relatório mensal.
 - **Backup e exportação:** backup e restauração em arquivo, backup automático em uma pasta do computador, exportação das despesas em CSV e relatório do mês para imprimir ou salvar em PDF.
 - **App instalável:** pode ser instalado no celular ou no computador (PWA), funciona sem internet depois de aberto uma vez e pode lembrar vencimentos por notificação.

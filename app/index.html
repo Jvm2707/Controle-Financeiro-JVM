@@ -105,10 +105,10 @@
     <!-- v18.40: fontes no próprio site (assets/fontes). Aqui só a Geist, do texto da primeira pintura; as outras estão no início do Controlefinanceiro.css, para não disputar a rede com o JS -->
     <link rel="preload" href="assets/fontes/geist.woff2" as="font" type="font/woff2" crossorigin>
     <style>@font-face{font-family:'Geist';font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fontes/geist.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
-    <link rel="preload" href="Controlefinanceiro.js?v=19.19" as="script"> <!-- v18.37: baixa o JS em paralelo com o CSS (LCP) -->
+    <link rel="preload" href="Controlefinanceiro.js?v=19.20" as="script"> <!-- v18.37: baixa o JS em paralelo com o CSS (LCP) -->
     <!-- v18.40: CSS crítico (primeira pintura do Início e do balão do tutorial). O CSS completo carrega no fim do <body>, sem bloquear a pintura.
          Gerar de novo quando mudar o HTML ou o CSS do Início ou do balão (ver REGRA 3 em REGRAS-DO-PROJETO.md). -->
-    <link rel="preload" href="Controlefinanceiro.css?v=19.19" as="style">
+    <link rel="preload" href="Controlefinanceiro.css?v=19.20" as="style">
     <style id="css-critico">:root { color-scheme: dark; --esp-1: 4px; --esp-2: 8px; --esp-3: 12px; --esp-4: 16px; --esp-5: 20px; --esp-6: 24px; --esp-card-y: clamp(var(--esp-4), 4vw, var(--esp-6)); --esp-card-x: clamp(var(--esp-3), 4.2vw, 26px); --pagina: #050506; --fundo: #09090B; --cartao: #111114; --icone: #1C1C21; --borda: #26262B; --texto: #F4F4F5; --texto-2: #A1A1AA; --dourado: #F0B93B; --roxo: #8B7CF6; --sucesso: #34D399; --erro: #FB7185; --texto-botao: #1A1405; }
 * { box-sizing: border-box; }
 body { margin: 0px; padding: 0px; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.6; text-rendering: optimizelegibility; color: var(--texto); background-color: var(--pagina); }
@@ -1167,6 +1167,11 @@ svg[viewbox="0 0 24 24"] { overflow: visible; stroke-linecap: round; stroke-line
                 </div>
             </div>
 
+            <!-- v19.20: busca pelo nome, sempre visível (sem diferenciar acento e maiúscula) -->
+            <div class="busca-mov">
+                <label for="busca-mov">Buscar pelo nome</label>
+                <input type="search" id="busca-mov" placeholder="Nome do lançamento" autocomplete="off">
+            </div>
             <!-- v18.21: filtros no lugar do "Mostrar" (as opções dele estão em Tipo) -->
             <!-- v18.34: no celular os filtros ficam recolhidos neste botão (mostra quantos estão em uso) -->
             <button type="button" class="botao-secundario botao-filtros" id="botao-filtros-mov" aria-expanded="false" aria-controls="filtros-mov">
@@ -2833,13 +2838,13 @@ svg[viewbox="0 0 24 24"] { overflow: visible; stroke-linecap: round; stroke-line
 
     <!-- JavaScript do aplicativo -->
     <!-- v18.40: o JS só roda depois deste CSS (o navegador espera a folha anterior ao script) -->
-    <link rel="stylesheet" href="Controlefinanceiro.css?v=19.19">
-    <script src="rendimento.js?v=19.19"></script> <!-- v18.58: catálogo e cálculo de rendimento, os mesmos do simulador da landing -->
+    <link rel="stylesheet" href="Controlefinanceiro.css?v=19.20">
+    <script src="rendimento.js?v=19.20"></script> <!-- v18.58: catálogo e cálculo de rendimento, os mesmos do simulador da landing -->
     <script src="assets/sentry/sentry-browser-11.23.0.min.js"></script> <!-- v18.96: relatórios de erro (só erros, sem dados pessoais; ver erros.js) -->
-    <script src="erros.js?v=19.19"></script>
-    <script src="Controlefinanceiro-transicao.js?v=19.19"></script> <!-- v19.08: círculo da troca de tema (trocarTema) -->
-    <script src="Controlefinanceiro.js?v=19.19"></script>
-    <script src="elastico.js?v=19.19" defer></script>
+    <script src="erros.js?v=19.20"></script>
+    <script src="Controlefinanceiro-transicao.js?v=19.20"></script> <!-- v19.08: círculo da troca de tema (trocarTema) -->
+    <script src="Controlefinanceiro.js?v=19.20"></script>
+    <script src="elastico.js?v=19.20" defer></script>
 
 </body>
 </html>

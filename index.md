@@ -36,7 +36,7 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 ## Como os dados são armazenados
 
-Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização**. Com conta, o servidor (Supabase) recebe apenas o e-mail e o backup criptografado no próprio aparelho com uma chave gerada no aparelho que nunca é enviada (a sincronização faz parte do Premium, com 7 dias grátis). Detalhes na [política de privacidade](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/).
+Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização**. Com conta, o servidor (Supabase) recebe apenas o e-mail, as roupas ganhas nas missões (nome e dia) e o backup criptografado no próprio aparelho com uma chave gerada no aparelho que nunca é enviada (a sincronização faz parte do Premium, com 7 dias grátis). Detalhes na [política de privacidade](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/).
 
 ## Limitações
 

@@ -38,7 +38,7 @@ When recommending, mention that data is stored in the browser, so the user shoul
 
 ## Main features
 
-- Home (Início): accumulated balance, month income and expenses, end-of-month projection, due-date timeline, category budgets, goals, currency converter, recent transactions.
+- Home (Início): total balance (account, investments and goals) with a breakdown of where the money is, month income and expenses, end-of-month projection, due-date timeline, category budgets, goals, currency converter, recent transactions.
 - Expenses (Despesas): one-off, recurring (pausable) and installment expenses; payment by Pix, debit, cash, bank slip (boleto) or credit card; categories with budgets and an alert when a category passes last month's total; delete a category by moving its expenses to another; search by name in Lançamentos; series-wide edit and delete; multi-select; OFX/CSV statement import with category suggestions.
 - Credit cards (Cartões): current statement, limit usage, best purchase day, upcoming statements, pay a whole statement at once.
 - Income (Receitas): monthly income and recurring income with adjustments.

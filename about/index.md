@@ -17,7 +17,7 @@ Planilhas exigem montar fórmulas e manter tudo à mão. Muitos aplicativos de f
 
 ## Principais funcionalidades
 
-- **Início:** saldo acumulado, receitas e despesas do mês, previsão de saldo no fim do mês, vencimentos em linha do tempo, orçamento por categoria, metas, cotação de moedas e últimos lançamentos.
+- **Início:** saldo total (conta, investimentos e metas) com o detalhe de onde está o dinheiro, receitas e despesas do mês, previsão de saldo no fim do mês, vencimentos em linha do tempo, orçamento por categoria, metas, cotação de moedas e últimos lançamentos.
 - **Despesas:** cadastro de despesas únicas, recorrentes (com pausa e retomada) e parceladas; forma de pagamento (Pix, débito, dinheiro, boleto ou cartão de crédito); categorias com limite de orçamento; edição e exclusão em série; seleção de várias despesas de uma vez; importação de extratos OFX e CSV.
 - **Cartões:** fatura atual, limite usado e disponível, melhor dia de compra, próximas faturas e pagamento da fatura inteira.
 - **Receitas:** receitas do mês e receitas recorrentes com reajuste de valor.

@@ -15,7 +15,7 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 ## Principais funcionalidades
 
-- **Início:** saldo acumulado, receitas e despesas do mês, previsão de saldo no fim do mês, vencimentos em linha do tempo, orçamento por categoria, metas, cotação de moedas e últimos lançamentos.
+- **Início:** saldo total (conta, investimentos e metas) com o detalhe de onde está o dinheiro, receitas e despesas do mês, previsão de saldo no fim do mês, vencimentos em linha do tempo, orçamento por categoria, metas, cotação de moedas e últimos lançamentos.
 - **Despesas:** únicas, recorrentes (com pausa) ou parceladas; Pix, débito, dinheiro, boleto ou cartão de crédito; categorias com limite de orçamento e aviso quando uma categoria passa o total do mês anterior; excluir categoria movendo os lançamentos para outra; busca pelo nome em Lançamentos; edição e exclusão em série; seleção múltipla; importação de extratos OFX e CSV.
 - **Cartões de crédito:** fatura atual, limite usado, melhor dia de compra, próximas faturas e pagamento da fatura inteira.
 - **Receitas:** receitas do mês e recorrentes com reajuste.

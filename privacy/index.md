@@ -45,7 +45,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Notificação no celular: o endereço de inscrição do aparelho (Web Push) | Entregar a notificação | Até você desligar a opção, sair da conta neste aparelho ou o navegador cancelar a inscrição | Desligar em Conta → Lembretes |
 | E-mails parados ("Parar estes lembretes" ou "Parar todos os e-mails") | Não mandar o que você parou | Enquanto a conta existir | Apagar conta |
 | Roupas ganhas nas missões: só o nome da roupa (por exemplo, "papai-noel-falido") e o dia em que foi ganha. A carta e a meta ficam no aparelho | Mostrar as roupas e os temas ganhos em todos os seus aparelhos | Enquanto a conta existir | Apagar conta |
-| Datas dos avisos de renovação já enviados | Não mandar o mesmo aviso duas vezes | Enquanto a conta existir | Apagar conta |
+| Datas dos e-mails de conta já enviados (boas-vindas, renovação e reembolso) | Não mandar o mesmo aviso duas vezes | Enquanto a conta existir | Apagar conta |
 | Links de descadastro já usados (só um código aleatório do link, sem a conta) | Impedir que o mesmo link seja usado de novo | Sem prazo; não identifica ninguém | Não é necessário |
 
 **Valores, saldos, compras, categorias e descrições nunca vão para o servidor em forma legível.** Na sincronização, eles só saem do aparelho criptografados.
@@ -59,7 +59,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Supabase, conforme a [política do Supabase](https://supabase.com/privacy) | Conta, login, banco e funções do servidor | O que está na tabela da seção anterior. O Supabase envia o código de login ao seu e-mail. |
 | Google (opcional), conforme a [política do Google](https://policies.google.com/privacy) | Entrar com Google | O Google confirma sua identidade e informa ao Supabase o e-mail e o nome da conta Google. A senha da conta Google não passa pelo app. |
 | Mercado Pago (opcional), conforme a [política do Mercado Pago](https://www.mercadopago.com.br/privacidade) | Pagamento do Premium e reembolso | O plano, o valor e o e-mail da conta. Os dados do cartão são digitados no formulário ou na página do próprio Mercado Pago e **não passam pelo Bufunfa**. Ao abrir o formulário do cartão, o app carrega o script do Mercado Pago (`sdk.mercadopago.com`), que pode coletar dados técnicos do aparelho para prevenir fraude. |
-| Resend, conforme a [política do Resend](https://resend.com/legal/privacy-policy) | Enviar os e-mails de lembrete e de renovação | O seu e-mail e o texto do aviso, que diz só o que vence, sem valores. No máximo 20 e-mails por dia. |
+| Resend, conforme a [política do Resend](https://resend.com/legal/privacy-policy) | Enviar os e-mails de boas-vindas, lembrete, renovação e reembolso | O seu e-mail e o texto do aviso. Os lembretes dizem só o que vence, sem valores; os de renovação e reembolso informam o plano, a data e o valor. No máximo 20 e-mails por dia. |
 | Serviço de push do navegador (Google, Apple ou Mozilla) | Entregar a notificação no celular | O texto curto do aviso, sem valores. |
 | Web3Forms, que repassa ao responsável por e-mail | Formulário de sugestões, no Sobre | O tipo da mensagem, o texto escrito, a versão do app e se o envio foi pelo celular ou pelo computador. Nome e e-mail não são pedidos. |
 | Banco Central do Brasil, AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi e Yahoo Finance | Cotações de moedas, taxas e investimentos | Só códigos públicos (por exemplo `USD-BRL`, `PETR4`, `bitcoin`) e datas, **sem dados pessoais**. Na Brapi, o token informado por você acompanha o pedido. |
@@ -118,6 +118,7 @@ Os lembretes são opcionais e configurados em **Conta → Lembretes**. Quem calc
 - **Por e-mail ou no celular (Premium, com conta):** o servidor recebe só o que está na linha "Lembretes agendados" da tabela acima.
 - **Descadastro em 1 clique:** todo e-mail tem "Parar estes lembretes" e "Parar todos os e-mails", sem login.
 - **Desligar o push:** em Conta → Lembretes, desligue "Notificação no celular". O endereço do aparelho é apagado do servidor. Sair da conta neste aparelho também apaga.
+- **Boas-vindas e reembolso:** a conta nova recebe um e-mail de boas-vindas, uma vez. Quem tem um pagamento reembolsado recebe um e-mail com o plano, a data e o valor.
 - **Renovação ou fim do Premium:** todo assinante recebe um e-mail 7 dias antes, com a data e o valor. Esse aviso fica sempre ligado.
 
 ## Backups em arquivo

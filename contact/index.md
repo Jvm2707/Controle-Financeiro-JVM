@@ -4,11 +4,11 @@
 
 O Bufunfa é mantido por um desenvolvedor independente. Não há central de atendimento nem telefone. Os canais abaixo são os que realmente existem.
 
-**Responsável:** [NOME], CPF/CNPJ [CPF/CNPJ], [ENDEREÇO].
+**Responsável:** João Victor Monte de Souza Ramos, CPF 141.542.197-82.
 
 ## Suporte por e-mail
 
-Para dúvidas, problemas com pagamento, reembolso ou pedidos sobre os seus dados, escreva para **[E-MAIL]**.
+Para dúvidas, problemas com pagamento, reembolso ou pedidos sobre os seus dados, escreva para **falecom.bufunfa@gmail.com**.
 
 - **Prazo de resposta:** até 2 dias úteis. Pedidos sobre os seus dados pela LGPD são respondidos em até 15 dias.
 - Use, se possível, o mesmo e-mail da sua conta. Assim fica mais fácil encontrar a assinatura.
@@ -24,7 +24,7 @@ O formulário **não pede nome nem e-mail**, então **não há como responder** 
 
 ### Como peço o reembolso?
 
-Nos 7 dias seguintes à primeira compra do plano, abra **Conta → Assinatura** e toque em **Pedir reembolso**. O valor integral volta pelo Mercado Pago, sem precisar dizer o motivo. O prazo para o dinheiro aparecer depende do Mercado Pago e do seu banco. Se o botão não aparecer dentro do prazo, escreva para [E-MAIL].
+Nos 7 dias seguintes à primeira compra do plano, abra **Conta → Assinatura** e toque em **Pedir reembolso**. O valor integral volta pelo Mercado Pago, sem precisar dizer o motivo. O prazo para o dinheiro aparecer depende do Mercado Pago e do seu banco. Se o botão não aparecer dentro do prazo, escreva para falecom.bufunfa@gmail.com.
 
 ### Como cancelo?
 

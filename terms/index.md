@@ -4,7 +4,7 @@
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
-**Responsável:** [NOME], CPF/CNPJ [CPF/CNPJ], [ENDEREÇO]. Contato: [E-MAIL].
+**Responsável:** João Victor Monte de Souza Ramos, CPF 141.542.197-82. Contato: falecom.bufunfa@gmail.com.
 
 [TOC]
 
@@ -95,4 +95,4 @@ Mudanças relevantes são publicadas nesta página, com a nova data de atualiza�
 
 ## Contato
 
-Dúvidas sobre estes termos: [E-MAIL]. Outros canais estão na página de [contato](../contact/).
+Dúvidas sobre estes termos: falecom.bufunfa@gmail.com. Outros canais estão na página de [contato](../contact/).

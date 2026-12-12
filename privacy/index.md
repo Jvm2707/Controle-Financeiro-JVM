@@ -4,7 +4,7 @@
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
-**Responsável pelos dados (controlador):** [NOME], CPF/CNPJ [CPF/CNPJ], [ENDEREÇO]. Contato para privacidade: [E-MAIL].
+**Responsável pelos dados (controlador):** João Victor Monte de Souza Ramos, CPF 141.542.197-82. Contato para privacidade: falecom.bufunfa@gmail.com.
 
 [TOC]
 
@@ -21,7 +21,7 @@ Esta política descreve como o **Bufunfa** trata as informações de quem o usa,
 | Armazenamento do navegador | O que guarda |
 |---|---|
 | `localStorage` | Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação, roupa e som do Bufunfa), as roupas ganhas, a carta ao Papai Noel e os dias seguidos com registro (que liberam as roupas; ficam neste aparelho, fora do backup e da sincronização; com conta, as roupas ganhas também ficam na conta, como descrito abaixo), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com conta, guarda também o e-mail, o nome de exibição, como o Bufunfa te chama, o acabamento do cartão, os tokens de acesso da sessão e a versão e a data da última sincronização. Com o Premium, guarda uma cópia do plano, da situação e da validade, só para exibir na tela. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las. |
-| `sessionStorage` | Apenas a posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização. |
+| `sessionStorage` | A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; o plano escolhido ao sair para o pagamento no Mercado Pago, até a volta; e o e-mail da tela "Confirme seu e-mail", até a confirmação. Tudo some ao fechar a aba. |
 | `IndexedDB` | A referência da pasta escolhida para o backup automático e, se você tiver conta, a chave de criptografia da sincronização, guardada de forma que não pode ser copiada para fora do navegador. Não guarda valores financeiros. |
 | Cache do service worker | Os arquivos do próprio app (para funcionar sem internet) e, se você ativar os lembretes, uma lista com o nome, o valor e a data das contas que vencem nos próximos dias, usada para mostrar as notificações no próprio aparelho. |
 
@@ -99,7 +99,7 @@ Pela LGPD (art. 18), você pode, a qualquer momento:
 | Corrigir | **Conta → Editar perfil** (nome e como o Bufunfa te chama) e **Trocar e-mail**. Os dados financeiros você corrige no próprio app. |
 | Apagar | **Conta → Apagar conta** (nuvem) e **Sobre → Dados do app → Limpar dados deste navegador** (aparelho). |
 | Revogar o consentimento | Desligar a notificação no celular em **Conta → Lembretes**, ou usar o descadastro de qualquer e-mail. |
-| Saber com quem compartilhamos e tirar dúvidas | Esta página, ou pelo [E-MAIL]. |
+| Saber com quem compartilhamos e tirar dúvidas | Esta página, ou pelo falecom.bufunfa@gmail.com. |
 
 Pedidos por e-mail são respondidos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).
 
@@ -141,4 +141,4 @@ Mudanças que afetem a privacidade são publicadas nesta página, com a nova dat
 
 ## Contato
 
-Dúvidas sobre privacidade ou pedidos sobre os seus dados: [E-MAIL]. Outros canais estão na página de [contato](../contact/).
+Dúvidas sobre privacidade ou pedidos sobre os seus dados: falecom.bufunfa@gmail.com. Outros canais estão na página de [contato](../contact/).

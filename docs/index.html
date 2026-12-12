@@ -253,6 +253,7 @@ npx serve .
 <h2 id="conta-e-sincronizacao-opcional">Conta e sincronização (opcional)</h2>
 <ul>
 <li><strong>Login com senha (v19.42):</strong> principal. <code>/auth/v1/token?grant_type=password</code>, <code>/auth/v1/signup</code> (confirmação de e-mail obrigatória: sem sessão, tela "Confirme seu e-mail" e <code>/auth/v1/resend</code>), <code>/auth/v1/recover</code> (link volta com <code>type=recovery</code> e abre "Senha de entrada", <code>PUT /auth/v1/user</code>). Mínimo de 8 caracteres; erro genérico; espera crescente a partir da 5ª falha. A senha de entrada não participa da criptografia.</li>
+<li><strong>Confirmação do cadastro (v19.43):</strong> o e-mail de confirmação traz o código de 6 dígitos e o link. A tela "Confirme seu e-mail" aceita o código (<code>/auth/v1/verify</code> com <code>type: "signup"</code>) e reenvia com <code>/auth/v1/resend</code> (espera de 60 s). O e-mail fica no <code>sessionStorage</code> da aba até a confirmação. Entrar com conta não confirmada (<code>email_not_confirmed</code>) leva a essa tela.</li>
 <li><strong>Login por código (v18.79, opção secundária):</strong> código de 6 dígitos por e-mail (<code>/auth/v1/otp</code>, <code>create_user</code> só em Criar conta; <code>/auth/v1/verify</code> com <code>type: email</code>) ou o link do mesmo e-mail. Contas antigas com senha entram pelo código também.</li>
 <li><strong>O que vai para o servidor:</strong> o e-mail da conta (Supabase Auth) e uma linha na tabela <code>backups</code> com <code>dados_cifrados</code>, <code>iv</code>, <code>sal</code> e <code>versao</code>. Cada pessoa só lê e altera a própria linha (Row Level Security).</li>
 <li><strong>Entrar com Google (opcional):</strong> pelo OAuth do Supabase (<code>/auth/v1/authorize?provider=google</code>). O botão só aparece quando o provedor está ativo no painel (<code>/auth/v1/settings</code>). Num aparelho novo, os dados abrem pela aprovação ou pelo código de emergência.</li>
@@ -299,7 +300,7 @@ npx serve .
             <a href="../llms.txt">llms.txt</a>
             <a href="../sitemap.xml">Sitemap</a>
         </nav>
-        <p>Responsável: [NOME] · CPF/CNPJ [CPF/CNPJ] · [ENDEREÇO] · <a href="mailto:[E-MAIL]">[E-MAIL]</a></p>
+        <p>Responsável: João Victor Monte de Souza Ramos · CPF 141.542.197-82 · <a href="mailto:falecom.bufunfa@gmail.com">falecom.bufunfa@gmail.com</a></p>
         <p>Bufunfa · <a href="index.md">Esta página em Markdown</a> · <a href="https://github.com/jvm2707/Controle-Financeiro-JVM">Código no GitHub</a></p>
     </footer>
 </body>

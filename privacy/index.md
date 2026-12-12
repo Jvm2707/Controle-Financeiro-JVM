@@ -85,7 +85,7 @@ O Bufunfa **não vende, não aluga e não compartilha** dados para publicidade. 
 - **Criptografia de ponta a ponta:** o backup é compactado e criptografado no aparelho com AES-GCM de 256 bits. A chave é gerada no próprio aparelho, fica guardada nele e nunca é enviada em claro. O código do e-mail só prova quem você é: ele não abre os dados.
 - **Aprovação entre aparelhos:** o aparelho novo mostra um código de 4 dígitos; no aparelho que já tem os dados, você confere o código e toca em Aprovar. A chave viaja cifrada entre os dois (ECDH P-256 + HKDF + AES-GCM). Nada é aprovado sem o seu toque.
 - **Código de emergência:** 20 caracteres, mostrado **uma única vez**, para você copiar ou baixar. Ele não é guardado: o servidor guarda só um verificador que não o revela e uma cópia da chave cifrada com ele.
-- **No servidor:** Row Level Security em todas as tabelas, a chave de serviço nunca vai para o app e o login é por código de 6 dígitos enviado ao e-mail (sem senha).
+- **No servidor:** Row Level Security em todas as tabelas, a chave de serviço nunca vai para o app e o login é por e-mail e senha (a senha vai só ao Supabase, que guarda apenas o hash; o app não a grava), por código de 6 dígitos enviado ao e-mail ou pelo Google. A senha de entrada não abre os dados criptografados.
 - **Se você perder todos os aparelhos e o código de emergência, os dados da nuvem não podem ser recuperados, nem pelo responsável.** Os dados de cada aparelho continuam nele.
 - Contas criadas antes da versão 3.0, que usavam uma senha de criptografia, digitam essa senha uma última vez; o app recriptografa o backup com uma chave nova e cria o código de emergência.
 

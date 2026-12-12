@@ -41,7 +41,7 @@ Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app fun
 ## Limitações
 
 - A sincronização entre aparelhos exige conta e é feita pelo backup inteiro: em caso de alteração nos dois lados, o app pergunta qual versão manter.
-- Login sem senha, por código no e-mail. Num aparelho novo, os dados abrem pela aprovação no aparelho que já os tem ou pelo código de emergência. Sem nenhum aparelho e sem o código, o backup da nuvem não pode ser aberto; os dados de cada aparelho continuam nele.
+- Login com e-mail e senha, código no e-mail ou Google. Num aparelho novo, os dados abrem pela aprovação no aparelho que já os tem ou pelo código de emergência. Sem nenhum aparelho e sem o código, o backup da nuvem não pode ser aberto; os dados de cada aparelho continuam nele.
 - Os dados no aparelho e o arquivo de backup JSON não são criptografados; só o backup enviado à nuvem é.
 - Limpar os dados do navegador apaga os dados do app.
 - Cotações dependem de serviços públicos de terceiros e podem falhar.

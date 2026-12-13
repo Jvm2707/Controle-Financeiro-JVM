@@ -11,7 +11,7 @@ Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o
 ## O que é o Bufunfa
 
 - O Bufunfa é um app web de controle financeiro pessoal: despesas, receitas, cartões, metas, reserva e investimentos.
-- Ele funciona sem cadastro, com os dados guardados no seu aparelho. A conta é opcional e serve para sincronizar aparelhos com backup criptografado de ponta a ponta.
+- Ele funciona sem cadastro, com os dados guardados no seu aparelho. A conta é opcional e serve para sincronizar aparelhos. Seus dados são guardados criptografados.
 - O uso grátis não tem prazo e não pede cartão.
 
 ## Idade
@@ -40,7 +40,7 @@ O plano vitalício é limitado a 100 vagas, contadas pelo servidor, e vale enqua
 
 O grátis faz tudo; o Premium sincroniza seus aparelhos, avisa você por e-mail e celular e deixa o app com a sua cara:
 
-- sincronização entre aparelhos, com criptografia de ponta a ponta;
+- sincronização entre aparelhos, com os dados guardados criptografados;
 - lembretes por e-mail e no celular (no plano grátis, os lembretes aparecem só no app);
 - os acabamentos ouro, prata e grafite do cartão Bufunfa (o plano grátis usa o básico);
 - as roupas Premium do Bufunfa (Magnata, Barão e Moletom);
@@ -85,7 +85,7 @@ Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Co
 ## Limite de responsabilidade
 
 - O app é oferecido como está. O responsável se esforça para mantê-lo funcionando e para corrigir erros, mas não garante que ele fique disponível o tempo todo nem que os serviços de terceiros (Supabase, Mercado Pago, Cloudflare, GitHub, provedores de cotações) funcionem sem falhas.
-- Como os dados ficam no seu aparelho e o backup da nuvem é criptografado com uma chave que só você tem, o responsável não consegue recuperar dados perdidos por limpeza do navegador, perda do aparelho sem backup ou perda do código de emergência.
+- Sem conta, os dados ficam só no seu aparelho: o responsável não consegue recuperar dados perdidos por limpeza do navegador ou perda do aparelho sem backup. Com conta, o backup da nuvem abre em um aparelho novo ao entrar na conta, porque a chave dele fica guardada no servidor (veja a [política de privacidade](../privacy/)).
 - O responsável não responde por decisões financeiras tomadas com base nas estimativas do app.
 - Nada nestes termos tira direitos que o Código de Defesa do Consumidor garante a você.
 

@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 10 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 13 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -11,7 +11,7 @@ Esta política descreve como o **Bufunfa** trata as informações de quem o usa,
 ## Resumo
 
 - **O app funciona sem cadastro.** Os dados financeiros ficam no seu aparelho. O responsável não recebe, não vê e não guarda esses dados.
-- **A conta é opcional.** Com ela, o servidor recebe o e-mail e um backup **criptografado no seu aparelho**, que nem o responsável nem o Supabase conseguem ler.
+- **A conta é opcional.** Com ela, o servidor recebe o e-mail e um backup **criptografado no seu aparelho**. **A chave que abre esse backup também fica guardada no nosso servidor**, protegida por outra chave, para você abrir os dados em um aparelho novo só entrando na conta. Por isso o servidor tem meios técnicos de abrir o backup; o código só usa essa chave para entregá-la à sua conta (veja [Segurança](#seguranca)).
 - **O Bufunfa não pede CPF.** O pagamento do Premium é feito pelo Mercado Pago, que pode pedir o CPF conforme as regras dele.
 - **Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.** O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio. O único serviço de monitoramento é o Sentry, que recebe só relatórios técnicos de erro (veja [Serviços externos](#servicos-externos)).
 - Você pode **baixar, corrigir e apagar** os seus dados pelo próprio app, a qualquer momento.
@@ -20,9 +20,9 @@ Esta política descreve como o **Bufunfa** trata as informações de quem o usa,
 
 | Armazenamento do navegador | O que guarda |
 |---|---|
-| `localStorage` | Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação, roupa e som do Bufunfa), as roupas ganhas, a carta ao Papai Noel e os dias seguidos com registro (que liberam as roupas; ficam neste aparelho, fora do backup e da sincronização; com conta, as roupas ganhas também ficam na conta, como descrito abaixo), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com conta, guarda também o e-mail, o nome de exibição, como o Bufunfa te chama, o acabamento do cartão, os tokens de acesso da sessão e a versão e a data da última sincronização. Com o Premium, guarda uma cópia do plano, da situação e da validade, só para exibir na tela. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las. |
+| `localStorage` | Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação, roupa e som do Bufunfa), as roupas ganhas, a carta ao Papai Noel e os dias seguidos com registro (que liberam as roupas; ficam neste aparelho, fora do backup e da sincronização; com conta, as roupas ganhas também ficam na conta, como descrito abaixo), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com conta, guarda também o e-mail, o nome de exibição, como o Bufunfa te chama, o acabamento do cartão, os tokens de acesso da sessão, a versão e a data da última sincronização, de qual conta são os dados deste navegador (para nunca enviá-los a outra conta sem perguntar) e o identificador e um segredo aleatório deste aparelho (para o servidor reconhecê-lo). Com o Premium, guarda uma cópia do plano, da situação e da validade, só para exibir na tela. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las. |
 | `sessionStorage` | A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; o plano escolhido ao sair para o pagamento no Mercado Pago, até a volta; e o e-mail da tela "Confirme seu e-mail", até a confirmação. Tudo some ao fechar a aba. |
-| `IndexedDB` | A referência da pasta escolhida para o backup automático e, se você tiver conta, a chave de criptografia da sincronização, guardada de forma que não pode ser copiada para fora do navegador. Não guarda valores financeiros. |
+| `IndexedDB` | A referência da pasta escolhida para o backup automático e, se você tiver conta, a chave de criptografia da sincronização. Não guarda valores financeiros. |
 | Cache do service worker | Os arquivos do próprio app (para funcionar sem internet) e, se você ativar os lembretes, uma lista com o nome, o valor e a data das contas que vencem nos próximos dias, usada para mostrar as notificações no próprio aparelho. |
 
 Sem conta, nada disso é sincronizado entre aparelhos. Em uma janela anônima, tudo é apagado ao fechar a janela. **Os dados guardados no aparelho não são criptografados**: use o bloqueio do próprio aparelho.
@@ -35,20 +35,23 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 |---|---|---|---|
 | E-mail da conta, nome de exibição, como o Bufunfa te chama, acabamento do cartão e a marca de que o tutorial já foi visto | Entrar na conta e mostrar o seu perfil nos aparelhos | Enquanto a conta existir | Editar perfil, Trocar e-mail ou Apagar conta |
 | Backup criptografado (com o vetor de inicialização e o número da versão) | Sincronizar os aparelhos | Enquanto a conta existir | Apagar conta |
-| Código de emergência: só um verificador (HMAC com segredo do servidor) e uma cópia da chave cifrada com o próprio código | Abrir os dados se você perder todos os aparelhos | Enquanto a conta existir; gerar um código novo substitui o anterior | Apagar conta |
+| Código de emergência: só um verificador (HMAC com segredo do servidor) e uma cópia da chave cifrada com o próprio código | Entrar na conta e abrir os dados sem o e-mail | Enquanto a conta existir; gerar um código novo substitui o anterior | Apagar conta |
+| Chave dos dados, cifrada (AES-GCM) com uma chave que só as funções do servidor têm | Abrir os dados em um aparelho novo, só com o login (e o PIN, se você criar um) | Enquanto a conta existir | Apagar conta |
+| PIN (opcional): só um HMAC do PIN com um valor aleatório, o número de tentativas erradas e o fim do bloqueio. Pedido de PIN novo: só um HMAC do código enviado por e-mail e a validade | Conferir o PIN no servidor e bloquear por 15 minutos depois de 5 erros | Enquanto a conta existir; o código de PIN novo vale 10 minutos | Conta → Acesso → Tirar, ou Apagar conta |
+| Aparelhos conectados: nome do aparelho (como "Chrome no Windows"), data do primeiro e do último acesso, um verificador (HMAC) do segredo guardado no aparelho, a referência da sessão de login e, por 7 dias, um verificador do link "Não fui eu" | Reconhecer o aparelho, mostrar a lista em Conta → Aparelhos e desconectar um aparelho | Até desconectar o aparelho ou apagar a conta | Conta → Aparelhos → Desconectar, ou Apagar conta |
 | Pedido de aprovação de aparelho novo (nome do aparelho, como "Chrome no Windows", e chaves públicas temporárias) | Levar a chave, cifrada, ao aparelho novo | 10 minutos; é apagado na limpeza automática seguinte (a cada 15 minutos) ou assim que é usado | Sozinho |
 | Tentativas de "Perdi o acesso ao meu e-mail" (só um HMAC do e-mail e do IP) | Limitar tentativas | 1 dia | Sozinho |
 | Premium: plano, situação, validade, números do pagamento e da assinatura no Mercado Pago e o tema dos e-mails (claro ou escuro) | Liberar o Premium, avisar antes da renovação e escolher o visual dos e-mails | Enquanto a conta existir | Apagar conta |
 | Pagamentos: número no Mercado Pago, plano, situação, valor e data da aprovação | Recibos, reembolso e controle financeiro | Pelo prazo exigido por lei; depois de apagar a conta, ficam **sem ligação com ela** | Não são apagados com a conta (obrigação legal) |
 | Teste grátis usado: um código gerado a partir do e-mail (e, com Google, do identificador da conta Google), que não permite descobrir o e-mail | Evitar abuso do teste grátis | Guardado para evitar abuso do teste grátis, **sem ligação com a sua conta** depois de apagada | Não é apagado com a conta |
 | Lembretes agendados: tipo do aviso (por exemplo, "fatura vence"), data e hora do envio, data real da fatura, um rótulo curto que você escolheu (apelido do cartão ou nome da meta) e o canal | Mandar o e-mail ou a notificação na hora certa | Até o envio; os já enviados são apagados **30 dias depois** | Desligar o lembrete ou Apagar conta |
-| Notificação no celular: o endereço de inscrição do aparelho (Web Push) | Entregar a notificação | Até você desligar a opção, sair da conta neste aparelho ou o navegador cancelar a inscrição | Desligar em Conta → Lembretes |
+| Notificação no celular: o endereço de inscrição do aparelho (Web Push) | Entregar a notificação | Até você desligar a opção, sair da conta neste aparelho ou o navegador cancelar a inscrição | Desligar em Ajustar lembretes, no sino |
 | E-mails parados ("Parar estes lembretes" ou "Parar todos os e-mails") | Não mandar o que você parou | Enquanto a conta existir | Apagar conta |
 | Roupas ganhas nas missões: só o nome da roupa (por exemplo, "papai-noel-falido") e o dia em que foi ganha. A carta e a meta ficam no aparelho | Mostrar as roupas e os temas ganhos em todos os seus aparelhos | Enquanto a conta existir | Apagar conta |
 | Datas dos e-mails de conta já enviados (boas-vindas, renovação e reembolso) | Não mandar o mesmo aviso duas vezes | Enquanto a conta existir | Apagar conta |
 | Links de descadastro já usados (só um código aleatório do link, sem a conta) | Impedir que o mesmo link seja usado de novo | Sem prazo; não identifica ninguém | Não é necessário |
 
-**Valores, saldos, compras, categorias e descrições nunca vão para o servidor em forma legível.** Na sincronização, eles só saem do aparelho criptografados.
+**Valores, saldos, compras, categorias e descrições nunca vão para o servidor em forma legível.** Na sincronização, eles só saem do aparelho criptografados. A chave que abre esses dados fica guardada no servidor, como descrito acima.
 
 ## Serviços externos
 
@@ -59,7 +62,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Supabase, conforme a [política do Supabase](https://supabase.com/privacy) | Conta, login, banco e funções do servidor | O que está na tabela da seção anterior. O Supabase envia o código de login ao seu e-mail. |
 | Google (opcional), conforme a [política do Google](https://policies.google.com/privacy) | Entrar com Google | O Google confirma sua identidade e informa ao Supabase o e-mail e o nome da conta Google. A senha da conta Google não passa pelo app. |
 | Mercado Pago (opcional), conforme a [política do Mercado Pago](https://www.mercadopago.com.br/privacidade) | Pagamento do Premium e reembolso | O plano, o valor e o e-mail da conta. Os dados do cartão são digitados no formulário ou na página do próprio Mercado Pago e **não passam pelo Bufunfa**. Ao abrir o formulário do cartão, o app carrega o script do Mercado Pago (`sdk.mercadopago.com`), que pode coletar dados técnicos do aparelho para prevenir fraude. |
-| Resend, conforme a [política do Resend](https://resend.com/legal/privacy-policy) | Enviar os e-mails de boas-vindas, lembrete, renovação e reembolso | O seu e-mail e o texto do aviso. Os lembretes dizem só o que vence, sem valores; os de renovação e reembolso informam o plano, a data e o valor. No máximo 20 e-mails por dia. |
+| Resend, conforme a [política do Resend](https://resend.com/legal/privacy-policy) | Enviar os e-mails de boas-vindas, lembrete, renovação, reembolso e segurança | O seu e-mail e o texto do aviso. Os lembretes dizem só o que vence, sem valores; os de renovação e reembolso informam o plano, a data e o valor; o de aparelho novo informa o nome do aparelho, a data e o link "Não fui eu"; o de PIN novo leva o código de 6 números. No máximo 20 e-mails de lembrete por dia. |
 | Serviço de push do navegador (Google, Apple ou Mozilla) | Entregar a notificação no celular | O texto curto do aviso, sem valores. |
 | Web3Forms, que repassa ao responsável por e-mail | Formulário de sugestões, no Sobre | O tipo da mensagem, o texto escrito, a versão do app e se o envio foi pelo celular ou pelo computador. Nome e e-mail não são pedidos. |
 | Banco Central do Brasil, AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi e Yahoo Finance | Cotações de moedas, taxas e investimentos | Só códigos públicos (por exemplo `USD-BRL`, `PETR4`, `bitcoin`) e datas, **sem dados pessoais**. Na Brapi, o token informado por você acompanha o pedido. |
@@ -82,11 +85,14 @@ O Bufunfa **não vende, não aluga e não compartilha** dados para publicidade. 
 
 ## Segurança
 
-- **Criptografia de ponta a ponta:** o backup é compactado e criptografado no aparelho com AES-GCM de 256 bits. A chave é gerada no próprio aparelho, fica guardada nele e nunca é enviada em claro. O código do e-mail só prova quem você é: ele não abre os dados.
+- **Seus dados são guardados criptografados:** o backup é compactado e criptografado no aparelho com AES-GCM de 256 bits, com uma chave gerada no próprio aparelho.
+- **Guardamos a chave:** desde dezembro de 2026, uma cópia dessa chave fica no servidor, cifrada com AES-GCM por uma chave derivada de um segredo que só as funções do servidor têm (o app nunca recebe esse segredo). Ela é entregue só à sua conta logada: direto, em um aparelho já conhecido; em um aparelho novo, depois do PIN, se você tiver criado um. Isso vale para todas as contas, com ou sem PIN. **Assim, o Bufunfa tem meios técnicos de abrir o seu backup**; o código só usa a chave para entregá-la à sua conta.
+- **PIN (opcional):** 6 números, oferecido depois de confirmar o e-mail e pedido só em aparelho novo. É conferido no servidor, que guarda só um HMAC. Depois de 5 erros, fica bloqueado por 15 minutos. Esqueceu o PIN: um código de 6 números vai ao e-mail da conta e vale 10 minutos.
+- **Aviso de aparelho novo:** cada aparelho novo gera um e-mail "Foi você?". O link "Não fui eu" desconecta esse aparelho, encerra a conta em todos os aparelhos e, em contas com e-mail e senha, invalida a senha e manda um link para criar outra. Em contas só com Google, a página indica a troca da senha da conta Google.
 - **Aprovação entre aparelhos:** o aparelho novo mostra um código de 4 dígitos; no aparelho que já tem os dados, você confere o código e toca em Aprovar. A chave viaja cifrada entre os dois (ECDH P-256 + HKDF + AES-GCM). Nada é aprovado sem o seu toque.
 - **Código de emergência:** 20 caracteres, mostrado **uma única vez**, para você copiar ou baixar. Ele não é guardado: o servidor guarda só um verificador que não o revela e uma cópia da chave cifrada com ele.
 - **No servidor:** Row Level Security em todas as tabelas, a chave de serviço nunca vai para o app e o login é por e-mail e senha (a senha vai só ao Supabase, que guarda apenas o hash; o app não a grava), por código de 6 dígitos enviado ao e-mail ou pelo Google. A senha de entrada não abre os dados criptografados.
-- **Se você perder todos os aparelhos e o código de emergência, os dados da nuvem não podem ser recuperados, nem pelo responsável.** Os dados de cada aparelho continuam nele.
+- **Se você perder todos os aparelhos,** entrar na conta em um aparelho novo basta para abrir os dados da nuvem (com o PIN, se houver). Os dados de cada aparelho continuam nele.
 - Contas criadas antes da versão 3.0, que usavam uma senha de criptografia, digitam essa senha uma última vez; o app recriptografa o backup com uma chave nova e cria o código de emergência.
 
 ## Seus direitos
@@ -95,10 +101,10 @@ Pela LGPD (art. 18), você pode, a qualquer momento:
 
 | Direito | Como fazer |
 |---|---|
-| Acessar e baixar os seus dados | **Conta → Baixar meus dados**: gera na hora um arquivo com tudo o que o servidor guarda sobre você (conta, Premium, pagamentos, backup criptografado, lembretes, notificações, e-mails parados, avisos enviados, pedidos de aparelho e se o código de emergência está ativo) e os dados deste aparelho. Chaves e verificadores de segurança não entram no arquivo. |
+| Acessar e baixar os seus dados | **Conta → Baixar meus dados**: gera na hora um arquivo com tudo o que o servidor guarda sobre você (conta, Premium, pagamentos, backup criptografado, lembretes, notificações, e-mails parados, avisos enviados, pedidos de aparelho se o código de emergência está ativo, os aparelhos conectados e se a chave e o PIN estão no servidor) e os dados deste aparelho. Chaves e verificadores de segurança não entram no arquivo. |
 | Corrigir | **Conta → Editar perfil** (nome e como o Bufunfa te chama) e **Trocar e-mail**. Os dados financeiros você corrige no próprio app. |
 | Apagar | **Conta → Apagar conta** (nuvem) e **Sobre → Dados do app → Limpar dados deste navegador** (aparelho). |
-| Revogar o consentimento | Desligar a notificação no celular em **Conta → Lembretes**, ou usar o descadastro de qualquer e-mail. |
+| Revogar o consentimento | Desligar a notificação no celular em **Ajustar lembretes**, no sino, ou usar o descadastro de qualquer e-mail. |
 | Saber com quem compartilhamos e tirar dúvidas | Esta página, ou pelo falecom.bufunfa@gmail.com. |
 
 Pedidos por e-mail são respondidos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).
@@ -112,14 +118,15 @@ Pedidos por e-mail são respondidos em até 15 dias. Você também pode reclamar
 
 ## Notificações e e-mails
 
-Os lembretes são opcionais e configurados em **Conta → Lembretes**. Quem calcula os avisos é o próprio aparelho.
+Os lembretes são opcionais e configurados em **Ajustar lembretes**, no sino. Quem calcula os avisos é o próprio aparelho.
 
 - **No app (grátis):** os avisos aparecem no sino e, se você permitir, como notificação do navegador. Nada vai para o servidor.
 - **Por e-mail ou no celular (Premium, com conta):** o servidor recebe só o que está na linha "Lembretes agendados" da tabela acima.
 - **Descadastro em 1 clique:** todo e-mail tem "Parar estes lembretes" e "Parar todos os e-mails", sem login.
-- **Desligar o push:** em Conta → Lembretes, desligue "Notificação no celular". O endereço do aparelho é apagado do servidor. Sair da conta neste aparelho também apaga.
+- **Desligar o push:** em Ajustar lembretes, no sino, desligue "Notificação no celular". O endereço do aparelho é apagado do servidor. Sair da conta neste aparelho também apaga.
 - **Boas-vindas e reembolso:** a conta nova recebe um e-mail de boas-vindas, uma vez. Quem tem um pagamento reembolsado recebe um e-mail com o plano, a data e o valor.
 - **Renovação ou fim do Premium:** todo assinante recebe um e-mail 7 dias antes, com a data e o valor. Esse aviso fica sempre ligado.
+- **Aparelho novo e PIN novo:** são avisos de segurança, sem descadastro: cada aparelho novo gera o e-mail "Foi você?", e o pedido de PIN novo manda o código.
 
 ## Backups em arquivo
 
@@ -130,7 +137,7 @@ Os lembretes são opcionais e configurados em **Conta → Lembretes**. Quem calc
 
 ## Como apagar seus dados
 
-- **Nuvem:** Conta → Apagar conta. Apaga a conta, o backup, o código de emergência, o Premium, os lembretes, as inscrições de notificação, os e-mails parados e os avisos enviados. Se a renovação do mensal estiver ligada, ela é desligada antes. Ficam só, sem ligação com a conta: os registros de pagamento (obrigação legal) e o código do teste grátis (para evitar abuso). O Mercado Pago mantém os registros dele conforme a política dele.
+- **Nuvem:** Conta → Apagar conta. Apaga a conta, o backup, a chave guardada no servidor, o PIN, a lista de aparelhos, o código de emergência, o Premium, os lembretes, as inscrições de notificação, os e-mails parados e os avisos enviados. Se a renovação do mensal estiver ligada, ela é desligada antes. Ficam só, sem ligação com a conta: os registros de pagamento (obrigação legal) e o código do teste grátis (para evitar abuso). O Mercado Pago mantém os registros dele conforme a política dele.
 - **Aparelho:** Sobre → Dados do app → Limpar dados deste navegador, com dupla confirmação. Apagar os dados do site nas configurações do navegador também remove tudo.
 
 A exclusão não pode ser desfeita. Faça um backup antes, se quiser guardar uma cópia.

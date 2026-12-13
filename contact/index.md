@@ -36,7 +36,7 @@ Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. S�
 - **Perdeu também o acesso ao e-mail:** na tela de entrar, use **Perdi o acesso ao meu e-mail** com o código de emergência.
 - **Sem conta:** os dados ficam só no aparelho perdido. Se você tiver um arquivo de backup, use **Restaurar backup** no aparelho novo.
 
-Sem nenhum aparelho seu e sem o código de emergência, o backup da nuvem não pode ser aberto, nem pelo suporte: ele é criptografado com uma chave que só você tem.
+O backup da nuvem é guardado criptografado, e a chave dele fica no servidor: entrar na conta em um aparelho novo basta para abrir os dados (com o PIN, se você criou um). O suporte não abre o backup de ninguém.
 
 ### Como baixo os meus dados?
 

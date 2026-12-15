@@ -29,7 +29,7 @@
         --texto: #211A2D;
         --texto-2: #4F4660;
         --texto-3: #6E6580;
-        --dourado: #8A6608;
+        --dourado: #7A5C08; /* 19.57: o mesmo do app; 5,1:1 sobre o fundo */
         --dourado-suave: rgba(148, 112, 11, 0.1);
         --fundo-img: url("fundo-liquid-claro.webp");
         --veu: linear-gradient(180deg, rgba(233, 233, 238, 0.8), rgba(233, 233, 238, 0.93));
@@ -78,6 +78,7 @@ a:focus-visible { outline: 2px solid var(--dourado); outline-offset: 3px; border
     text-decoration: none;
 }
 .pular-conteudo:focus { top: 12px; }
+@media (prefers-color-scheme: light) { .pular-conteudo { color: #FFFFFF; } }
 
 .topo {
     display: flex;

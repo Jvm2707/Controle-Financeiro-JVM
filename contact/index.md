@@ -32,7 +32,7 @@ Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. S�
 
 ### Perdi o aparelho. E agora?
 
-- **Com conta e sincronização:** entre na conta em outro aparelho. Os dados abrem com a aprovação de outro aparelho seu ou com o **código de emergência**.
+- **Com conta e sincronização:** entre na conta em outro aparelho. Os dados abrem com o login e com o PIN, se você tiver criado um.
 - **Perdeu também o acesso ao e-mail:** na tela de entrar, use **Perdi o acesso ao meu e-mail** com o código de emergência.
 - **Sem conta:** os dados ficam só no aparelho perdido. Se você tiver um arquivo de backup, use **Restaurar backup** no aparelho novo.
 

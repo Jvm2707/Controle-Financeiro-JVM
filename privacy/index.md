@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 13 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 15 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -39,7 +39,6 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Chave dos dados, cifrada (AES-GCM) com uma chave que só as funções do servidor têm | Abrir os dados em um aparelho novo, só com o login (e o PIN, se você criar um) | Enquanto a conta existir | Apagar conta |
 | PIN (opcional): só um HMAC do PIN com um valor aleatório, o número de tentativas erradas e o fim do bloqueio. Pedido de PIN novo: só um HMAC do código enviado por e-mail e a validade | Conferir o PIN no servidor e bloquear por 15 minutos depois de 5 erros | Enquanto a conta existir; o código de PIN novo vale 10 minutos | Conta → Acesso → Tirar, ou Apagar conta |
 | Aparelhos conectados: nome do aparelho (como "Chrome no Windows"), data do primeiro e do último acesso, um verificador (HMAC) do segredo guardado no aparelho, a referência da sessão de login e, por 7 dias, um verificador do link "Não fui eu" | Reconhecer o aparelho, mostrar a lista em Conta → Aparelhos e desconectar um aparelho | Até desconectar o aparelho ou apagar a conta | Conta → Aparelhos → Desconectar, ou Apagar conta |
-| Pedido de aprovação de aparelho novo (nome do aparelho, como "Chrome no Windows", e chaves públicas temporárias) | Levar a chave, cifrada, ao aparelho novo | 10 minutos; é apagado na limpeza automática seguinte (a cada 15 minutos) ou assim que é usado | Sozinho |
 | Tentativas de "Perdi o acesso ao meu e-mail" (só um HMAC do e-mail e do IP) | Limitar tentativas | 1 dia | Sozinho |
 | Premium: plano, situação, validade, números do pagamento e da assinatura no Mercado Pago e o tema dos e-mails (claro ou escuro) | Liberar o Premium, avisar antes da renovação e escolher o visual dos e-mails | Enquanto a conta existir | Apagar conta |
 | Pagamentos: número no Mercado Pago, plano, situação, valor e data da aprovação | Recibos, reembolso e controle financeiro | Pelo prazo exigido por lei; depois de apagar a conta, ficam **sem ligação com ela** | Não são apagados com a conta (obrigação legal) |
@@ -87,9 +86,8 @@ O Bufunfa **não vende, não aluga e não compartilha** dados para publicidade. 
 
 - **Seus dados são guardados criptografados:** o backup é compactado e criptografado no aparelho com AES-GCM de 256 bits, com uma chave gerada no próprio aparelho.
 - **Guardamos a chave:** desde dezembro de 2026, uma cópia dessa chave fica no servidor, cifrada com AES-GCM por uma chave derivada de um segredo que só as funções do servidor têm (o app nunca recebe esse segredo). Ela é entregue só à sua conta logada: direto, em um aparelho já conhecido; em um aparelho novo, depois do PIN, se você tiver criado um. Isso vale para todas as contas, com ou sem PIN. **Assim, o Bufunfa tem meios técnicos de abrir o seu backup**; o código só usa a chave para entregá-la à sua conta.
-- **PIN (opcional):** 6 números, oferecido depois de confirmar o e-mail e pedido só em aparelho novo. É conferido no servidor, que guarda só um HMAC. Depois de 5 erros, fica bloqueado por 15 minutos. Esqueceu o PIN: um código de 6 números vai ao e-mail da conta e vale 10 minutos.
+- **PIN (opcional):** 6 números, oferecido depois de confirmar o e-mail e pedido só em aparelho novo. É conferido no servidor, que guarda só um HMAC. Depois de 5 erros, fica bloqueado por 15 minutos. Trocar ou tirar o PIN pede o PIN atual. Esqueceu o PIN: um código de 6 números vai ao e-mail da conta e vale 10 minutos.
 - **Aviso de aparelho novo:** cada aparelho novo gera um e-mail "Foi você?". O link "Não fui eu" desconecta esse aparelho, encerra a conta em todos os aparelhos e, em contas com e-mail e senha, invalida a senha e manda um link para criar outra. Em contas só com Google, a página indica a troca da senha da conta Google.
-- **Aprovação entre aparelhos:** o aparelho novo mostra um código de 4 dígitos; no aparelho que já tem os dados, você confere o código e toca em Aprovar. A chave viaja cifrada entre os dois (ECDH P-256 + HKDF + AES-GCM). Nada é aprovado sem o seu toque.
 - **Código de emergência:** 20 caracteres, mostrado **uma única vez**, para você copiar ou baixar. Ele não é guardado: o servidor guarda só um verificador que não o revela e uma cópia da chave cifrada com ele.
 - **No servidor:** Row Level Security em todas as tabelas, a chave de serviço nunca vai para o app e o login é por e-mail e senha (a senha vai só ao Supabase, que guarda apenas o hash; o app não a grava), por código de 6 dígitos enviado ao e-mail ou pelo Google. A senha de entrada não abre os dados criptografados.
 - **Se você perder todos os aparelhos,** entrar na conta em um aparelho novo basta para abrir os dados da nuvem (com o PIN, se houver). Os dados de cada aparelho continuam nele.

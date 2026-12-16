@@ -18,7 +18,9 @@
 /assets/*
   Cache-Control: public, max-age=604800
 
+# Access-Control: os e-mails carregam as fontes a partir de outro domínio.
 /assets/fontes/*
+  Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=31536000, immutable
 
 # Endereços *.workers.dev: o Google não deve indexar (o SEO fica para o domínio próprio).

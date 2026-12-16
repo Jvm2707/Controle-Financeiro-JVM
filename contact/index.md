@@ -1,6 +1,6 @@
 # Contato e suporte
 
-*Última atualização: 4 de dezembro de 2026*
+*Última atualização: 16 de dezembro de 2026*
 
 O Bufunfa é mantido por um desenvolvedor independente. Não há central de atendimento nem telefone. Os canais abaixo são os que realmente existem.
 
@@ -28,7 +28,7 @@ Nos 7 dias seguintes à primeira compra do plano, abra **Conta → Assinatura** 
 
 ### Como cancelo?
 
-Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. São 2 toques. Nada mais é cobrado e o Premium continua até o fim do período já pago. O anual, o mês sem renovação e o vitalício não renovam, então não precisam ser cancelados.
+Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. São 2 toques. Nada mais é cobrado e o Premium continua até o fim do período já pago. Os planos sem renovação e o vitalício não precisam ser cancelados.
 
 ### Perdi o aparelho. E agora?
 

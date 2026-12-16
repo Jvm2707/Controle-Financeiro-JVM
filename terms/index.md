@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 15 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 16 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -31,10 +31,17 @@ Simulações, comparações de taxas, cotações, previsões do mês e respostas
 |---|---|---|---|
 | Mensal com renovação | R$ 14,90 por mês | Sim, até você desligar | Cartão de crédito |
 | Mensal sem renovação | R$ 14,90 por 1 mês | Não | Pix ou cartão, à vista |
-| Anual | R$ 94,90 no Pix ou R$ 99,90 no cartão, por 12 meses | Não | Pix ou cartão, à vista |
+| Anual com renovação | R$ 99,90 por ano | Sim, até você desligar | Cartão de crédito |
+| Anual sem renovação | R$ 94,90 no Pix ou R$ 99,90 no cartão, por 12 meses | Não | Pix ou cartão, à vista |
 | Vitalício de fundador | R$ 99,90 (50 primeiras vagas) ou R$ 149,00 (da 51ª à 100ª) | Não: pagamento único | Pix ou cartão, à vista |
 
-O plano vitalício é limitado a 100 vagas, contadas pelo servidor, e vale enquanto o Bufunfa estiver em operação. O preço é o da hora em que o pagamento foi criado. Se as vagas acabarem antes de o pagamento ser confirmado, o valor é devolvido inteiro pelo Mercado Pago. Os preços podem mudar para novas contratações. Quem tem o mensal com renovação é avisado por e-mail antes de qualquer reajuste.
+O plano vitalício é limitado a 100 vagas, contadas pelo servidor, e vale enquanto o Bufunfa estiver em operação. O preço é o da hora em que o pagamento foi criado. Se as vagas acabarem antes de o pagamento ser confirmado, o valor é devolvido inteiro pelo Mercado Pago. Os preços podem mudar para novas contratações. Quem tem renovação automática é avisado por e-mail antes de qualquer reajuste.
+
+A renovação automática vem **desligada**: só existe se você ligar o interruptor na tela de pagamento ou em Conta → Assinatura. Pix nunca renova sozinho.
+
+### Desconto no vitalício para quem já paga
+
+Quem tem meses pagos e ainda não usados recebe desconto ao passar para o vitalício: **50% do valor desses meses**, calculado pelo que você pagou de verdade e proporcional aos dias que faltam. O desconto vai até **40% do preço do vitalício** na hora da compra e aparece na tela antes de pagar. Os meses usados no desconto são substituídos pelo vitalício, e a renovação automática, se estiver ligada, é cancelada.
 
 ### O que o Premium inclui
 
@@ -61,22 +68,23 @@ Recursos marcados como **"Em breve"** ainda não existem e **não entram no pre�
 
 ### Pagamento e ativação
 
-- O pagamento é processado pelo Mercado Pago. O Bufunfa não recebe nem guarda dados de cartão. O Mercado Pago exige o CPF de quem paga: o app pede na tela de pagamento, repassa ao Mercado Pago e não guarda.
+- O pagamento é processado pelo Mercado Pago. O Bufunfa não recebe nem guarda dados de cartão. O Bufunfa pede seu CPF só na hora de pagar, porque o Mercado Pago exige para Pix e cartão. Ele é repassado ao Mercado Pago e não é guardado nem registrado no Bufunfa.
 - O Premium é ativado quando o Mercado Pago confirma o pagamento. Pagamentos com Pix podem levar alguns minutos.
 - O código Pix vale por cerca de 30 minutos. Depois disso ele expira e nada é cobrado.
 - Pagar o anual de novo antes do fim soma mais 12 meses. O mês sem renovação também soma ao período que você já tem.
+- Com a renovação automática, o Mercado Pago faz a primeira cobrança em cerca de 1 hora. Se você já tem um período pago, a primeira cobrança só acontece no fim dele.
 
 ### Aviso antes de cada renovação
 
-Todo assinante recebe um **e-mail 7 dias antes** da próxima cobrança do mensal, com a data e o valor, ou 7 dias antes do fim do plano, quando ele não renova. O aviso da cobrança sai sempre; o de fim do plano para com "Parar todos os e-mails".
+Antes de cada cobrança automática, você recebe um **e-mail com a data, o valor e o link para cancelar**: **7 dias antes** no anual e **3 dias antes** no mensal. Quando o plano não renova, o e-mail chega 7 dias antes do fim. O aviso da cobrança sai sempre; o de fim do plano para com "Parar todos os e-mails".
 
 ### Cancelar em 2 toques
 
-Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. Sem ligação, formulário, pesquisa ou oferta no caminho. Nada mais é cobrado, e o Premium continua até o fim do período já pago. Desligar a renovação é a única forma de cancelar: o anual, o mês sem renovação e o vitalício não precisam, porque não renovam. Apagar a conta também desliga a renovação.
+Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. Sem ligação, formulário, pesquisa ou oferta no caminho. Nada mais é cobrado, e o Premium continua até o fim do período já pago. Os planos sem renovação e o vitalício não precisam ser cancelados. Apagar a conta também desliga a renovação.
 
 ### Reembolso em 7 dias
 
-Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Consumidor, art. 49), o botão **Pedir reembolso**, em Conta → Assinatura, devolve pelo Mercado Pago o **valor integral** de todas as compras desse plano feitas no prazo, **sem perguntar o motivo**. Os dias pagos por elas terminam na hora e, no mensal, a renovação é desligada. Se houver um período pago antes, de outro plano, ele continua até o fim. Pagamentos estornados ou contestados encerram o Premium ligado a eles.
+Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Consumidor, art. 49), o botão **Pedir reembolso**, em Conta → Assinatura, devolve pelo Mercado Pago o **valor integral** de todas as compras desse plano feitas no prazo, **sem perguntar o motivo**. Os dias pagos por elas terminam na hora e, a renovação automática, se houver, é desligada. Se houver um período pago antes, de outro plano, ele continua até o fim. Pagamentos estornados ou contestados encerram o Premium ligado a eles.
 
 ## Suas responsabilidades
 

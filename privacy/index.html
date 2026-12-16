@@ -68,7 +68,7 @@
         <article class="cartao">
             <p class="sobretitulo">Privacidade</p>
 <h1 id="politica-de-privacidade">Política de privacidade</h1>
-<p><em>Última atualização: 15 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
+<p><em>Última atualização: 16 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
 <p>Esta política descreve como o <strong>Bufunfa</strong> trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no <a href="https://github.com/jvm2707/Controle-Financeiro-JVM">repositório do projeto</a>.</p>
 <p><strong>Responsável pelos dados (controlador):</strong> João Victor Monte de Souza Ramos, CPF 141.542.197-82. Contato para privacidade: falecom.bufunfa@gmail.com.</p>
 <nav class="toc" aria-label="Nesta página"><span class="toctitle">Nesta página</span><ul>
@@ -91,7 +91,7 @@
 <ul>
 <li><strong>O app funciona sem cadastro.</strong> Os dados financeiros ficam no seu aparelho. O responsável não recebe, não vê e não guarda esses dados.</li>
 <li><strong>A conta é opcional.</strong> Com ela, o servidor recebe o e-mail e um backup <strong>criptografado no seu aparelho</strong>. <strong>A chave que abre esse backup também fica guardada no nosso servidor</strong>, protegida por outra chave, para você abrir os dados em um aparelho novo só entrando na conta. Por isso o servidor tem meios técnicos de abrir o backup; o código só usa essa chave para entregá-la à sua conta (veja <a href="#seguranca">Segurança</a>).</li>
-<li><strong>O Bufunfa não guarda CPF nem cartão.</strong> O CPF só é pedido na tela de pagar o Premium, porque o Mercado Pago exige. Ele passa pelo nosso servidor só para chegar ao Mercado Pago e não é gravado. Os dados do cartão vão direto da tela para o Mercado Pago.</li>
+<li><strong>O Bufunfa não guarda CPF nem cartão.</strong> O Bufunfa pede seu CPF só na hora de pagar, porque o Mercado Pago exige para Pix e cartão. Ele é repassado ao Mercado Pago e não é guardado nem registrado no Bufunfa. Os dados do cartão vão direto da tela para o Mercado Pago.</li>
 <li><strong>Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.</strong> O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio. O único serviço de monitoramento é o Sentry, que recebe só relatórios técnicos de erro (veja <a href="#servicos-externos">Serviços externos</a>).</li>
 <li>Você pode <strong>baixar, corrigir e apagar</strong> os seus dados pelo próprio app, a qualquer momento.</li>
 </ul>
@@ -267,7 +267,7 @@
 <tr>
 <td>Mercado Pago (opcional), conforme a <a href="https://www.mercadopago.com.br/privacidade">política do Mercado Pago</a></td>
 <td>Pagamento do Premium e reembolso</td>
-<td>O plano, o valor, um código da sua conta, o e-mail da conta e o CPF de quem paga. No pagamento, o CPF vai do app para a nossa função no servidor, que o repassa ao Mercado Pago <strong>sem guardar nem registrar</strong>; com cartão, ele vai também direto da tela para o Mercado Pago. Número, validade e código de segurança do cartão são digitados em campos do próprio Mercado Pago, dentro da tela, e <strong>não passam pelo Bufunfa</strong>; o nome escrito no cartão vai da tela direto para o Mercado Pago. Pagar com Pix não carrega nada do Mercado Pago no seu navegador. O script dele (<code>sdk.mercadopago.com</code>) só é carregado quando você abre a aba Cartão ou o formulário do mensal com renovação, e pode coletar dados técnicos do aparelho para prevenir fraude.</td>
+<td>O plano, o valor, um código da sua conta, o e-mail da conta e o CPF de quem paga. No pagamento, o CPF vai do app para a nossa função no servidor, que o repassa ao Mercado Pago <strong>sem guardar nem registrar</strong>; com cartão, ele vai também direto da tela para o Mercado Pago. Número, validade e código de segurança do cartão são digitados em campos do próprio Mercado Pago, dentro da tela, e <strong>não passam pelo Bufunfa</strong>; o nome escrito no cartão vai da tela direto para o Mercado Pago. Pagar com Pix não carrega nada do Mercado Pago no seu navegador. O script dele (<code>sdk.mercadopago.com</code>) só é carregado quando você abre a aba Cartão, e pode coletar dados técnicos do aparelho para prevenir fraude.</td>
 </tr>
 <tr>
 <td>Resend, conforme a <a href="https://resend.com/legal/privacy-policy">política do Resend</a></td>
@@ -401,7 +401,7 @@
 <li><strong>Descadastro em 1 clique:</strong> todo e-mail tem "Parar estes lembretes" e "Parar todos os e-mails", sem login.</li>
 <li><strong>Desligar o push:</strong> em Ajustar lembretes, no sino, desligue "Notificação no celular". O endereço do aparelho é apagado do servidor. Sair da conta neste aparelho também apaga.</li>
 <li><strong>Boas-vindas e reembolso:</strong> a conta nova recebe um e-mail de boas-vindas, uma vez. Quem tem um pagamento reembolsado recebe um e-mail com o plano, a data e o valor.</li>
-<li><strong>Renovação ou fim do Premium:</strong> 7 dias antes, você recebe um e-mail com a data e o valor. O aviso da cobrança automática do mensal sai sempre; o de fim do Premium para com "Parar todos os e-mails" e também aparece no sino do app quando o plano é pago uma vez.</li>
+<li><strong>Renovação ou fim do Premium:</strong> você recebe um e-mail com a data e o valor, 7 dias antes da cobrança do anual ou do fim do plano e 3 dias antes da cobrança do mensal. O aviso da cobrança automática sai sempre; o de fim do Premium para com "Parar todos os e-mails" e também aparece no sino do app quando o plano é pago uma vez.</li>
 <li><strong>Aparelho novo e PIN novo:</strong> são avisos de segurança, sem descadastro: cada aparelho novo gera o e-mail "Foi você?", e o pedido de PIN novo manda o código.</li>
 </ul>
 <h2 id="backups-em-arquivo">Backups em arquivo</h2>
@@ -413,7 +413,7 @@
 </ul>
 <h2 id="como-apagar-seus-dados">Como apagar seus dados</h2>
 <ul>
-<li><strong>Nuvem:</strong> Conta → Apagar conta. Apaga a conta, o backup, a chave guardada no servidor, o PIN, a lista de aparelhos, o código de emergência, o Premium, os lembretes, as inscrições de notificação, os e-mails parados e os avisos enviados. Se a renovação do mensal estiver ligada, ela é desligada antes. Ficam só, sem ligação com a conta: os registros de pagamento (obrigação legal) e o código do teste grátis (para evitar abuso). O Mercado Pago mantém os registros dele conforme a política dele.</li>
+<li><strong>Nuvem:</strong> Conta → Apagar conta. Apaga a conta, o backup, a chave guardada no servidor, o PIN, a lista de aparelhos, o código de emergência, o Premium, os lembretes, as inscrições de notificação, os e-mails parados e os avisos enviados. Se a renovação automática estiver ligada, ela é desligada antes. Ficam só, sem ligação com a conta: os registros de pagamento (obrigação legal) e o código do teste grátis (para evitar abuso). O Mercado Pago mantém os registros dele conforme a política dele.</li>
 <li><strong>Aparelho:</strong> Sobre → Dados do app → Limpar dados deste navegador, com dupla confirmação. Apagar os dados do site nas configurações do navegador também remove tudo.</li>
 </ul>
 <p>A exclusão não pode ser desfeita. Faça um backup antes, se quiser guardar uma cópia.</p>

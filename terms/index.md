@@ -84,7 +84,7 @@ Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. Se
 
 ### Reembolso em 7 dias
 
-Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Consumidor, art. 49), o botão **Pedir reembolso**, em Conta → Assinatura, devolve pelo Mercado Pago o **valor integral** de todas as compras desse plano feitas no prazo, **sem perguntar o motivo**. Os dias pagos por elas terminam na hora e, a renovação automática, se houver, é desligada. Se houver um período pago antes, de outro plano, ele continua até o fim. Pagamentos estornados ou contestados encerram o Premium ligado a eles.
+Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Consumidor, art. 49), o botão **Pedir reembolso**, em Conta → Assinatura, devolve pelo Mercado Pago o **valor integral** de todas as compras desse plano feitas no prazo, **sem perguntar o motivo**. Os dias pagos por elas terminam na hora, e a renovação automática, se houver, é desligada. Se houver um período pago antes, de outro plano, ele continua até o fim. No reembolso do vitalício, os meses pagos que ele substituiu **voltam a valer** até a data em que terminariam, sem renovação automática. Pagamentos estornados ou contestados encerram o Premium ligado a eles.
 
 ## Suas responsabilidades
 

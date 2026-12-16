@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 7 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 15 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -30,11 +30,11 @@ Simulações, comparações de taxas, cotações, previsões do mês e respostas
 | Plano | Preço | Renova sozinho? | Forma de pagamento |
 |---|---|---|---|
 | Mensal com renovação | R$ 14,90 por mês | Sim, até você desligar | Cartão de crédito |
-| Mensal sem renovação | R$ 14,90 por 1 mês | Não | Pix ou cartão |
-| Anual | R$ 99,90 por 12 meses | Não | Pix ou cartão |
-| Vitalício de fundador | R$ 99,90 (50 primeiras vagas) ou R$ 149,00 (da 51ª à 100ª) | Não: pagamento único | Pix ou cartão |
+| Mensal sem renovação | R$ 14,90 por 1 mês | Não | Pix ou cartão, à vista |
+| Anual | R$ 94,90 no Pix ou R$ 99,90 no cartão, por 12 meses | Não | Pix ou cartão, à vista |
+| Vitalício de fundador | R$ 99,90 (50 primeiras vagas) ou R$ 149,00 (da 51ª à 100ª) | Não: pagamento único | Pix ou cartão, à vista |
 
-O plano vitalício é limitado a 100 vagas, contadas pelo servidor, e vale enquanto o Bufunfa estiver em operação. Os preços podem mudar para novas contratações. Quem tem o mensal com renovação é avisado por e-mail antes de qualquer reajuste.
+O plano vitalício é limitado a 100 vagas, contadas pelo servidor, e vale enquanto o Bufunfa estiver em operação. O preço é o da hora em que o pagamento foi criado. Se as vagas acabarem antes de o pagamento ser confirmado, o valor é devolvido inteiro pelo Mercado Pago. Os preços podem mudar para novas contratações. Quem tem o mensal com renovação é avisado por e-mail antes de qualquer reajuste.
 
 ### O que o Premium inclui
 
@@ -61,13 +61,14 @@ Recursos marcados como **"Em breve"** ainda não existem e **não entram no pre�
 
 ### Pagamento e ativação
 
-- O pagamento é processado pelo Mercado Pago. O Bufunfa não recebe nem guarda dados de cartão e não pede CPF; o Mercado Pago pode pedir, conforme as regras dele.
+- O pagamento é processado pelo Mercado Pago. O Bufunfa não recebe nem guarda dados de cartão. O Mercado Pago exige o CPF de quem paga: o app pede na tela de pagamento, repassa ao Mercado Pago e não guarda.
 - O Premium é ativado quando o Mercado Pago confirma o pagamento. Pagamentos com Pix podem levar alguns minutos.
+- O código Pix vale por cerca de 30 minutos. Depois disso ele expira e nada é cobrado.
 - Pagar o anual de novo antes do fim soma mais 12 meses. O mês sem renovação também soma ao período que você já tem.
 
 ### Aviso antes de cada renovação
 
-Todo assinante recebe um **e-mail 7 dias antes** da próxima cobrança do mensal, com a data e o valor, ou 7 dias antes do fim do plano, quando ele não renova. Esse aviso fica sempre ligado.
+Todo assinante recebe um **e-mail 7 dias antes** da próxima cobrança do mensal, com a data e o valor, ou 7 dias antes do fim do plano, quando ele não renova. O aviso da cobrança sai sempre; o de fim do plano para com "Parar todos os e-mails".
 
 ### Cancelar em 2 toques
 

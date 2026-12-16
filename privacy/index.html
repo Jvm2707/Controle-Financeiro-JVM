@@ -91,7 +91,7 @@
 <ul>
 <li><strong>O app funciona sem cadastro.</strong> Os dados financeiros ficam no seu aparelho. O responsável não recebe, não vê e não guarda esses dados.</li>
 <li><strong>A conta é opcional.</strong> Com ela, o servidor recebe o e-mail e um backup <strong>criptografado no seu aparelho</strong>. <strong>A chave que abre esse backup também fica guardada no nosso servidor</strong>, protegida por outra chave, para você abrir os dados em um aparelho novo só entrando na conta. Por isso o servidor tem meios técnicos de abrir o backup; o código só usa essa chave para entregá-la à sua conta (veja <a href="#seguranca">Segurança</a>).</li>
-<li><strong>O Bufunfa não pede CPF.</strong> O pagamento do Premium é feito pelo Mercado Pago, que pode pedir o CPF conforme as regras dele.</li>
+<li><strong>O Bufunfa não guarda CPF nem cartão.</strong> O CPF só é pedido na tela de pagar o Premium, porque o Mercado Pago exige. Ele passa pelo nosso servidor só para chegar ao Mercado Pago e não é gravado. Os dados do cartão vão direto da tela para o Mercado Pago.</li>
 <li><strong>Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.</strong> O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio. O único serviço de monitoramento é o Sentry, que recebe só relatórios técnicos de erro (veja <a href="#servicos-externos">Serviços externos</a>).</li>
 <li>Você pode <strong>baixar, corrigir e apagar</strong> os seus dados pelo próprio app, a qualquer momento.</li>
 </ul>
@@ -106,11 +106,11 @@
 <tbody>
 <tr>
 <td><code>localStorage</code></td>
-<td>Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação, roupa e som do Bufunfa), as roupas ganhas, a carta ao Papai Noel e os dias seguidos com registro (que liberam as roupas; ficam neste aparelho, fora do backup e da sincronização; com conta, as roupas ganhas também ficam na conta, como descrito abaixo), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com conta, guarda também o e-mail, o nome de exibição, como o Bufunfa te chama, o acabamento do cartão, os tokens de acesso da sessão, a versão e a data da última sincronização, de qual conta são os dados deste navegador (para nunca enviá-los a outra conta sem perguntar) e o identificador e um segredo aleatório deste aparelho (para o servidor reconhecê-lo). Com o Premium, guarda uma cópia do plano, da situação e da validade, só para exibir na tela. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las.</td>
+<td>Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação, roupa e som do Bufunfa), as roupas ganhas, a carta ao Papai Noel e os dias seguidos com registro (que liberam as roupas; ficam neste aparelho, fora do backup e da sincronização; com conta, as roupas ganhas também ficam na conta, como descrito abaixo), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com um pagamento do Premium em aberto, guarda o número dele, o plano e a validade, até a confirmação. Com conta, guarda também o e-mail, o nome de exibição, como o Bufunfa te chama, o acabamento do cartão, os tokens de acesso da sessão, a versão e a data da última sincronização, de qual conta são os dados deste navegador (para nunca enviá-los a outra conta sem perguntar) e o identificador e um segredo aleatório deste aparelho (para o servidor reconhecê-lo). Com o Premium, guarda uma cópia do plano, da situação e da validade, só para exibir na tela. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las.</td>
 </tr>
 <tr>
 <td><code>sessionStorage</code></td>
-<td>A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; o plano escolhido ao sair para o pagamento no Mercado Pago, até a volta; e o e-mail da tela "Confirme seu e-mail", até a confirmação. Tudo some ao fechar a aba.</td>
+<td>A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; e o e-mail da tela "Confirme seu e-mail", até a confirmação. Tudo some ao fechar a aba.</td>
 </tr>
 <tr>
 <td><code>IndexedDB</code></td>
@@ -184,7 +184,7 @@
 <td>Apagar conta</td>
 </tr>
 <tr>
-<td>Pagamentos: número no Mercado Pago, plano, situação, valor e data da aprovação</td>
+<td>Pagamentos, inclusive os iniciados e não pagos: número no Mercado Pago, plano, situação, valor e data da aprovação. <strong>Nunca o CPF nem dados do cartão</strong></td>
 <td>Recibos, reembolso e controle financeiro</td>
 <td>Pelo prazo exigido por lei; depois de apagar a conta, ficam <strong>sem ligação com ela</strong></td>
 <td>Não são apagados com a conta (obrigação legal)</td>
@@ -267,7 +267,7 @@
 <tr>
 <td>Mercado Pago (opcional), conforme a <a href="https://www.mercadopago.com.br/privacidade">política do Mercado Pago</a></td>
 <td>Pagamento do Premium e reembolso</td>
-<td>O plano, o valor e o e-mail da conta. Os dados do cartão são digitados no formulário ou na página do próprio Mercado Pago e <strong>não passam pelo Bufunfa</strong>. Ao abrir o formulário do cartão, o app carrega o script do Mercado Pago (<code>sdk.mercadopago.com</code>), que pode coletar dados técnicos do aparelho para prevenir fraude.</td>
+<td>O plano, o valor, um código da sua conta, o e-mail da conta e o CPF de quem paga. No pagamento, o CPF vai do app para a nossa função no servidor, que o repassa ao Mercado Pago <strong>sem guardar nem registrar</strong>; com cartão, ele vai também direto da tela para o Mercado Pago. Número, validade e código de segurança do cartão são digitados em campos do próprio Mercado Pago, dentro da tela, e <strong>não passam pelo Bufunfa</strong>; o nome escrito no cartão vai da tela direto para o Mercado Pago. Pagar com Pix não carrega nada do Mercado Pago no seu navegador. O script dele (<code>sdk.mercadopago.com</code>) só é carregado quando você abre a aba Cartão ou o formulário do mensal com renovação, e pode coletar dados técnicos do aparelho para prevenir fraude.</td>
 </tr>
 <tr>
 <td>Resend, conforme a <a href="https://resend.com/legal/privacy-policy">política do Resend</a></td>
@@ -401,7 +401,7 @@
 <li><strong>Descadastro em 1 clique:</strong> todo e-mail tem "Parar estes lembretes" e "Parar todos os e-mails", sem login.</li>
 <li><strong>Desligar o push:</strong> em Ajustar lembretes, no sino, desligue "Notificação no celular". O endereço do aparelho é apagado do servidor. Sair da conta neste aparelho também apaga.</li>
 <li><strong>Boas-vindas e reembolso:</strong> a conta nova recebe um e-mail de boas-vindas, uma vez. Quem tem um pagamento reembolsado recebe um e-mail com o plano, a data e o valor.</li>
-<li><strong>Renovação ou fim do Premium:</strong> todo assinante recebe um e-mail 7 dias antes, com a data e o valor. Esse aviso fica sempre ligado.</li>
+<li><strong>Renovação ou fim do Premium:</strong> 7 dias antes, você recebe um e-mail com a data e o valor. O aviso da cobrança automática do mensal sai sempre; o de fim do Premium para com "Parar todos os e-mails" e também aparece no sino do app quando o plano é pago uma vez.</li>
 <li><strong>Aparelho novo e PIN novo:</strong> são avisos de segurança, sem descadastro: cada aparelho novo gera o e-mail "Foi você?", e o pedido de PIN novo manda o código.</li>
 </ul>
 <h2 id="backups-em-arquivo">Backups em arquivo</h2>

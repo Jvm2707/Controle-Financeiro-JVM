@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 16 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 17 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -99,7 +99,7 @@ Pela LGPD (art. 18), você pode, a qualquer momento:
 
 | Direito | Como fazer |
 |---|---|
-| Acessar e baixar os seus dados | **Conta → Baixar meus dados**: gera na hora um arquivo com tudo o que o servidor guarda sobre você (conta, Premium, pagamentos, backup criptografado, lembretes, notificações, e-mails parados, avisos enviados, pedidos de aparelho se o código de emergência está ativo, os aparelhos conectados e se a chave e o PIN estão no servidor) e os dados deste aparelho. Chaves e verificadores de segurança não entram no arquivo. |
+| Acessar e baixar os seus dados | **Conta → Baixar meus dados**: gera na hora um arquivo com tudo o que o servidor guarda sobre você (conta, Premium, pagamentos, backup criptografado, lembretes, notificações, e-mails parados, avisos enviados, roupas ganhas, se o código de emergência está ativo, os aparelhos conectados e se a chave e o PIN estão no servidor) e os dados deste aparelho. Chaves e verificadores de segurança não entram no arquivo. |
 | Corrigir | **Conta → Editar perfil** (nome e como o Bufunfa te chama) e **Trocar e-mail**. Os dados financeiros você corrige no próprio app. |
 | Apagar | **Conta → Apagar conta** (nuvem) e **Sobre → Dados do app → Limpar dados deste navegador** (aparelho). |
 | Revogar o consentimento | Desligar a notificação no celular em **Ajustar lembretes**, no sino, ou usar o descadastro de qualquer e-mail. |

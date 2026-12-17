@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "19.72";
+const VERSAO = "19.73";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -55,20 +55,28 @@ const NUCLEO = [
     "./assets/bandeiras/hipercard.png"
 ];
 
+// Sem estes o app não abre: se um deles não baixar, a instalação falha e a versão anterior continua valendo
+const ESSENCIAL = ["./app/", "./Controlefinanceiro.css?v=" + VERSAO, "./rendimento.js?v=" + VERSAO, "./erros.js?v=" + VERSAO,
+    "./Controlefinanceiro-transicao.js?v=" + VERSAO, "./Controlefinanceiro.js?v=" + VERSAO, "./elastico.js?v=" + VERSAO];
+
 self.addEventListener("install", function(evento) {
     evento.waitUntil(
         caches.open(CACHE_APP).then(function(cache) {
-            // Um arquivo que faltar não impede a instalação do resto
-            return Promise.all(NUCLEO.map(function(url) { return cache.add(url).catch(function() {}); }));
+            return cache.addAll(ESSENCIAL.map(function(url) { return new Request(url, { cache: "reload" }); })).then(function() {
+                // Nos demais, um arquivo que faltar não impede a instalação
+                return Promise.all(NUCLEO.filter(function(url) { return ESSENCIAL.indexOf(url) < 0; }).map(function(url) { return cache.add(url).catch(function() {}); }));
+            });
         }).then(function() { return self.skipWaiting(); })
     );
 });
 
 self.addEventListener("activate", function(evento) {
+    // A versão anterior fica: uma tela já aberta nela ainda pede os arquivos dela. As mais antigas saem.
     // cf-fontes: cache das fontes do Google até a v18.39 (agora as fontes estão no cache do app)
     evento.waitUntil(
         caches.keys().then(function(nomes) {
-            return Promise.all(nomes.filter(function(n) { return (n.startsWith("cf-app-") && n !== CACHE_APP) || n === "cf-fontes"; }).map(function(n) { return caches.delete(n); }));
+            const antigos = nomes.filter(function(n) { return n.startsWith("cf-app-") && n !== CACHE_APP; }).slice(0, -1);
+            return Promise.all(antigos.concat("cf-fontes").map(function(n) { return caches.delete(n); }));
         }).then(function() { return self.clients.claim(); })
     );
 });
@@ -100,15 +108,21 @@ self.addEventListener("fetch", function(evento) {
                 }
                 return resposta;
             }).catch(function() {
-                return caches.match(pagina, { ignoreSearch: true }).then(function(r) { return r || caches.match("./app/"); });
+                // A da versão atual: a anterior também está guardada e viria primeiro numa busca em todos os caches
+                return caches.open(CACHE_APP).then(function(cache) {
+                    return cache.match(pagina, { ignoreSearch: true }).then(function(r) { return r || cache.match("./app/"); });
+                });
             })
         );
         return;
     }
 
-    // Arquivos do app: os guardados primeiro (o ?v= garante que a versão nova é outro arquivo)
+    // Arquivos do app: os guardados primeiro (o ?v= garante que a versão nova é outro arquivo).
+    // Na versão anterior só se procura o que tem ?v=: imagem sem número vem da versão atual ou da internet
     evento.respondWith(
-        caches.match(pedido).then(function(guardado) {
+        caches.open(CACHE_APP).then(function(cache) { return cache.match(pedido); }).then(function(atual) {
+            return atual || (url.search ? caches.match(pedido) : undefined);
+        }).then(function(guardado) {
             return guardado || fetch(pedido).then(function(resposta) {
                 if (resposta.ok) {
                     const copia = resposta.clone();

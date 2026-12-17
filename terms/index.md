@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 16 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 17 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -84,7 +84,7 @@ Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. Se
 
 ### Reembolso em 7 dias
 
-Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Consumidor, art. 49), o botão **Pedir reembolso**, em Conta → Assinatura, devolve pelo Mercado Pago o **valor integral** de todas as compras desse plano feitas no prazo, **sem perguntar o motivo**. Os dias pagos por elas terminam na hora, e a renovação automática, se houver, é desligada. Se houver um período pago antes, de outro plano, ele continua até o fim. No reembolso do vitalício, os meses pagos que ele substituiu **voltam a valer** até a data em que terminariam, sem renovação automática. Pagamentos estornados ou contestados encerram o Premium ligado a eles.
+Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Consumidor, art. 49), o botão **Pedir reembolso**, em Conta → Assinatura, devolve pelo Mercado Pago o **valor integral** de todas as compras desse plano feitas no prazo, **sem perguntar o motivo**. Os dias pagos por elas terminam na hora, e a renovação automática, se houver, é desligada. O prazo **recomeça** quando você compra depois de o Premium ter acabado, pelo fim do período ou por um reembolso, e vale só para as compras desse novo período. Comprar mais tempo do mesmo plano com o Premium valendo não abre novo prazo, nem as cobranças da renovação automática. Se houver um período pago antes, de outro plano, ele continua até o fim. No reembolso do vitalício, os meses pagos que ele substituiu **voltam a valer** até a data em que terminariam, sem renovação automática. Pagamentos estornados ou contestados encerram o Premium ligado a eles; quando é uma cobrança da renovação automática, ela também é desligada. O que foi pago em outras compras continua valendo.
 
 ## Suas responsabilidades
 

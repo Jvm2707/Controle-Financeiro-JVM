@@ -150,7 +150,7 @@
 <tr>
 <td>Código de emergência: só um verificador (HMAC com segredo do servidor) e uma cópia da chave cifrada com o próprio código</td>
 <td>Entrar na conta e abrir os dados sem o e-mail</td>
-<td>Enquanto a conta existir; gerar um código novo substitui o anterior</td>
+<td>Enquanto a conta existir; gerar um código novo substitui o anterior, e o link "Não fui eu" apaga o código criado depois que o aparelho entrou</td>
 <td>Apagar conta</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <li><strong>Seus dados são guardados criptografados:</strong> o backup é compactado e criptografado no aparelho com AES-GCM de 256 bits, com uma chave gerada no próprio aparelho.</li>
 <li><strong>Guardamos a chave:</strong> desde dezembro de 2026, uma cópia dessa chave fica no servidor, cifrada com AES-GCM por uma chave derivada de um segredo que só as funções do servidor têm (o app nunca recebe esse segredo). Ela é entregue só à sua conta logada: direto, em um aparelho já conhecido; em um aparelho novo, depois do PIN, se você tiver criado um. Isso vale para todas as contas, com ou sem PIN. <strong>Assim, o Bufunfa tem meios técnicos de abrir o seu backup</strong>; o código só usa a chave para entregá-la à sua conta.</li>
 <li><strong>PIN (opcional):</strong> 6 números, oferecido depois de confirmar o e-mail e pedido só em aparelho novo. É conferido no servidor, que guarda só um HMAC. Depois de 5 erros, fica bloqueado por 15 minutos. Trocar ou tirar o PIN pede o PIN atual. Esqueceu o PIN: um código de 6 números vai ao e-mail da conta e vale 10 minutos.</li>
-<li><strong>Aviso de aparelho novo:</strong> cada aparelho novo gera um e-mail "Foi você?". O link "Não fui eu" desconecta esse aparelho, encerra a conta em todos os aparelhos e, em contas com e-mail e senha, invalida a senha e manda um link para criar outra. Em contas só com Google, a página indica a troca da senha da conta Google.</li>
+<li><strong>Aviso de aparelho novo:</strong> cada aparelho novo gera um e-mail "Foi você?". O link "Não fui eu" desconecta esse aparelho, apaga o código de emergência criado depois que ele entrou, encerra a conta em todos os aparelhos e, em contas com e-mail e senha, invalida a senha e manda um link para criar outra. Em contas só com Google, a página indica a troca da senha da conta Google.</li>
 <li><strong>Código de emergência:</strong> 20 caracteres, mostrado <strong>uma única vez</strong>, para você copiar ou baixar. Ele não é guardado: o servidor guarda só um verificador que não o revela e uma cópia da chave cifrada com ele.</li>
 <li><strong>No servidor:</strong> Row Level Security em todas as tabelas, a chave de serviço nunca vai para o app e o login é por e-mail e senha (a senha vai só ao Supabase, que guarda apenas o hash; o app não a grava), por código de 6 dígitos enviado ao e-mail ou pelo Google. A senha de entrada não abre os dados criptografados.</li>
 <li><strong>Se você perder todos os aparelhos,</strong> entrar na conta em um aparelho novo basta para abrir os dados da nuvem (com o PIN, se houver). Os dados de cada aparelho continuam nele.</li>

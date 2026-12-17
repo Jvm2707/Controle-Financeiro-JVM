@@ -150,5 +150,6 @@ O repositório não declara uma licença de uso. Antes de reutilizar o código e
 
 - [Sobre o projeto](../about/)
 - [Política de privacidade](../privacy/)
+- [Termos de uso](../terms/)
 - [Guia para agentes de IA (llms.txt)](../llms.txt)
 - [Mapa do site (sitemap.xml)](../sitemap.xml)

@@ -1,7 +1,7 @@
 {
   "name": "Bufunfa · Controle financeiro grátis e offline",
   "short_name": "Bufunfa",
-  "description": "Controle financeiro pessoal: despesas, receitas, cartões, metas e investimentos. Seus dados ficam só no seu aparelho.",
+  "description": "Controle financeiro pessoal: despesas, receitas, cartões, metas e investimentos. Funciona sem cadastro e sem internet.",
   "lang": "pt-BR",
   "id": "./",
   "start_url": "./app/",

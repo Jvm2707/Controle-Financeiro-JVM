@@ -635,7 +635,7 @@ html.com-refracao .app-conteudo :is(.painel-card, .hero, .card-resumo, .tela-cor
 :root { --texto: #FAFAFB; --texto-2: #BEBEC7; --texto-3: #A5A5AF; --sombra-texto: 0 1px 1px rgba(0, 0, 0, 0.55), 0 0 1px rgba(0, 0, 0, 0.35); }
 .app-conteudo :is(.painel-cabecalho, .cabecalho-tela, .subtitulo-tela, .painel-card, .hero, .card-resumo, .item-menu, .item-meta, .tela-corpo, .sb-hero), .menu-lateral, .barra-abas-interna { text-shadow: var(--sombra-texto); }
 .saldo-brilho, .saldo-brilho-txt, .hero-valor-caixa::after, .app-conteudo :is(input, textarea, select), .app-conteudo :is(.botao-principal, .cf-chip.ativo) { text-shadow: none; }
-@media (max-width: 899.98px) {
+@media (max-width: 1023.98px) {
 .cabecalho-acoes .sino-caixa { display: none; }
 }
 @supports (-webkit-touch-callout: none) {
@@ -2459,7 +2459,7 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                 <div class="sb-hero-mascote" data-mascote="acenar"></div>
                 <div class="sb-hero-texto">
                     <span class="sb-selo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-d2562a"/></svg><span data-versao-texto></span></span>
-                    <h3>Seu dinheiro, em ordem!</h3>
+                    <h3>Seu dinheiro, em ordem.</h3>
                     <p>Um app simples para acompanhar receitas, despesas, metas e investimentos, tudo em um só lugar e só seu.</p>
                     <div class="sb-hero-acoes">
                         <button type="button" class="sb-botao" id="botao-rever-tutorial">
@@ -2573,7 +2573,7 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                     <input type="search" id="busca-glossario" placeholder="Buscar dúvida" autocomplete="off" aria-label="Buscar nas dúvidas e no glossário">
                     <div class="sb-acordeao sb-ajuda-lista" id="lista-duvidas" data-painel="duvidas" role="tabpanel">
                         <details><summary>Meus dados somem se eu fechar o site?</summary><p>Não. Eles ficam salvos no navegador. Só somem se você limpar os dados do site ou usar uma janela anônima.</p></details>
-                        <details><summary>Como uso em outro aparelho?</summary><p>Faça um backup em Mais › Backup, envie o arquivo .json para o outro aparelho e use "Restaurar backup".</p></details>
+                        <details><summary>Como uso em outro aparelho?</summary><p>Faça um backup em Mais › Backup, envie o arquivo .json para o outro aparelho e use "Restaurar backup". Com o Premium, a conta sincroniza os aparelhos automaticamente.</p></details>
                         <details><summary>Como funciona o backup automático?</summary><p>Em Backup, ative o backup automático e escolha a frequência. No Chrome ou Edge do computador, o arquivo é salvo na pasta escolhida; nos demais navegadores, é baixado automaticamente.</p></details>
                         <details><summary>Excluí um lançamento por engano. É possível desfazer?</summary><p>Sim. O aviso exibido logo após a exclusão traz o botão Desfazer, que restaura o que foi apagado.</p></details>
                         <details><summary>Como registrar um salário que entra todo mês?</summary><p>No botão +, escolha Receita e o tipo Recorrente. O valor passa a entrar automaticamente todo mês. Os reajustes ficam em Lançamentos › Receitas: cada um vale a partir do mês informado e não altera os meses anteriores.</p></details>
@@ -2610,7 +2610,7 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                         <svg class="icone-dourado" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-ffceac"/></svg>
                         <h3>Desenvolvimento</h3>
                     </div>
-                    <p>Feito do zero, sem framework e sem servidor. Estas são as tecnologias por trás do app:</p>
+                    <p>Feito do zero, sem framework. Estas são as tecnologias por trás do app:</p>
                     <div class="sb-tecnologias">
                         <div><span class="sb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-4db38f"/></svg></span><div><strong>HTML5</strong><span>Estrutura das páginas</span></div></div>
                         <div><span class="sb-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-5f5dfc"/></svg></span><div><strong>CSS3 · Liquid Glass</strong><span>backdrop-filter, color-mix(), máscaras e gradientes cônicos</span></div></div>
@@ -2647,7 +2647,7 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                             <button type="button" class="sb-seta" id="sb-ver-antiga" aria-label="Versão mais antiga"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
                         </div>
                         <div class="sb-filtros" id="sb-filtros-changelog" role="group" aria-label="Filtrar por tipo de mudança"></div>
-                        <div class="sb-linha-tempo" id="lista-changelog" role="tabpanel" aria-live="polite"></div>
+                        <div class="sb-linha-tempo" id="lista-changelog" role="tabpanel"></div>
                     </div>
                 </div>
 
@@ -2681,7 +2681,7 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                         </span>
                         <h3>Contato e feedback</h3>
                     </div>
-                    <p class="painel-subtitulo">Teve uma ideia ou encontrou um problema? Me conte!</p>
+                    <p class="painel-subtitulo">Envie sugestões ou relate um problema.</p>
                     <form id="form-feedback">
                         <p class="rotulo-campo">Sobre o que você quer falar?</p>
                         <div class="chips-prazo">
@@ -2867,6 +2867,8 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
 
     <!-- Janela: registrar ou editar cartão -->
     <!-- Barra inferior (celular) -->
+    <p id="anuncio-mes" class="so-leitor" aria-live="polite"></p>
+
     <nav class="barra-abas" aria-label="Menu principal">
         <div class="barra-abas-interna" id="barra-abas-itens"></div>
     </nav>

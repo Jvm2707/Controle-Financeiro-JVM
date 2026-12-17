@@ -35,7 +35,6 @@ const NUCLEO = [
     "./assets/fontes/instrument-serif-italico.woff2",
     "./assets/fontes/space-grotesk.woff2",
     "./assets/fontes/jetbrains-mono.woff2", // v18.56: números da landing
-    "./assets/logo-jvm.png",
     "./assets/logo-jvm-128.png",
     "./assets/pix-qr.svg", // v18.95: QR do Pix no card Apoie o Bufunfa
     "./assets/fundo-liquid-escuro.webp",
@@ -66,7 +65,10 @@ self.addEventListener("install", function(evento) {
                 // Nos demais, um arquivo que faltar não impede a instalação
                 return Promise.all(NUCLEO.filter(function(url) { return ESSENCIAL.indexOf(url) < 0; }).map(function(url) { return cache.add(url).catch(function() {}); }));
             });
-        }).then(function() { return self.skipWaiting(); })
+        }).then(function() { return self.skipWaiting(); }, function(erro) {
+            // o cache vazio de uma instalação que falhou ocuparia o lugar da versão anterior na próxima ativação
+            return caches.open(CACHE_APP).then(function(cache) { return cache.keys(); }).then(function(itens) { return itens.length ? false : caches.delete(CACHE_APP); }).then(function() { throw erro; });
+        })
     );
 });
 
@@ -164,7 +166,7 @@ async function verificarLembretes() {
         if (!titulo) continue;
         dados.avisados[item.id] = hoje;
         mudou = true;
-        await self.registration.showNotification(titulo, { body: corpo, tag: item.id, icon: "assets/icones/icone-192.png", badge: "assets/icones/icone-192.png" });
+        await self.registration.showNotification(titulo, { body: corpo, tag: item.id, icon: "assets/icones/icone-192.png", badge: "assets/icones/badge-96.png" });
     }
     if (mudou) await cache.put("lembretes.json", new Response(JSON.stringify(dados), { headers: { "Content-Type": "application/json" } }));
 }
@@ -179,7 +181,7 @@ self.addEventListener("push", function(evento) {
     try { dados = evento.data ? evento.data.json() : {}; } catch (erro) { /* corpo inválido: usa o texto padrão */ }
     evento.waitUntil(self.registration.showNotification(String(dados.titulo || "Bufunfa").slice(0, 80), {
         body: String(dados.corpo || "Você tem um lembrete. Abra o Bufunfa para ver.").slice(0, 200),
-        icon: "assets/icones/icone-192.png", badge: "assets/icones/icone-192.png", tag: "lembrete-" + String(dados.titulo || "")
+        icon: "assets/icones/icone-192.png", badge: "assets/icones/badge-96.png", tag: "lembrete-" + String(dados.titulo || "")
     }));
 });
 
@@ -194,7 +196,7 @@ self.addEventListener("notificationclick", function(evento) {
     evento.notification.close();
     evento.waitUntil(
         self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function(janelas) {
-            const aberta = janelas.find(function(j) { return j.url.startsWith(self.registration.scope); });
+            const aberta = janelas.find(function(j) { return j.url.startsWith(self.registration.scope + "app/"); }); // o app, não a landing
             if (aberta) return aberta.focus();
             return self.clients.openWindow("./app/");
         })

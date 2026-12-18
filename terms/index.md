@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 17 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 18 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -33,9 +33,9 @@ Simulações, comparações de taxas, cotações, previsões do mês e respostas
 | Mensal sem renovação | R$ 14,90 por 1 mês | Não | Pix ou cartão, à vista |
 | Anual com renovação | R$ 99,90 por ano | Sim, até você desligar | Cartão de crédito |
 | Anual sem renovação | R$ 94,90 no Pix ou R$ 99,90 no cartão, por 12 meses | Não | Pix ou cartão, à vista |
-| Vitalício de fundador | R$ 99,90 (50 primeiras vagas) ou R$ 149,00 (da 51ª à 100ª) | Não: pagamento único | Pix ou cartão, à vista |
+| Vitalício de fundador | R$ 159,90 | Não: pagamento único | Pix ou cartão, à vista |
 
-O plano vitalício é limitado a 100 vagas, contadas pelo servidor, e vale enquanto o Bufunfa estiver em operação. O preço é o da hora em que o pagamento foi criado. Se as vagas acabarem antes de o pagamento ser confirmado, o valor é devolvido inteiro pelo Mercado Pago. Os preços podem mudar para novas contratações. Quem tem renovação automática é avisado por e-mail antes de qualquer reajuste.
+O plano vitalício é limitado a 50 vagas, contadas pelo servidor, e vale enquanto o Bufunfa estiver em operação. O preço é o da hora em que o pagamento foi criado. Se as vagas acabarem antes de o pagamento ser confirmado, o valor é devolvido inteiro pelo Mercado Pago. Os preços podem mudar para novas contratações. Quem tem renovação automática é avisado por e-mail antes de qualquer reajuste.
 
 A renovação automática vem **desligada**: só existe se você ligar o interruptor na tela de pagamento ou em Conta → Assinatura. Pix nunca renova sozinho.
 

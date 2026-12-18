@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 17 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 18 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -123,7 +123,7 @@ Os lembretes são opcionais e configurados em **Ajustar lembretes**, no sino. Qu
 - **Descadastro em 1 clique:** todo e-mail tem "Parar estes lembretes" e "Parar todos os e-mails", sem login.
 - **Desligar o push:** em Ajustar lembretes, no sino, desligue "Notificação no celular". O endereço do aparelho é apagado do servidor. Sair da conta neste aparelho também apaga.
 - **Boas-vindas e reembolso:** a conta nova recebe um e-mail de boas-vindas, uma vez. Quem tem um pagamento reembolsado recebe um e-mail com o plano, a data e o valor.
-- **Renovação ou fim do Premium:** você recebe um e-mail com a data e o valor, 7 dias antes da cobrança do anual ou do fim do plano e 3 dias antes da cobrança do mensal. O aviso da cobrança automática sai sempre; o de fim do Premium para com "Parar todos os e-mails" e também aparece no sino do app quando o plano é pago uma vez.
+- **Renovação ou fim do Premium:** você recebe um e-mail com a data e o valor, 7 dias antes da cobrança do anual ou do fim do plano, 3 dias antes da cobrança do mensal e 2 dias antes do fim do teste grátis. O aviso da cobrança automática sai sempre; o de fim do Premium para com "Parar todos os e-mails" e também aparece no sino do app quando o plano é pago uma vez.
 - **Aparelho novo e PIN novo:** são avisos de segurança, sem descadastro: cada aparelho novo gera o e-mail "Foi você?", e o pedido de PIN novo manda o código.
 
 ## Backups em arquivo

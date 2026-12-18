@@ -76,7 +76,7 @@ Recursos marcados como **"Em breve"** ainda não existem e **não entram no pre�
 
 ### Aviso antes de cada renovação
 
-Antes de cada cobrança automática, você recebe um **e-mail com a data, o valor e o link para cancelar**: **7 dias antes** no anual e **3 dias antes** no mensal. Quando o plano não renova, o e-mail chega 7 dias antes do fim. O aviso da cobrança sai sempre; o de fim do plano para com "Parar todos os e-mails".
+Antes de cada cobrança automática, você recebe um **e-mail com a data, o valor e o link para cancelar**: **7 dias antes** no anual e **3 dias antes** no mensal. Quando o plano não renova, o e-mail chega 7 dias antes do fim; no teste grátis, 2 dias antes. O aviso da cobrança sai sempre; o de fim do plano para com "Parar todos os e-mails".
 
 ### Cancelar em 2 toques
 

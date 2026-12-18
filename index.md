@@ -30,7 +30,7 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 1. Abra o endereço do app no navegador do computador ou do celular.
 2. Na primeira visita, um tutorial curto e uma configuração inicial ajudam a cadastrar a receita e as contas fixas.
-3. Lance despesas, compras no cartão, receitas e aportes pelo botão **+**. As listas ficam em **Lançamentos** (Todos, Despesas, Receitas e Cartões).
+3. Lance despesas, compras no cartão, receitas e aportes pelo botão **+**. As listas ficam em **Lançamentos** (Todos, Despesas e Cartões); as receitas aparecem em Todos, com o filtro de tipo.
 4. Cadastre os cartões em **Lançamentos → Cartões** para que as compras caiam na fatura certa.
 5. Faça backups periódicos em **Backup** (no menu **Mais**, no celular, ou no menu lateral, no computador), principalmente antes de trocar de aparelho ou limpar o navegador.
 

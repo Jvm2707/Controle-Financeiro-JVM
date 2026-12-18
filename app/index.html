@@ -105,10 +105,10 @@
     <!-- v18.40: fontes no próprio site (assets/fontes). Aqui só a Geist, do texto da primeira pintura; as outras estão no início do Controlefinanceiro.css, para não disputar a rede com o JS -->
     <link rel="preload" href="assets/fontes/geist.woff2" as="font" type="font/woff2" crossorigin>
     <style>@font-face{font-family:'Geist';font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fontes/geist.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
-    <link rel="preload" href="Controlefinanceiro.js?v=19.74" as="script"> <!-- v18.37: baixa o JS em paralelo com o CSS (LCP) -->
+    <link rel="preload" href="Controlefinanceiro.js?v=19.79" as="script"> <!-- v18.37: baixa o JS em paralelo com o CSS (LCP) -->
     <!-- v18.40: CSS crítico (primeira pintura do Início e do balão do tutorial). O CSS completo carrega no fim do <body>, sem bloquear a pintura.
          Gerar de novo quando mudar o HTML ou o CSS do Início ou do balão (ver REGRA 3 em REGRAS-DO-PROJETO.md). -->
-    <link rel="preload" href="Controlefinanceiro.css?v=19.74" as="style">
+    <link rel="preload" href="Controlefinanceiro.css?v=19.79" as="style">
     <style id="css-critico">:root { color-scheme: dark; --esp-1: 4px; --esp-2: 8px; --esp-3: 12px; --esp-4: 16px; --esp-5: 20px; --esp-6: 24px; --esp-card-y: clamp(var(--esp-4), 4vw, var(--esp-6)); --esp-card-x: clamp(var(--esp-3), 4.2vw, 26px); --pagina: #050506; --fundo: #09090B; --cartao: #111114; --icone: #1C1C21; --borda: #26262B; --texto: #F4F4F5; --texto-2: #A1A1AA; --dourado: #F0B93B; --roxo: #8B7CF6; --sucesso: #34D399; --erro: #FB7185; --texto-botao: #1A1405; }
 * { box-sizing: border-box; }
 body { margin: 0px; padding: 0px; font-family: Inter, sans-serif; font-size: 16px; line-height: 1.6; text-rendering: optimizelegibility; color: var(--texto); background-color: var(--pagina); }
@@ -119,7 +119,6 @@ hr { display: none; }
 ::selection { color: rgb(255, 255, 255); background-color: var(--roxo); }
 header { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; max-width: 720px; margin: 0px auto; padding: 24px 16px 8px; }
 header h1 { margin: 0px; font-size: 1.35rem; font-weight: 700; letter-spacing: -0.3px; }
-header p { margin: 4px 0px 0px; font-size: 0.85rem; }
 .botao-tema { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; padding: 8px 12px; color: var(--texto); background-color: var(--fundo); border: 1px solid var(--borda); border-radius: 999px; font-size: 0.8rem; font-weight: 500; }
 .botao-tema:hover { background-color: var(--cartao); }
 .botao-tema svg { width: 16px; height: 16px; color: var(--dourado); }
@@ -291,7 +290,7 @@ header .botao-tema { padding: 8px 10px; }
 .cartao-info[hidden], .previa-parcelas[hidden] { display: none; }
 input[type="number"]::-webkit-outer-spin-button, input[type="number"]::-webkit-inner-spin-button { margin: 0px; appearance: none; }
 input[type="number"] { appearance: textfield; }
-:root { --fonte-texto: 'Geist', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; --fonte-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace; --fonte-num: 'Space Grotesk', 'Geist', system-ui, sans-serif; --fonte-serif: 'Instrument Serif', Georgia, serif; --pop-bg: rgba(12, 12, 15, 0.985); --overlay: rgba(5, 5, 6, 0.5); --tubo: rgba(255, 255, 255, 0.03); --pagina: #050506; --fundo: rgba(255, 255, 255, 0.02); --cartao: rgba(255, 255, 255, 0.025); --icone: rgba(255, 255, 255, 0.06); --borda: #1F1F24; --borda-forte: #34343B; --texto: #F4F4F5; --texto-2: #A1A1AA; --texto-3: #71717A; --dourado: #F0B93B; --dourado-suave: rgba(240, 185, 59, 0.10); --roxo: #8B7CF6; --roxo-suave: rgba(139, 124, 246, 0.12); --sucesso: #34D399; --sucesso-suave: rgba(52, 211, 153, 0.10); --erro: #FB7185; --erro-suave: rgba(251, 113, 133, 0.10); --texto-botao: #1A1405; --vidro: rgba(255, 255, 255, 0.012); --vidro-borda: rgba(255, 255, 255, 0.06); --vidro-blur: brightness(0.92) saturate(150%) contrast(1.05); --vidro-sombra: inset 0 0 0 1px rgba(255, 255, 255, 0.03),
+:root { --fonte-texto: 'Geist', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; --fonte-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace; --fonte-num: 'Space Grotesk', 'Geist', system-ui, sans-serif; --fonte-serif: 'Instrument Serif', Georgia, serif; --pop-bg: rgba(12, 12, 15, 0.985); --overlay: rgba(5, 5, 6, 0.5); --tubo: rgba(255, 255, 255, 0.03); --pagina: #050506; --fundo: rgba(255, 255, 255, 0.02); --cartao: rgba(255, 255, 255, 0.025); --icone: rgba(255, 255, 255, 0.06); --borda: #1F1F24; --borda-forte: #34343B; --texto: #F4F4F5; --texto-2: #A1A1AA; --texto-3: #71717A; --dourado: #F0B93B; --dourado-suave: rgba(240, 185, 59, 0.10); --roxo-texto: #BDB3FF; --roxo: #8B7CF6; --roxo-suave: rgba(139, 124, 246, 0.12); --sucesso: #34D399; --sucesso-suave: rgba(52, 211, 153, 0.10); --erro: #FB7185; --erro-suave: rgba(251, 113, 133, 0.10); --texto-botao: #1A1405; --vidro: rgba(255, 255, 255, 0.012); --vidro-borda: rgba(255, 255, 255, 0.06); --vidro-blur: brightness(0.92) saturate(150%) contrast(1.05); --vidro-sombra: inset 0 0 0 1px rgba(255, 255, 255, 0.03),
         inset 1.5px 1.5px 1px -1px rgba(255, 255, 255, 0.35),
         inset -1.5px -1.5px 1px -1px rgba(255, 255, 255, 0.22),
         0 18px 50px -20px rgba(0, 0, 0, 0.95); --vidro-ativo: rgba(255, 255, 255, 0.1); --vidro-sombra-ativo: inset 0 1px 0 rgba(255, 255, 255, 0.28),
@@ -327,7 +326,7 @@ a { color: var(--dourado); }
 svg { stroke-width: 1.8; }
 section { margin: 0px 0px 32px; padding: 0px; background: none; border: 0px; border-radius: 0px; }
 .vidro, .painel-card, .card-resumo, .item-menu, .config-box, .lista-despesas > li:not(.vazio), .sb-hero, .tela-corpo { position: relative; background: var(--vidro); border: 1px solid var(--vidro-borda); border-radius: 26px; backdrop-filter: var(--vidro-blur); box-shadow: var(--vidro-sombra); }
-.vidro::before, .painel-card::before, .card-resumo::before, .item-menu::before, .config-box::before, .lista-despesas > li:not(.vazio)::before, .sb-hero::before, .tela-corpo::before, .dialogo-detalhe .detalhe-item::before, .menu-lateral::before, .modal-caixa::before, .dialogo::before, .notificacao::before, .tut-balao::before, .faixa-outra-aba::before, .barra-abas-interna::before, .pilula-mes::before, .botao-redondo::before, .botao-receita::before, form button[type="submit"]::before, .botao-icone::before, .botao-voltar::before, .tema-indicador::before, .vencimento::before, .vencimento-dia::before, .cot-resultado::before { content: ""; position: absolute; inset: 0px; z-index: 0; border-radius: inherit; pointer-events: none; padding: 1.2px; background: var(--reflexo); mask: linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px) content-box exclude, linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px); }
+.vidro::before, .painel-card::before, .card-resumo::before, .item-menu::before, .config-box::before, .lista-despesas > li:not(.vazio)::before, .sb-hero::before, .tela-corpo::before, .dialogo-detalhe .detalhe-item::before, .menu-lateral::before, .modal-caixa::before, .dialogo::before, .notificacao::before, .tut-balao::before, .faixa-outra-aba::before, .barra-abas-interna::before, .botao-redondo::before, .botao-receita::before, .botao-principal::before, form button[type="submit"]::before, .botao-icone::before, .botao-voltar::before, .tema-indicador::before, .vencimento::before, .vencimento-dia::before, .cot-resultado::before { content: ""; position: absolute; inset: 0px; z-index: 0; border-radius: inherit; pointer-events: none; padding: 1.2px; background: var(--reflexo); mask: linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px) content-box exclude, linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px); }
 [data-tilt] { transition: transform 0.5s var(--curva), border-color 0.3s ease, background-color 0.25s ease; will-change: transform; }
 [data-tilt]::after { content: ""; position: absolute; inset: 0px; z-index: 0; border-radius: inherit; pointer-events: none; opacity: var(--luz, 0); transition: opacity 0.4s; background: radial-gradient(480px circle at var(--mx, 50%) var(--my, 50%), var(--luz-cor), transparent var(--luz-fim, 45%)); }
 .painel-card > *, .card-resumo > *, .item-menu > *, .config-box > *, .lista-despesas > li > *, .sb-hero > *, .tela-corpo > *, .dialogo-detalhe .detalhe-item > *, .vidro > * { position: relative; z-index: 1; }
@@ -356,7 +355,6 @@ main > section, main > section:not(.painel-largo) { max-width: 1220px; margin-le
 header { padding: 20px 16px 4px; }
 header h1 { font-size: 19px; font-weight: 500; letter-spacing: -0.02em; }
 header h1 span { color: var(--dourado); font-weight: 600; }
-header p { color: var(--texto-3); font-size: 12.5px; }
 .header-acoes .botao-tema { width: 38px; height: 38px; padding: 0px; justify-content: center; border-radius: 999px; }
 .header-acoes .botao-tema .texto-tema, .header-acoes .botao-sobre span { display: none; }
 .barra-abas { padding: 6px 10px calc(10px + env(safe-area-inset-bottom)); background: none; border: 0px; pointer-events: none; }
@@ -407,7 +405,7 @@ main > section:not([hidden]) .inicio-corpo > *, main > section:not([hidden]) .pa
 .liquido-misto { --tom: var(--roxo); background: linear-gradient(180deg, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0) 50%),
         linear-gradient(90deg, color-mix(in oklch, var(--dourado) 70%, transparent), color-mix(in oklch, var(--roxo) 80%, transparent)); }
 .hero-lado { position: relative; display: grid; grid-template-columns: minmax(0px, 1fr); grid-template-rows: 1fr 1fr; gap: 0px; margin: -1px 0px 0px -1px; border-top: 1px solid var(--borda); border-left: 1px solid var(--borda); }
-.hero-item, .hero-item.card-clicavel { display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 26px 30px; background: transparent; border: 0px; border-radius: 0px; box-shadow: none; backdrop-filter: none; cursor: pointer; transition: background-color 0.25s; }
+.hero-item, .hero-item.card-clicavel { display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 26px 30px; background: none; border: 0px; border-radius: 0px; box-shadow: none; backdrop-filter: none; cursor: pointer; transition: background-color 0.25s; }
 .hero-item::before { display: none; }
 .hero-item + .hero-item { border-top: 1px solid var(--borda); }
 .hero-item:hover { background: rgba(255, 255, 255, 0.024); }
@@ -423,6 +421,16 @@ main > section:not([hidden]) .inicio-corpo > *, main > section:not([hidden]) .pa
 .card-cabeca-mono { color: var(--texto-3); font-family: var(--fonte-mono); font-size: 11.5px; }
 .painel-card { padding: var(--esp-card-y) var(--esp-card-x); border-radius: 26px; }
 .painel-trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+@media (min-width: 1180px) {
+.painel-trio { grid-template-columns: repeat(3, minmax(0px, 1fr)); }
+}
+@media (min-width: 640px) and (max-width: 1179px) {
+.painel-trio { grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+.painel-trio > :last-child:nth-child(2n+1) { grid-column: 1 / -1; }
+}
+@media (max-width: 639px) {
+.painel-trio { grid-template-columns: minmax(0px, 1fr); }
+}
 .painel-trio > .painel-card { display: flex; flex-direction: column; }
 .painel-duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 18px; }
 .link-rodape { align-self: flex-start; margin-top: auto; padding-top: 20px; }
@@ -432,7 +440,7 @@ main > section:not([hidden]) .inicio-corpo > *, main > section:not([hidden]) .pa
 #card-cotacao label, .card-cotacao label { margin: 0px 0px 8px; color: var(--texto-2); font-size: 12.5px; font-weight: 400; letter-spacing: 0px; text-transform: none; }
 #card-cotacao .grade-campos { gap: 10px; margin-bottom: 12px; }
 #card-cotacao .grade-campos .cs, #card-cotacao .grade-campos select { margin-bottom: 0px; }
-.cot-resultado { position: relative; margin-top: 0px; padding: 16px 18px; background: transparent; border: 0px; border-radius: 18px; }
+.cot-resultado { position: relative; margin-top: 0px; padding: 16px 18px; background: none; border: 0px; border-radius: 18px; }
 .cot-resultado > * { position: relative; z-index: 1; }
 .cot-rotulo { color: var(--texto-3); font-size: 11.5px; font-weight: 400; letter-spacing: 0px; text-transform: none; }
 .cot-valor, #cot-resultado { display: block; margin-top: 4px; color: var(--dourado); font-family: var(--fonte-num); font-size: 24px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; word-break: break-word; }
@@ -563,6 +571,7 @@ body { overflow-x: clip; }
         0 18px 40px -22px rgba(0, 0, 0, 0.9); --reflexo: linear-gradient(45deg, rgba(240, 185, 59, 0.7) 0%, rgba(240, 185, 59, 0) 18%),
         linear-gradient(135deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.2) 18%, rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, 0) 62%, rgba(255, 255, 255, 0.12) 82%, rgba(255, 255, 255, 0.5) 100%); --pagina: #030304; --lg-fundo-img: url("assets/fundo-liquid-escuro.webp"); --lg-fundo-veu: linear-gradient(180deg, rgba(0, 0, 0, 0.74) 0%, rgba(0, 0, 0, 0.5) 15%, rgba(0, 0, 0, 0.34) 28%, rgba(0, 0, 0, 0.34) 100%); --lg-fundo-vinheta: radial-gradient(120% 90% at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.55) 100%); }
 body { background-color: var(--pagina); }
+html body { background-color: var(--pagina) !important; }
 body::before { content: ""; position: fixed; top: 0px; left: 0px; right: 0px; height: 100lvh; z-index: -1; pointer-events: none; background: var(--lg-fundo-vinheta),
         var(--lg-fundo-veu),
         var(--lg-fundo-img) center 42% / cover no-repeat,
@@ -570,7 +579,7 @@ body::before { content: ""; position: fixed; top: 0px; left: 0px; right: 0px; he
 body::after { content: none; }
 .app-conteudo :is(.painel-card, .hero, .card-resumo, .tela-corpo, .item-menu, .sb-hero), .menu-lateral, .barra-abas-interna { background-color: var(--lg-veu) !important; background-image: var(--lg-brilho) !important; border-color: var(--lg-borda) !important; backdrop-filter: var(--lg-blur) !important; box-shadow: var(--lg-sombra) !important; }
 .app-conteudo :is(.painel-card, .hero, .card-resumo, .tela-corpo, .item-menu, .sb-hero)::before, .menu-lateral::before, .barra-abas-interna::before { background: var(--lg-aro) !important; padding: 1.3px !important; }
-.app-conteudo .hero .card-resumo { background: transparent !important; border-color: transparent !important; backdrop-filter: none !important; box-shadow: none !important; }
+.app-conteudo .hero .card-resumo { background: none !important; border-color: transparent !important; backdrop-filter: none !important; box-shadow: none !important; }
 .app-conteudo .hero .card-resumo::before { content: none !important; }
 @media (hover: hover) {
 .app-conteudo :is(.painel-card, .hero, .item-menu):hover { border-color: rgba(255, 255, 255, 0.16) !important; }
@@ -605,7 +614,7 @@ body::after { content: none; }
 :root { --barra-pilula: rgba(244, 244, 245, 0.10); --barra-pilula-hover: rgba(244, 244, 245, 0.22); --barra-pilula-ativa: rgba(244, 244, 245, 0.30); }
 @supports selector(::-webkit-scrollbar) {
 ::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: none; }
 ::-webkit-scrollbar-button { display: none; width: 0px; height: 0px; }
 ::-webkit-scrollbar-thumb { min-height: 40px; background-color: var(--barra-pilula); background-clip: padding-box; border: 3px solid transparent; border-radius: 99px; }
 ::-webkit-scrollbar-thumb:hover { background-color: var(--barra-pilula-hover); border-width: 2.5px; }
@@ -615,7 +624,6 @@ body::after { content: none; }
 html { scrollbar-width: thin; }
 html, * { scrollbar-color: var(--barra-pilula-hover) transparent; }
 }
-.botao-instalar[hidden], .sb-botao[hidden] { display: none; }
 :root { --texto-3: #90909A; --anel-foco: #B3A8FF; }
 :is(a, button, input, select, textarea, summary, [tabindex], [role="button"], [role="tab"], [role="switch"], label.item-menu):focus-visible { outline: 2px solid var(--anel-foco) !important; outline-offset: 2px !important; }
 :is(input, select, textarea):focus-visible { outline-offset: 1px !important; }
@@ -623,6 +631,9 @@ html, * { scrollbar-color: var(--barra-pilula-hover) transparent; }
 main:focus { outline: none; }
 .pular-conteudo { position: fixed; top: 10px; left: 10px; z-index: 200; padding: 10px 16px; color: var(--texto); font-size: 14px; font-weight: 600; text-decoration: none; background: var(--pop-bg, var(--fundo)); border: 1px solid var(--vidro-borda); border-radius: 12px; transform: translateY(-160%); transition: transform 0.2s; }
 .pular-conteudo:focus { transform: none; }
+@media (max-width: 1023px) {
+html { scroll-padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+}
 @media (prefers-reduced-motion: reduce) {
 [data-tilt] { transform: none !important; }
 }
@@ -645,7 +656,6 @@ input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="
 header { padding-top: calc(20px + env(safe-area-inset-top)); }
 body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
 }
-#receitas .painel-card[hidden] { display: none; }
 .menu-marca-b { display: block; flex-shrink: 0; width: 42px; height: 42px; border-radius: 12px; cursor: pointer; }
 .menu-marca-b:focus-visible { outline: 2px solid var(--anel-foco); outline-offset: 3px; }
 .menu-recolher { flex-shrink: 0; margin-left: auto; }
@@ -688,10 +698,54 @@ svg[viewbox="0 0 24 24"] { overflow: visible; stroke-linecap: round; stroke-line
 }
 .ladrilho { border: 0px; border-radius: 0px; }
 .ladrilho svg, .dialogo .dialogo-icone.ladrilho svg, :is(.mov-linha, .card-movs .mov-linha, .dialogo-detalhe .detalhe-icone, .faixa-outra-aba, .cartoes-vantagens .vantagem) .ladrilho svg, .dialogo-detalhe .detalhe-icone.ladrilho svg { width: 20px; height: 20px; stroke-width: 1.6; }
-/* v19.47: menu lateral com a altura do conteúdo, alinhado no topo e sem vão no meio. Até 820 px de altura: itens menores, sem o texto do cartão de backup e sem a linha da versão */
-@media (min-width: 1024px) { .menu-lateral { height: auto; max-height: calc(100vh - 28px); align-self: start; } .menu-destaque { margin-top: 14px; } .menu-rodape, body.menu-recolhido .menu-rodape { margin-top: 0; } }
-@media (min-width: 1024px) and (max-height: 820px) { .menu-lateral { padding-block: 16px 14px; } .menu-versao { display: none; } .menu-rodape { gap: 8px; padding-top: 10px; } }
-body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem-rotulos .menu-lateral .menu-item > span.rosto-bufunfa { display: block; opacity: 1; } /* v19.47: o rosto é o ícone, não o nome */
+@property --calc-p { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+:root { --lg-janela-blur: blur(28px) saturate(165%) brightness(0.86); }
+:is(.dialogo, .modal:not(#conta) .modal-caixa, .sino-painel, .notificacao, .faixa-outra-aba, .tut-balao, .vb-dica, .ls-dica, .fluxo-dica, .cal-dica, .aviso-campo, .info-pop, .dica-app, .menu-dica) { background-color: var(--lg-veu) !important; border-color: var(--lg-borda) !important; backdrop-filter: var(--lg-janela-blur) !important; box-shadow: var(--lg-sombra) !important; }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+:is(.dialogo, .modal:not(#conta) .modal-caixa, .sino-painel, .notificacao, .tut-balao, .cs-janela, .dp-janela) { background-color: var(--lg-veu-sem-blur) !important; }
+}
+@media (min-width: 1024px) and (max-height: 820px) {
+.menu-lateral { padding-block: 16px 14px; }
+.menu-versao { display: none; }
+.menu-rodape { gap: 8px; padding-top: 10px; }
+}
+@media (min-width: 1024px) {
+.menu-lateral { --mi-linha: clamp(36px, 20px + 3.4vh, 56px); --mi-vao: clamp(2px, 0.6vh, 6px); }
+.menu-lateral :is(.menu-marca, .menu-destaque, .menu-rodape) { flex: 0 0 auto; }
+#menu-lateral-itens { flex: 0 1 auto; min-height: 0px; margin: -4px -10px 6px; padding: 4px 0px 14px 10px; mask: linear-gradient(rgb(0, 0, 0) calc(100% - 14px), transparent); overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-gutter: stable; scrollbar-color: var(--borda-forte) transparent; }
+}
+@media (min-width: 1024px) and (max-height: 720px) {
+.menu-marca-l2 { font-size: 12.5px; white-space: nowrap; }
+.menu-lateral { padding-block: 12px 10px; }
+.menu-marca { padding-bottom: 8px; }
+.menu-rodape { gap: 4px; padding-top: 6px; }
+}
+:root { --botao-p: 32px; --botao-m: 40px; --botao-g: 48px; }
+@media (max-width: 480px) {
+.so-pc { display: none !important; }
+}
+@media (min-width: 481px) {
+.so-celular { display: none !important; }
+}
+.barra-filtros .botao-aplicar { display: none; }
+@media (max-width: 480px) {
+.barra-filtros .pilula-mes { display: none; }
+}
+header .header-frase { flex: 1 1 0px; min-width: 0px; container-type: inline-size; }
+header .header-frase h1 { font-size: clamp(11px, 6.7cqi, 19px); line-height: 1.3; white-space: nowrap; }
+header .header-frase h1 span { white-space: nowrap; }
+@container (max-width: 162px) {
+header .header-frase h1 { white-space: normal; }
+}
+@media (max-width: 1023px) {
+#inicio .painel-cabecalho-texto h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#inicio .painel-cabecalho-texto:has(.sobretitulo[hidden]) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+.pilula-mes { height: var(--botao-m); box-sizing: border-box; }
+.botao-redondo { width: var(--botao-m); height: var(--botao-m); }
+:root { --sombra-texto: 0 0 2px #000, 0 0 5px rgba(0, 0, 0, 0.95), 0 0 11px rgba(0, 0, 0, 0.85), 0 0 22px rgba(0, 0, 0, 0.6); }
+.app-conteudo main > section:not(#conta) { text-shadow: var(--sombra-texto); }
+.app-conteudo main > section:not(#conta) :is(.saldo-brilho, .saldo-brilho-txt, input, textarea, select, .tm-previa, .tm-previa *) { text-shadow: none; }
 </style>
     <link rel="icon" type="image/svg+xml" href="assets/icones/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icones/favicon-32.png">
@@ -934,9 +988,9 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
 
             <!-- CABEÇALHO (celular) -->
             <header>
-                <div>
+                <!-- 19.75: a frase numa linha só, ao lado do sino, do "i" e da conta (sem subtítulo) -->
+                <div class="header-frase">
                     <h1>Bufunfa: seu dinheiro, <span>em ordem.</span></h1>
-                    <p>Acompanhe seus gastos, cuide dos seus planos.</p>
                 </div>
 
                 <div class="header-acoes">
@@ -966,7 +1020,8 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
 
             <div class="painel-cabecalho">
                 <div class="painel-cabecalho-texto">
-                    <span class="sobretitulo">Painel · Resumo do mês</span>
+                    <!-- 19.75: sem "Painel · Resumo do mês"; o sobretítulo só aparece com a saudação (apelido do perfil) -->
+                    <span class="sobretitulo" hidden></span>
                     <h2>Visão geral <em>financeira</em></h2>
                 </div>
 
@@ -1169,83 +1224,60 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                     <h2>Todos os <em>lançamentos</em></h2>
                     <p class="subtitulo">Tudo o que entrou e saiu do seu bolso</p>
                 </div>
+                <!-- 19.75: soma da lista filtrada, em texto (não é botão) -->
+                <p class="cabecalho-resumo" id="mov-entrou-saiu"></p>
             </div>
 
-            <!-- v19.20: busca pelo nome, sempre visível (sem diferenciar acento e maiúscula) -->
-            <div class="busca-mov">
-                <label for="busca-mov">Buscar pelo nome</label>
-                <input type="search" id="busca-mov" placeholder="Nome do lançamento" autocomplete="off">
-            </div>
-            <!-- v18.21: filtros no lugar do "Mostrar" (as opções dele estão em Tipo) -->
-            <!-- v18.34: no celular os filtros ficam recolhidos neste botão (mostra quantos estão em uso) -->
-            <button type="button" class="botao-secundario botao-filtros" id="botao-filtros-mov" aria-expanded="false" aria-controls="filtros-mov">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9cb49d"/></svg>
-                <span>Filtros</span>
-            </button>
-            <div class="grade-campos filtros-mov" id="filtros-mov">
-                <div>
-                    <label for="filtro-periodo-mov">Período</label>
-                    <select id="filtro-periodo-mov">
-                        <option value="">Todos os meses</option>
-                        <option value="ano">Este ano</option>
-                        <option value="mes">Este mês</option>
-                    </select>
+            <!-- 19.75: uma barra só (busca, Tipo, Período, Categoria, Limpar). No celular: busca + "Filtros", que abre a folha de baixo -->
+            <div class="barra-filtros" id="barra-filtros-mov">
+                <!-- v19.20: busca pelo nome, sempre visível (sem diferenciar acento e maiúscula) -->
+                <div class="busca-mov">
+                    <label for="busca-mov" class="so-leitor">Buscar pelo nome</label>
+                    <input type="search" id="busca-mov" placeholder="Buscar pelo nome" autocomplete="off">
                 </div>
-                <div>
-                    <label for="filtro-tipo-mov">Tipo</label>
-                    <select id="filtro-tipo-mov">
-                        <option value="">Todos os tipos</option>
-                        <option value="receita">Receitas</option>
-                        <option value="despesa">Despesas e contas pagas</option>
-                        <option value="meta">Aportes em metas</option>
-                        <option value="reserva">Aportes na reserva</option>
-                        <option value="resgate">Resgates da reserva</option>
-                    </select>
-                </div>
-                <div>
-                    <label for="filtro-categoria-mov">Categoria</label>
-                    <select id="filtro-categoria-mov"></select>
-                </div>
-            </div>
-
-            <div id="lista-movimentacoes-completa"></div>
-        </section>
-
-        <!-- v18.4: RECEITAS (aba de Lançamentos; "Nova receita" abre a mesma janela do botão +) -->
-        <section id="receitas" class="painel-largo" hidden>
-            <div class="painel-cabecalho">
-                <div class="painel-cabecalho-texto">
-                    <span class="sobretitulo">Lançamentos · Receitas</span>
-                    <h2>Minhas <em>receitas</em></h2>
-                    <p class="subtitulo">Receitas únicas e recorrentes, com o histórico de reajustes</p>
-                </div>
-                <div class="cabecalho-acoes">
-                    <button type="button" id="botao-abrir-receita" class="botao-receita" data-mag data-ripple="claro">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-083e7f"/></svg>
-                        <span>Nova receita</span>
-                    </button>
-                </div>
-            </div>
-
-            <div class="extra-grade">
-                <div class="painel-card vidro" data-tilt hidden>
-                    <h3 class="titulo-com-ladrilho"><span class="ladrilho tom-sucesso"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-65ac0e"/></svg></span>Receitas recorrentes</h3>
-                    <div id="receitas-fixas" class="receitas-fixas" hidden></div>
-                </div>
-
-                <div class="painel-card vidro" data-tilt>
-                    <div class="card-cabeca">
-                        <h3 class="titulo-com-ladrilho"><span class="ladrilho tom-dourado"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#calendario"/></svg></span>Histórico de receitas</h3>
-                        <label for="filtro-periodo-receitas" class="so-leitor">Período</label>
-                        <select id="filtro-periodo-receitas">
+                <!-- v18.34: no celular os filtros ficam neste botão (mostra quantos estão em uso) -->
+                <button type="button" class="botao-secundario botao-filtros" id="botao-filtros-mov" aria-haspopup="dialog" aria-expanded="false" aria-controls="filtros-mov">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9cb49d"/></svg>
+                    <span>Filtros</span>
+                </button>
+                <div class="filtros-mov" id="filtros-mov" data-folha="Filtros">
+                    <div class="filtro">
+                        <label for="filtro-tipo-mov" class="filtro-rotulo">Tipo</label>
+                        <select id="filtro-tipo-mov">
+                            <option value="">Todos os tipos</option>
+                            <option value="receita">Receitas</option>
+                            <option value="despesa">Despesas e contas pagas</option>
+                            <option value="meta">Aportes em metas</option>
+                            <option value="reserva">Aportes na reserva</option>
+                            <option value="resgate">Resgates da reserva</option>
+                        </select>
+                    </div>
+                    <div class="filtro">
+                        <label for="filtro-periodo-mov" class="filtro-rotulo">Período</label>
+                        <select id="filtro-periodo-mov">
                             <option value="">Todos os meses</option>
                             <option value="ano">Este ano</option>
                             <option value="mes">Este mês</option>
                         </select>
                     </div>
-                    <div id="lista-receitas"></div>
+                    <div class="filtro">
+                        <label for="filtro-categoria-mov" class="filtro-rotulo">Categoria</label>
+                        <select id="filtro-categoria-mov"></select>
+                    </div>
+                    <div class="filtros-acoes">
+                        <button type="button" class="botao-secundario botao-limpar" data-limpar-filtros>Limpar</button>
+                        <button type="button" class="botao-principal botao-aplicar" data-aplicar-filtros>Aplicar</button>
+                    </div>
                 </div>
             </div>
+
+            <!-- 19.75: a aba Receitas virou o filtro Tipo = Receitas; as recorrentes (reajustar, encerrar, histórico) aparecem aqui nesse filtro -->
+            <div class="painel-card vidro card-receitas-fixas" data-tilt hidden>
+                <h3 class="titulo-com-ladrilho"><span class="ladrilho tom-sucesso"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-65ac0e"/></svg></span>Receitas recorrentes</h3>
+                <div id="receitas-fixas" class="receitas-fixas" hidden></div>
+            </div>
+
+            <div id="lista-movimentacoes-completa"></div>
         </section>
 
         <!-- 1.1 RELATÓRIOS -->
@@ -1257,20 +1289,16 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                     <p class="subtitulo">O mês selecionado e a evolução ao longo do tempo</p>
                 </div>
 
-                <div class="cabecalho-acoes">
+                <!-- 19.75: um botão "Exportar" com menu (PDF e CSV grátis; Excel e anual Premium, com o cadeado só no menu). "Comparar meses" fica no seletor da Evolução -->
+                <div class="cabecalho-acoes acoes-tela">
                     <div class="pilula-mes" data-campo="filtro-mes-relatorios">
                         <label for="filtro-mes-relatorios" class="so-leitor">Mês do resumo</label>
                         <input type="month" id="filtro-mes-relatorios">
                     </div>
+                    <button type="button" class="botao-secundario botao-exportar" id="botao-exportar" aria-haspopup="menu" aria-expanded="false">
+                        <span>Exportar</span><svg class="seta-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
                 </div>
-            </div>
-
-            <!-- v18.74: relatório do mês (grátis) e recursos do Premium (aparecem sempre, com cadeado; o aviso só abre no clique) -->
-            <div class="acoes-premium" role="group" aria-label="Mais relatórios">
-                <button type="button" class="botao-secundario" id="exportar-relatorio-mes">Exportar PDF</button>
-                <button type="button" class="botao-secundario" data-premium="excel">Exportar Excel<svg class="cadeado-premium" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-a0f83d"/></svg><span class="so-leitor"> (Premium)</span></button>
-                <button type="button" class="botao-secundario" data-premium="anual">Relatório anual<svg class="cadeado-premium" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-a0f83d"/></svg><span class="so-leitor"> (Premium)</span></button>
-                <button type="button" class="botao-secundario" data-premium="comparar">Comparar meses<svg class="cadeado-premium" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-a0f83d"/></svg><span class="so-leitor"> (Premium)</span></button>
             </div>
 
             <!-- v15.4: Relatórios + Comparativo juntos. 1) Evolução (linha suave: 6 meses, 12 meses ou ano) -->
@@ -1383,75 +1411,81 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                 <div class="painel-cabecalho-texto">
                     <span class="sobretitulo">Lançamentos · Despesas</span>
                     <h2>Minhas <em>despesas</em></h2>
-                    <p class="subtitulo">Controle seus gastos, contas e categorias</p>
+                    <!-- 19.75: totais em texto simples (antes eram dois cards) -->
+                    <p class="cabecalho-resumo">Total do período <strong id="total-despesas-periodo">R$ 0,00</strong> · Contas pendentes <strong id="contas-pendentes">0</strong></p>
                 </div>
-                <div class="cabecalho-acoes"><div class="pilula-mes" data-campo="filtro-mes"><span id="periodo-despesas" class="pilula-texto"></span></div></div>
+                <!-- 19.75: ações da tela no canto direito; só "Nova despesa" é cheio. No celular, Importar e Categorias ficam no menu "Mais ações" -->
+                <div class="cabecalho-acoes acoes-tela">
+                    <button type="button" class="botao-secundario so-pc" data-abrir="importar">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-a75f1d"/></svg><span>Importar extrato</span>
+                    </button>
+                    <button type="button" class="botao-secundario so-pc" data-abrir="categorias">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-196965"/></svg><span>Categorias</span>
+                    </button>
+                    <button type="button" class="botao-secundario botao-quadrado so-celular" id="botao-mais-gastos" aria-haspopup="menu" aria-expanded="false" aria-label="Mais ações">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+                    </button>
+                    <button type="button" class="botao-principal" data-abrir="cadastrar">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span><span class="so-pc">Nova despesa</span><span class="so-celular">Nova</span></span>
+                    </button>
+                </div>
             </div>
 
-            <!-- 2.1 Tela inicial: resumo + menu -->
+            <!-- 2.1 Tela inicial: a lista (19.75: sem o menu de 4 blocos; "despesas" e "historico" abrem aqui) -->
             <div class="tela-despesas" data-tela="menu">
 
-                <div class="resumo-despesas">
-                    <div class="card-resumo">
-                        <svg class="icone-dourado" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-11ca2d"/></svg>
-                        <p class="card-resumo-rotulo">Total do período</p>
-                        <strong id="total-despesas-periodo">R$ 0,00</strong>
+                <div class="barra-filtros" id="barra-filtros-gastos">
+                    <div class="busca-mov">
+                        <label for="busca-gastos" class="so-leitor">Buscar pelo nome</label>
+                        <input type="search" id="busca-gastos" placeholder="Buscar pelo nome" autocomplete="off">
                     </div>
-
-                    <div class="card-resumo">
-                        <svg class="icone-roxo" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-fc43c2"/></svg>
-                        <p class="card-resumo-rotulo">Contas pendentes</p>
-                        <strong id="contas-pendentes">0</strong>
+                    <button type="button" class="botao-secundario botao-filtros" id="botao-filtros-gastos" aria-haspopup="dialog" aria-expanded="false" aria-controls="filtros-gastos">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9cb49d"/></svg>
+                        <span>Filtros</span>
+                    </button>
+                    <div class="filtros-mov" id="filtros-gastos" data-folha="Filtros">
+                        <!-- v12.6: "Por mês" e "Histórico completo" são duas visões da mesma lista (antes, botões de escolha) -->
+                        <div class="filtro">
+                            <label for="filtro-visao-despesas" class="filtro-rotulo">Período</label>
+                            <select id="filtro-visao-despesas">
+                                <option value="mes">Por mês</option>
+                                <option value="historico">Histórico completo</option>
+                            </select>
+                        </div>
+                        <div class="filtro">
+                            <label for="filtro-historico-categoria" class="filtro-rotulo">Categoria</label>
+                            <select id="filtro-historico-categoria"></select>
+                        </div>
+                        <div class="filtros-acoes">
+                            <button type="button" class="botao-secundario botao-limpar" data-limpar-filtros>Limpar</button>
+                            <button type="button" class="botao-principal botao-aplicar" data-aplicar-filtros>Aplicar</button>
+                        </div>
                     </div>
+                    <!-- o mês da visão "Por mês" (mesmo seletor do topo do Início) -->
+                    <div class="pilula-mes filtro-mes-gastos" data-campo="filtro-mes"><span id="periodo-despesas" class="pilula-texto"></span></div>
                 </div>
 
-                <nav class="menu-despesas" aria-label="Menu de despesas">
-                    <button type="button" class="item-menu" data-abrir="cadastrar">
-                        <span class="item-menu-icone">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-30cef9"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Cadastrar despesa</strong>
-                            <span>Registre gastos avulsos ou recorrentes.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                    </button>
-                    <button type="button" class="item-menu" data-abrir="despesas">
-                        <span class="item-menu-icone">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-90ac4d"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Despesas</strong>
-                            <span>Gastos do mês ou histórico completo, com edição e filtro por categoria.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                    </button>
-                    <button type="button" class="item-menu" data-abrir="importar">
-                        <span class="item-menu-icone">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-a75f1d"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Importar extrato</strong>
-                            <span>Arquivo OFX ou CSV do banco ou da fatura, com categoria sugerida.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                    </button>
-                    <button type="button" class="item-menu" data-abrir="categorias">
-                        <span class="item-menu-icone">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-196965"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Gerenciar categorias</strong>
-                            <span>Crie, edite e exclua categorias.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                    </button>
-                    <!-- v15: importar extrato do banco ou fatura do cartão -->
+                <div id="visao-despesas-mes">
+                    <!-- v12.6: o mês vem do seletor do topo da página (antes havia dois seletores de mês) -->
+                    <div class="filtro-mes-duplicado" hidden>
+                        <label for="filtro-mes-despesas">Período</label>
+                        <input type="month" id="filtro-mes-despesas">
+                    </div>
 
-                    
+                    <div class="barra-lista-despesas">
+                        <p id="contagem-despesas" class="contagem-despesas"></p>
+                        <button type="button" id="botao-selecionar-despesas" class="botao-secundario botao-selecionar" hidden>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-352e7a"/></svg>
+                            <span>Selecionar</span>
+                        </button>
+                    </div>
+                    <ul id="lista-gastos" class="lista-despesas"></ul>
+                    <div id="barra-selecao" class="barra-selecao" hidden></div>
+                </div>
 
-                </nav>
-
+                <div id="visao-despesas-historico" hidden>
+                    <div id="lista-historico"></div>
+                </div>
             </div>
 
             <!-- 2.2 Tela: Cadastrar despesa -->
@@ -1620,46 +1654,6 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
             </div>
 
             <!-- 2.3 Tela: Despesas (consultar e gerenciar) -->
-            <div class="tela-despesas" data-tela="despesas" hidden>
-                <div class="cabecalho-tela">
-                    <button type="button" class="botao-voltar" data-abrir="menu" aria-label="Voltar">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-79ff88"/></svg>
-                    </button>
-                    <h3>Despesas</h3>
-                </div>
-
-                <!-- v12.6: "Despesas" e "Histórico" eram duas telas para a mesma coisa; agora são duas visões da mesma tela -->
-                <div class="chips-prazo visao-despesas" role="radiogroup" aria-label="Como ver as despesas">
-                    <label class="chip"><input type="radio" name="visao-despesas" value="mes" checked> Por mês</label>
-                    <label class="chip"><input type="radio" name="visao-despesas" value="historico"> Histórico completo</label>
-                </div>
-
-                <div id="visao-despesas-mes">
-                    <!-- v12.6: o mês vem do seletor do topo da página (antes havia dois seletores de mês) -->
-                    <div class="filtro-mes-duplicado" hidden>
-                        <label for="filtro-mes-despesas">Período</label>
-                        <input type="month" id="filtro-mes-despesas">
-                    </div>
-
-                    <div class="barra-lista-despesas">
-                        <p id="contagem-despesas" class="contagem-despesas"></p>
-                        <button type="button" id="botao-selecionar-despesas" class="botao-secundario botao-selecionar" hidden>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-352e7a"/></svg>
-                            <span>Selecionar</span>
-                        </button>
-                    </div>
-                    <ul id="lista-gastos" class="lista-despesas"></ul>
-                    <div id="barra-selecao" class="barra-selecao" hidden></div>
-                </div>
-
-                <div id="visao-despesas-historico" hidden>
-                    <label for="filtro-historico-categoria">Categoria</label>
-                    <select id="filtro-historico-categoria"></select>
-
-                    <div id="lista-historico"></div>
-                </div>
-            </div>
-
             <!-- 2.5 Tela: Importar extrato (v15) -->
             <div class="tela-despesas" data-tela="importar" hidden>
                 <div class="cabecalho-tela">
@@ -1840,90 +1834,70 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                     <p class="subtitulo">Gestão de alocações com sincronização via API em tempo real</p>
                 </div>
 
-                <div class="cabecalho-acoes">
+                <!-- 19.75: ações da tela no canto direito; só "Investimento" é cheio -->
+                <div class="cabecalho-acoes acoes-tela">
                     <div class="pilula-mes pilula-select" data-campo="reserva-mes">
                         <select id="reserva-mes" aria-label="Mês de referência"></select>
                     </div>
+                    <button type="button" class="botao-secundario" data-abrir="aporte-reserva">Registrar aporte</button>
+                    <button type="button" class="botao-principal" data-abrir="cadastrar-invest">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><span>Investimento</span>
+                    </button>
                 </div>
             </div>
 
-            <!-- 4.1 Tela inicial: resumo + ações -->
+            <!-- 4.1 Tela inicial (19.75: Reserva e Investimentos numa tela só; "ativos" abre aqui) -->
             <div class="tela-despesas" data-tela="menu">
 
-                <div class="resumo-despesas resumo-mes">
-                    <div class="card-resumo">
-                        <svg class="icone-dourado" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-11ca2d"/></svg>
-                        <p class="card-resumo-rotulo">Saldo disponível no mês</p>
-                        <strong id="saldo-disponivel-reserva" class="sensivel">R$ 0,00</strong>
-                        <p class="card-resumo-nota">Livre para aportes</p>
-                    </div>
-
-                    <div class="card-resumo">
-                        <svg class="icone-roxo" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-fc43c2"/></svg>
-                        <p class="card-resumo-rotulo">Aportado neste mês</p>
-                        <strong id="total-aportado-mes" class="sensivel">R$ 0,00</strong>
-                        <p id="nota-aportado-mes" class="card-resumo-nota"></p>
-                    </div>
-
-                    <div class="card-resumo">
-                        <svg class="icone-verde" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-572c04"/></svg>
-                        <p class="card-resumo-rotulo">Total acumulado na reserva (líquido)</p>
-                        <strong id="total-reserva" class="sensivel">R$ 0,00</strong>
-                        <p id="nota-lucro-mes" class="card-resumo-nota"></p>
-                    </div>
-                </div>
+                <!-- 19.75: uma linha de resumo em texto, com os mesmos valores que o app já calcula -->
+                <p class="linha-resumo resumo-mes">
+                    <span>Acumulado <strong id="total-reserva" class="sensivel">R$ 0,00</strong> <span id="nota-lucro-mes" class="card-resumo-nota"></span></span>
+                    <span>Disponível para aportar <strong id="saldo-disponivel-reserva" class="sensivel">R$ 0,00</strong></span>
+                    <span>Aportado neste mês <strong id="total-aportado-mes" class="sensivel">R$ 0,00</strong> <span id="nota-aportado-mes" class="card-resumo-nota"></span></span>
+                </p>
 
                 <div id="reserva-meta-bloco" class="painel-card painel-solto" hidden></div>
 
-                <nav class="menu-despesas" aria-label="Ações da reserva">
-                    <button type="button" class="item-menu" data-abrir="cadastrar-invest">
-                        <span class="item-menu-icone tom-dourado">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-643610"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Cadastrar investimento / reserva</strong>
-                            <span>Insira instituição, data inicial, meta e vinculação com APIs dinâmicas.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
+                <h3 class="titulo-lista">Meus investimentos</h3>
+                <div id="lista-investimentos">
+                    <p>Nenhum investimento cadastrado.</p>
+                </div>
+
+                <!-- taxas do BCB: linha pequena abaixo da lista -->
+                <div class="barra-cotacoes">
+                    <span id="status-cotacoes" class="status-api">Cotações ainda não atualizadas.</span>
+                    <button type="button" id="atualizar-cotacoes" class="botao-icone" aria-label="Atualizar cotações" data-ajuda="Atualizar cotações">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-4c6000"/></svg>
                     </button>
-                    <button type="button" class="item-menu" data-abrir="aporte-reserva">
-                        <span class="item-menu-icone tom-roxo">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-0f461c"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Registrar aporte</strong>
-                            <span>Adicione novo saldo em dinheiro a um investimento da reserva existente.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
+                </div>
+            </div>
+
+            <!-- 19.75: Calculadoras, 3 cartões do mesmo tamanho; cada um abre no lugar, com "Investir melhor" para voltar -->
+            <div class="tela-despesas" data-tela="calculadoras" hidden>
+                <div class="grade-calculadoras">
+                    <button type="button" class="painel-card vidro calc-cartao" data-tilt data-abrir="quanto-investir">
+                        <span class="ladrilho tom-dourado"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></span>
+                        <span class="calc-cartao-titulo">Quanto preciso investir? <span class="selo selo-pendente">Grátis</span></span>
+                        <span class="calc-cartao-texto">Descubra quanto precisa ter aplicado para o rendimento pagar o que você quer, todo mês.</span>
                     </button>
-                    <button type="button" class="item-menu" data-abrir="simulador">
-                        <span class="item-menu-icone tom-roxo">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Simulador da reserva &amp; projeção futura</strong>
-                            <span>Calcule a rentabilidade projetada para prazos médios e longos.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
+                    <button type="button" class="painel-card vidro calc-cartao" data-tilt data-abrir="simulador">
+                        <span class="ladrilho tom-roxo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-0f461c"/></svg></span>
+                        <span class="calc-cartao-titulo">Simulador da reserva</span>
+                        <span class="calc-cartao-texto">Calcule a rentabilidade projetada para prazos médios e longos.</span>
                     </button>
-                    <button type="button" class="item-menu" data-abrir="onde-render">
-                        <span class="item-menu-icone tom-verde">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-ac07ec"/></svg>
-                        </span>
-                        <span class="item-menu-texto">
-                            <strong>Onde render mais (recomendações)</strong>
-                            <span>Bancos e contas que pagam mais do CDI hoje, com as condições de cada um.</span>
-                        </span>
-                        <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
+                    <button type="button" class="painel-card vidro calc-cartao" data-tilt data-abrir="onde-render">
+                        <span class="ladrilho tom-sucesso"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-ac07ec"/></svg></span>
+                        <span class="calc-cartao-titulo">Onde render mais</span>
+                        <span class="calc-cartao-texto">Bancos e contas que pagam mais do CDI hoje, com as condições de cada um.</span>
                     </button>
-                </nav>
+                </div>
             </div>
 
             <!-- 4.1b Tela: onde render mais (recomendações, não obrigatórias) -->
-            <div class="tela-despesas" data-tela="onde-render" hidden>
+            <div class="tela-despesas" data-tela="onde-render" data-aba-de="calculadoras" hidden>
                 <div class="cabecalho-tela">
-                    <button type="button" class="botao-voltar" data-abrir="menu" aria-label="Voltar">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-79ff88"/></svg>
+                    <button type="button" class="botao-voltar botao-voltar-texto" data-abrir="calculadoras">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-79ff88"/></svg><span>Investir melhor</span>
                     </button>
                     <h3>Onde render mais</h3>
                 </div>
@@ -2056,6 +2030,7 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                             >
                         </div>
                     </div>
+                    <div id="aviso-limite-inicial" role="status"></div>
 
                     <label for="meta-investimento">Meta da reserva (opcional)</label>
                     <input
@@ -2111,15 +2086,16 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                         required
                     >
 
+                    <div id="aviso-limite-aporte" role="status"></div>
                     <button type="submit" class="botao-principal">Registrar aporte</button>
                 </form>
             </div>
 
             <!-- 4.4 Tela: simulador -->
-            <div class="tela-despesas" data-tela="simulador" hidden>
+            <div class="tela-despesas" data-tela="simulador" data-aba-de="calculadoras" hidden>
                 <div class="cabecalho-tela">
-                    <button type="button" class="botao-voltar" data-abrir="menu" aria-label="Voltar">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-79ff88"/></svg>
+                    <button type="button" class="botao-voltar botao-voltar-texto" data-abrir="calculadoras">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-79ff88"/></svg><span>Investir melhor</span>
                     </button>
                     <h3>Simulador da reserva &amp; projeção futura</h3>
                 </div>
@@ -2238,42 +2214,11 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
                 </form>
             </div>
 
-            <!-- 4.5 Tela: investimentos ativos -->
-            <div class="tela-despesas" data-tela="ativos" hidden>
-                <!-- v19.26: acesso em destaque à calculadora (substitui a linha da v19.24; a tela vem de Controlefinanceiro-calculadora.js, sob demanda) -->
-                <section class="painel-card vidro calc-acesso" data-tilt aria-labelledby="calc-acesso-titulo">
-                    <span class="ladrilho tom-dourado calc-acesso-icone">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
-                    </span>
-                    <div class="calc-acesso-texto">
-                        <p class="calc-acesso-titulo"><strong id="calc-acesso-titulo">Quanto preciso investir?</strong> <span class="selo selo-pendente">Grátis</span></p>
-                        <p>Descubra quanto precisa ter aplicado para o rendimento pagar o que você quer, todo mês.</p>
-                    </div>
-                    <button type="button" class="botao-principal calc-acesso-botao" data-abrir="quanto-investir">Calcular</button>
-                </section>
-
+            <!-- 4.6 Tela: calculadora "Quanto preciso investir?" (v19.24; 19.75: aba Calculadoras) -->
+            <div class="tela-despesas" data-tela="quanto-investir" data-aba-de="calculadoras" hidden>
                 <div class="cabecalho-tela">
-                    <h3>Investimentos ativos</h3>
-                </div>
-
-
-                <div class="barra-cotacoes">
-                    <span id="status-cotacoes" class="status-api">Cotações ainda não atualizadas.</span>
-                    <button type="button" id="atualizar-cotacoes" class="botao-icone" aria-label="Atualizar cotações" data-ajuda="Atualizar cotações">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-4c6000"/></svg>
-                    </button>
-                </div>
-
-                <div id="lista-investimentos">
-                    <p>Nenhum investimento cadastrado.</p>
-                </div>
-            </div>
-
-            <!-- 4.6 Tela: calculadora "Quanto preciso investir?" (v19.24) -->
-            <div class="tela-despesas" data-tela="quanto-investir" data-aba-de="ativos" hidden>
-                <div class="cabecalho-tela">
-                    <button type="button" class="botao-voltar" data-abrir="ativos" aria-label="Voltar">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-79ff88"/></svg>
+                    <button type="button" class="botao-voltar botao-voltar-texto" data-abrir="calculadoras">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-79ff88"/></svg><span>Investir melhor</span>
                     </button>
                     <h3>Quanto preciso investir?</h3>
                 </div>
@@ -2319,74 +2264,43 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
             <div class="painel-cabecalho">
                 <div class="painel-cabecalho-texto">
                     <span class="sobretitulo">Dados · Backup</span>
-                    <h2>Backup e <em>exportação</em></h2>
-                    <p class="subtitulo">Guarde, recupere e exporte seus dados com segurança</p>
+                    <h2>Backup dos <em>dados</em></h2>
+                    <p class="subtitulo">Guarde e recupere seus dados com segurança</p>
                 </div>
             </div>
 
-            <div class="menu-despesas">
+            <!-- 19.75: faixa de situação (substitui o cartão "Situação do backup" do menu) e quatro blocos iguais; as exportações foram para Relatórios -->
+            <p class="faixa-backup" id="faixa-backup" role="status"></p>
 
-                <button type="button" id="botao-backup" class="item-menu">
-                    <span class="item-menu-icone">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#baixar"/></svg>
-                    </span>
-                    <span class="item-menu-texto">
-                        <strong>Fazer backup</strong>
-                        <span>Baixe seus dados em um arquivo.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
+            <div class="grade-backup">
+                <div class="painel-card vidro bloco-backup" data-tilt>
+                    <h3 class="titulo-com-ladrilho"><span class="ladrilho tom-dourado"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#baixar"/></svg></span>Fazer backup</h3>
+                    <p>Baixe seus dados em um arquivo.</p>
+                    <button type="button" id="botao-backup" class="botao-principal">Fazer agora</button>
+                </div>
 
-                <label class="item-menu" for="arquivo-backup">
-                    <span class="item-menu-icone">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-2b08a5"/></svg>
-                    </span>
-                    <span class="item-menu-texto">
-                        <strong>Restaurar backup</strong>
-                        <span>Escolha um arquivo .json salvo antes.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                    <input
-                        type="file"
-                        id="arquivo-backup"
-                        class="arquivo-oculto"
-                        accept=".json,application/json"
-                    >
-                </label>
+                <div class="painel-card vidro bloco-backup" data-tilt>
+                    <h3 class="titulo-com-ladrilho"><span class="ladrilho tom-roxo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-2b08a5"/></svg></span>Restaurar backup</h3>
+                    <p>Escolha um arquivo .json salvo antes.</p>
+                    <button type="button" id="botao-restaurar" class="botao-secundario">Restaurar</button>
+                    <input type="file" id="arquivo-backup" class="arquivo-oculto" accept=".json,application/json" tabindex="-1" aria-hidden="true">
+                </div>
 
                 <!-- v18.44: acesso fixo à conta (o cartão do menu lateral some em telas baixas) -->
-                <button type="button" class="item-menu" data-conta>
-                    <span class="item-menu-icone tom-roxo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#nuvem"/></svg></span>
-                    <span class="item-menu-texto">
-                        <strong>Conta e sincronização</strong>
-                        <span>Backup criptografado na nuvem para usar em outros aparelhos.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
+                <div class="painel-card vidro bloco-backup" data-tilt>
+                    <h3 class="titulo-com-ladrilho"><span class="ladrilho tom-roxo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#nuvem"/></svg></span>Conta e sincronização</h3>
+                    <p>Backup criptografado na nuvem para usar em outros aparelhos.</p>
+                    <button type="button" class="botao-secundario" data-conta aria-label="Abrir Conta e sincronização">Abrir</button>
+                </div>
 
-                <!-- v16.6: exportação -->
-                <button type="button" id="botao-exportar-csv" class="item-menu">
-                    <span class="item-menu-icone">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-3a9180"/></svg>
-                    </span>
-                    <span class="item-menu-texto">
-                        <strong>Exportar despesas</strong>
-                        <span>Planilha CSV que abre no Excel ou no Google Planilhas.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
-
-                <button type="button" id="botao-relatorio-pdf" class="item-menu">
-                    <span class="item-menu-icone">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#arquivo"/></svg>
-                    </span>
-                    <span class="item-menu-texto">
-                        <strong>Relatório do mês</strong>
-                        <span>Resumo, categorias e lançamentos para imprimir ou salvar em PDF.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
-
+                <div class="painel-card vidro bloco-backup" data-tilt>
+                    <h3 class="titulo-com-ladrilho" id="titulo-backup-auto"><span class="ladrilho tom-sucesso"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#escudo"/></svg></span>Backup automático</h3>
+                    <p id="texto-backup-auto">Gera um arquivo de backup na data programada.</p>
+                    <label class="chave-bloco">
+                        <input type="checkbox" class="chave-liga" id="chave-backup-auto" role="switch" aria-labelledby="titulo-backup-auto" aria-describedby="texto-backup-auto">
+                        <span id="estado-backup-auto">Desligado</span>
+                    </label>
+                </div>
             </div>
 
             <!-- v15: backup automático -->
@@ -2878,13 +2792,13 @@ body.menu-recolhido .menu-lateral .menu-item > span.rosto-bufunfa, body.menu-sem
 
     <!-- JavaScript do aplicativo -->
     <!-- v18.40: o JS só roda depois deste CSS (o navegador espera a folha anterior ao script) -->
-    <link rel="stylesheet" href="Controlefinanceiro.css?v=19.74">
-    <script src="rendimento.js?v=19.74"></script> <!-- v18.58: catálogo e cálculo de rendimento, os mesmos do simulador da landing -->
+    <link rel="stylesheet" href="Controlefinanceiro.css?v=19.79">
+    <script src="rendimento.js?v=19.79"></script> <!-- v18.58: catálogo e cálculo de rendimento, os mesmos do simulador da landing -->
     <script src="assets/sentry/sentry-browser-11.23.0.min.js"></script> <!-- v18.96: relatórios de erro (só erros, sem dados pessoais; ver erros.js) -->
-    <script src="erros.js?v=19.74"></script>
-    <script src="Controlefinanceiro-transicao.js?v=19.74"></script> <!-- v19.08: círculo da troca de tema (trocarTema) -->
-    <script src="Controlefinanceiro.js?v=19.74"></script>
-    <script src="elastico.js?v=19.74" defer></script>
+    <script src="erros.js?v=19.79"></script>
+    <script src="Controlefinanceiro-transicao.js?v=19.79"></script> <!-- v19.08: círculo da troca de tema (trocarTema) -->
+    <script src="Controlefinanceiro.js?v=19.79"></script>
+    <script src="elastico.js?v=19.79" defer></script>
 
 </body>
 </html>

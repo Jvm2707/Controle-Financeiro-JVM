@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 18 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 19 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -73,6 +73,7 @@ Recursos marcados como **"Em breve"** ainda não existem e **não entram no pre�
 - O código Pix vale por cerca de 30 minutos. Depois disso ele expira e nada é cobrado.
 - Pagar o anual de novo antes do fim soma mais 12 meses. O mês sem renovação também soma ao período que você já tem.
 - Com a renovação automática, o Mercado Pago faz a primeira cobrança em cerca de 1 hora. Se você já tem um período pago, a primeira cobrança só acontece no fim dele.
+- Com a renovação automática ligada, o Premium tem **3 dias de tolerância** depois da data da cobrança, para um atraso do cartão não tirar o seu acesso. Esses dias não são cobrados e não mudam a data da cobrança.
 
 ### Aviso antes de cada renovação
 

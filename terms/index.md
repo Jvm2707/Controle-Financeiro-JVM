@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 19 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 20 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -59,7 +59,7 @@ Ver e entender os seus dados é sempre grátis: lançamentos, cartões, faturas,
 
 ### O que é "Em breve"
 
-Recursos marcados como **"Em breve"** ainda não existem e **não entram no preço**. Quando existirem, entram no Premium sem aumento para quem já assina. Temas e roupas de evento não são vendidos: se ganham por missão, na época do evento (em Conta › Missões de evento), e ficam com quem ganhou.
+Recursos marcados como **"Em breve"** ainda não existem e **não entram no preço**. Quando existirem, entram no Premium sem aumento para quem já assina. Temas e roupas de evento não são vendidos: se ganham por missão, na época do evento (em Conta › Missões de evento), e ficam com quem ganhou. Cumprir a missão não exige conta; para usar o prêmio, é preciso criar a conta gratuita.
 
 ### Teste grátis de 7 dias
 

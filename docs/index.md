@@ -108,7 +108,7 @@ As despesas recorrentes são mantidas com 12 meses de ocorrências à frente. Ca
 - **Fazer backup** (tela Backup) gera `backup-financeiro-AAAA-MM-DD.json` com receitas, receitas recorrentes, despesas, metas, investimentos, aportes, resgates, meta da reserva, exclusões de ocorrências, categorias, orçamentos e cartões. O arquivo leva o campo `versao` (formato atual: 15) e a data de geração.
 - **Restaurar backup** valida o arquivo (listas obrigatórias, datas no formato `AAAA-MM-DD`, valores numéricos positivos) e substitui os dados atuais depois da confirmação. Backups de versões anteriores continuam aceitos.
 - **Backup automático** grava `backup-auto-financeiro-AAAA-MM-DD.json` na pasta escolhida, nos navegadores com suporte à File System Access API (Chrome e Edge no computador).
-- **Exportar despesas** gera um CSV que abre no Excel ou no Google Planilhas. **Relatório para imprimir** monta um documento A4 do mês (grátis) ou de vários meses, do ano ou de datas escolhidas (Premium), em tema claro ou escuro, com a opção de esconder os valores. O Premium também baixa uma planilha do Excel (.xlsx) com as abas Resumo, Categorias, Lançamentos e Metas.
+- **Exportar** (tela Relatórios, no Premium; o teste grátis inclui) gera, no próprio aparelho, um relatório A4 em PDF pela impressão do navegador (tema claro ou escuro, com a opção de esconder os valores), uma planilha do Excel (.xlsx) com as abas Resumo, Categorias, Lançamentos e Metas ou um CSV que abre no Excel e no Google Planilhas. O período pode ser um mês, vários meses, um ano ou datas escolhidas, inclusive do primeiro lançamento até hoje.
 
 O arquivo de backup não é criptografado.
 

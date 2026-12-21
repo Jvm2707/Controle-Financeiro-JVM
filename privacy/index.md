@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 18 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 21 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -131,7 +131,7 @@ Os lembretes são opcionais e configurados em **Ajustar lembretes**, no sino. Qu
 - **Exportar backup:** gera um arquivo `backup-financeiro-AAAA-MM-DD.json` no seu aparelho. O arquivo **não é criptografado**: guarde-o com o mesmo cuidado que teria com um extrato.
 - **Backup automático:** nos navegadores que permitem acesso a pastas (como Chrome e Edge no computador), o app grava o arquivo na pasta que você escolher. Se ela for sincronizada com um serviço de nuvem, a cópia segue as regras desse serviço.
 - **Conflitos na sincronização:** o app pergunta qual versão manter e baixa antes um arquivo da versão descartada, também sem criptografia.
-- **Exportar despesas (CSV), relatórios e planilha do Excel:** gerados no próprio aparelho, sem envio pela internet.
+- **Exportar relatórios (PDF, Excel e CSV):** gerados no próprio aparelho, sem envio pela internet.
 
 ## Como apagar seus dados
 

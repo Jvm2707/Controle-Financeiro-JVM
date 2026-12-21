@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 20 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 21 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -45,17 +45,16 @@ Quem tem meses pagos e ainda não usados recebe desconto ao passar para o vital�
 
 ### O que o Premium inclui
 
-O grátis faz tudo; o Premium sincroniza seus aparelhos, avisa você por e-mail e celular e deixa o app com a sua cara:
+O grátis cobre todo o controle do seu dinheiro; o Premium sincroniza seus aparelhos, avisa você por e-mail e celular, exporta relatórios e deixa o app com a sua cara:
 
 - sincronização entre aparelhos, com os dados guardados criptografados;
 - lembretes por e-mail e no celular (no plano grátis, os lembretes aparecem só no app);
 - os acabamentos ouro, prata e grafite do cartão Bufunfa (o plano grátis usa o básico);
 - as roupas Premium do Bufunfa (Magnata, Barão e Moletom);
 - 8 temas de cor com fundo próprio (Ametista Real, Rubi, Esmeralda, Aurora, Pôr do sol, Neon, Sakura e Solar; Escuro dourado e Claro são grátis);
-- a planilha do Excel (.xlsx);
-- o relatório para imprimir de vários meses, de datas escolhidas e do ano.
+- a exportação de relatórios em PDF, Excel (.xlsx) e CSV, de um mês, de vários meses, do ano ou de datas escolhidas.
 
-Ver e entender os seus dados é sempre grátis: lançamentos, cartões, faturas, a fatura do cartão por categoria, os próximos 12 meses do cartão, metas, investimentos, importação de extrato, o relatório do mês para imprimir ou salvar em PDF, o CSV das despesas e o backup em arquivo.
+Ver e entender os seus dados é sempre grátis: lançamentos, cartões, faturas, a fatura do cartão por categoria, os próximos 12 meses do cartão, metas, investimentos, importação de extrato, os relatórios na tela, o backup em arquivo e, na Conta, "Baixar meus dados".
 
 ### O que é "Em breve"
 

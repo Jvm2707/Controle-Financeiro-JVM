@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "20.03";
+const VERSAO = "20.04";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -17,6 +17,7 @@ const NUCLEO = [
     "./assets/sentry/sentry-browser-11.23.0.min.js",
     "./Controlefinanceiro.js?v=" + VERSAO,
     "./Controlefinanceiro-transicao.js?v=" + VERSAO,
+    "./Controlefinanceiro-entrada.js?v=" + VERSAO, // 20.04: animação de entrada (a arte de Natal só entra no cache quando é usada)
     "./Controlefinanceiro-sobre.js?v=" + VERSAO, // v18.31: Novidades da tela Sobre (carregadas sob demanda)
     "./Controlefinanceiro-nuvem.js?v=" + VERSAO, // v18.43: conta e sincronização (carregada sob demanda)
     "./Controlefinanceiro-relatorio.js?v=" + VERSAO, // v18.83: relatório para imprimir e Excel (sob demanda)

@@ -33,7 +33,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 
 | O que | Para quê | Até quando | Como apagar |
 |---|---|---|---|
-| E-mail da conta, nome de exibição, como o Bufunfa te chama, acabamento do cartão e a marca de que o tutorial já foi visto | Entrar na conta e mostrar o seu perfil nos aparelhos | Enquanto a conta existir | Editar perfil, Trocar e-mail ou Apagar conta |
+| E-mail da conta, nome de exibição, acabamento do cartão, o apelido de quem o informou antes de 22/12/2026 (o campo não existe mais, e salvar o perfil apaga o que ficou) e a marca de que o tutorial já foi visto | Entrar na conta e mostrar o seu perfil nos aparelhos | Enquanto a conta existir | Editar perfil, Trocar e-mail ou Apagar conta |
 | Backup criptografado (com o vetor de inicialização e o número da versão) | Sincronizar os aparelhos | Enquanto a conta existir. Limpar dados o substitui por um backup vazio, com a data da limpeza | Backup → Limpar dados, ou Apagar conta |
 | Código de emergência: só um verificador (HMAC com segredo do servidor) e uma cópia da chave cifrada com o próprio código | Entrar na conta e abrir os dados sem o e-mail | Enquanto a conta existir; gerar um código novo substitui o anterior, e o link "Não fui eu" apaga o código criado depois que o aparelho entrou | Apagar conta |
 | Chave dos dados, cifrada (AES-GCM) com uma chave que só as funções do servidor têm | Abrir os dados em um aparelho novo, só com o login (e o PIN, se você criar um) | Enquanto a conta existir | Apagar conta |
@@ -41,7 +41,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Aparelhos conectados: nome do aparelho (como "Chrome no Windows"), data do primeiro e do último acesso, um verificador (HMAC) do segredo guardado no aparelho, a referência da sessão de login e, por 7 dias, um verificador do link "Não fui eu" | Reconhecer o aparelho, mostrar a lista em Conta → Aparelhos e desconectar um aparelho | Até desconectar o aparelho ou apagar a conta | Conta → Aparelhos → Desconectar, ou Apagar conta |
 | Tentativas de "Perdi o acesso ao meu e-mail" (só um HMAC do e-mail e do IP) | Limitar tentativas | 1 dia | Sozinho |
 | Premium: plano, situação, validade, números do pagamento e da assinatura no Mercado Pago e o tema dos e-mails (claro ou escuro) | Liberar o Premium, avisar antes da renovação e escolher o visual dos e-mails | Enquanto a conta existir | Apagar conta |
-| Pagamentos, inclusive os iniciados e não pagos: número no Mercado Pago, plano, situação, valor e data da aprovação. **Nunca o CPF nem dados do cartão** | Recibos, reembolso e controle financeiro | Pelo prazo exigido por lei; depois de apagar a conta, ficam **sem ligação com ela** | Não são apagados com a conta (obrigação legal) |
+| Pagamentos, inclusive os iniciados e não pagos: número no Mercado Pago, plano, situação, valor e data da aprovação. **Nunca o CPF nem dados do cartão** | Histórico de pagamentos, reembolso e controle financeiro | Pelo prazo exigido por lei; depois de apagar a conta, ficam **sem ligação com ela** | Não são apagados com a conta (obrigação legal) |
 | Teste grátis usado: um código gerado a partir do e-mail (e, com Google, do identificador da conta Google), que não permite descobrir o e-mail | Evitar abuso do teste grátis | Guardado para evitar abuso do teste grátis, **sem ligação com a sua conta** depois de apagada | Não é apagado com a conta |
 | Lembretes agendados: tipo do aviso (por exemplo, "fatura vence"), data e hora do envio, data real da fatura, um rótulo curto que você escolheu (apelido do cartão ou nome da meta) e o canal | Mandar o e-mail ou a notificação na hora certa | Até o envio; os já enviados são apagados **30 dias depois** | Desligar o lembrete, Limpar dados (os ainda não enviados) ou Apagar conta |
 | Notificação no celular: o endereço de inscrição do aparelho (Web Push) | Entregar a notificação | Até você desligar a opção, sair da conta neste aparelho ou o navegador cancelar a inscrição | Desligar em Ajustar lembretes, no sino |
@@ -100,7 +100,7 @@ Pela LGPD (art. 18), você pode, a qualquer momento:
 | Direito | Como fazer |
 |---|---|
 | Acessar e baixar os seus dados | **Conta → Baixar meus dados**: gera na hora um arquivo com tudo o que o servidor guarda sobre você (conta, Premium, pagamentos, backup criptografado, lembretes, notificações, e-mails parados, avisos enviados, roupas ganhas, se o código de emergência está ativo, os aparelhos conectados e se a chave e o PIN estão no servidor) e os dados deste aparelho. Chaves e verificadores de segurança não entram no arquivo. |
-| Corrigir | **Conta → Editar perfil** (nome e como o Bufunfa te chama) e **Trocar e-mail**. Os dados financeiros você corrige no próprio app. |
+| Corrigir | **Conta → Editar perfil** (nome) e **Trocar e-mail**. Os dados financeiros você corrige no próprio app. |
 | Apagar | **Conta → Apagar conta** (a conta e tudo o que está na nuvem) e **Backup → Limpar dados** (o que você cadastrou, sem apagar a conta). |
 | Revogar o consentimento | Desligar a notificação no celular em **Ajustar lembretes**, no sino, ou usar o descadastro de qualquer e-mail. |
 | Saber com quem compartilhamos e tirar dúvidas | Esta página, ou pelo falecom.bufunfa@gmail.com. |

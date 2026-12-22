@@ -7,6 +7,7 @@
   "start_url": "./app/",
   "scope": "./",
   "display": "standalone",
+  "launch_handler": { "client_mode": "focus-existing" },
   "orientation": "portrait-primary",
   "background_color": "#09090B",
   "theme_color": "#09090B",

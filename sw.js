@@ -118,9 +118,7 @@ self.addEventListener("fetch", function(evento) {
     if (pedido.mode === "navigate") {
         // A da versão atual: a anterior também está guardada e viria primeiro numa busca em todos os caches
         const guardada = function() {
-            return caches.open(CACHE_APP).then(function(cache) {
-                return cache.match(pagina, { ignoreSearch: true }).then(function(r) { return r || cache.match("./app/"); });
-            });
+            return caches.open(CACHE_APP).then(function(cache) { return cache.match(pagina, { ignoreSearch: true }); });
         };
         const daRede = function() {
             return internet().then(function(resposta) {
@@ -136,7 +134,10 @@ self.addEventListener("fetch", function(evento) {
                     evento.waitUntil(caches.open(CACHE_APP).then(function(cache) { return cache.put(pagina, copia); }));
                     return resposta;
                 });
-            }).catch(guardada);
+            }).catch(function() {
+                // sem internet e sem a página pedida: abre o app
+                return guardada().then(function(r) { return r || caches.open(CACHE_APP).then(function(cache) { return cache.match("./app/"); }); });
+            });
         };
         // Com uma versão nova esperando, a página é a guardada desta
         evento.waitUntil(Promise.resolve(evento.preloadResponse).catch(function() {})); // o adiantado que não for usado

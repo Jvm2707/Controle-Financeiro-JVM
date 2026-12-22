@@ -1,6 +1,6 @@
 # Contato e suporte
 
-*Última atualização: 16 de dezembro de 2026*
+*Última atualização: 22 de dezembro de 2026*
 
 O Bufunfa é mantido por um desenvolvedor independente. Não há central de atendimento nem telefone. Os canais abaixo são os que realmente existem.
 
@@ -44,7 +44,7 @@ Em **Conta → Baixar meus dados**. O arquivo sai na hora, com tudo o que o serv
 
 ### Como apago a minha conta?
 
-Em **Conta → Apagar conta**. A conta e os backups da nuvem são apagados em definitivo, e a renovação, se estiver ligada, é desligada antes. Para apagar também os dados deste aparelho, use **Sobre → Dados do app → Limpar dados deste navegador**. Os detalhes estão na [política de privacidade](../privacy/#como-apagar-seus-dados).
+Em **Conta → Apagar conta**. A conta e os backups da nuvem são apagados em definitivo, e a renovação, se estiver ligada, é desligada antes. Os dados deste aparelho continuam nele; para apagá-los depois, use **Backup → Limpar dados**. Para recomeçar do zero sem perder a conta, use só **Limpar dados**. Os detalhes estão na [política de privacidade](../privacy/#como-apagar-seus-dados).
 
 ## Ao relatar um problema
 

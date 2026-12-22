@@ -68,7 +68,7 @@
         <article class="cartao">
             <p class="sobretitulo">Privacidade</p>
 <h1 id="politica-de-privacidade">Política de privacidade</h1>
-<p><em>Última atualização: 21 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
+<p><em>Última atualização: 22 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
 <p>Esta política descreve como o <strong>Bufunfa</strong> trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no <a href="https://github.com/jvm2707/Controle-Financeiro-JVM">repositório do projeto</a>.</p>
 <p><strong>Responsável pelos dados (controlador):</strong> João Victor Monte de Souza Ramos, CPF 141.542.197-82. Contato para privacidade: falecom.bufunfa@gmail.com.</p>
 <nav class="toc" aria-label="Nesta página"><span class="toctitle">Nesta página</span><ul>
@@ -110,7 +110,7 @@
 </tr>
 <tr>
 <td><code>sessionStorage</code></td>
-<td>A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; e o e-mail da tela "Confirme seu e-mail", até a confirmação. Tudo some ao fechar a aba.</td>
+<td>A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; e o e-mail da tela "Confirme seu e-mail", até a confirmação; e, ao limpar os dados, a marca para mostrar o aviso de conclusão. Tudo some ao fechar a aba.</td>
 </tr>
 <tr>
 <td><code>IndexedDB</code></td>
@@ -144,8 +144,8 @@
 <tr>
 <td>Backup criptografado (com o vetor de inicialização e o número da versão)</td>
 <td>Sincronizar os aparelhos</td>
-<td>Enquanto a conta existir</td>
-<td>Apagar conta</td>
+<td>Enquanto a conta existir. Limpar dados o substitui por um backup vazio, com a data da limpeza</td>
+<td>Backup → Limpar dados, ou Apagar conta</td>
 </tr>
 <tr>
 <td>Código de emergência: só um verificador (HMAC com segredo do servidor) e uma cópia da chave cifrada com o próprio código</td>
@@ -199,7 +199,7 @@
 <td>Lembretes agendados: tipo do aviso (por exemplo, "fatura vence"), data e hora do envio, data real da fatura, um rótulo curto que você escolheu (apelido do cartão ou nome da meta) e o canal</td>
 <td>Mandar o e-mail ou a notificação na hora certa</td>
 <td>Até o envio; os já enviados são apagados <strong>30 dias depois</strong></td>
-<td>Desligar o lembrete ou Apagar conta</td>
+<td>Desligar o lembrete, Limpar dados (os ainda não enviados) ou Apagar conta</td>
 </tr>
 <tr>
 <td>Notificação no celular: o endereço de inscrição do aparelho (Web Push)</td>
@@ -373,7 +373,7 @@
 </tr>
 <tr>
 <td>Apagar</td>
-<td><strong>Conta → Apagar conta</strong> (nuvem) e <strong>Sobre → Dados do app → Limpar dados deste navegador</strong> (aparelho).</td>
+<td><strong>Conta → Apagar conta</strong> (a conta e tudo o que está na nuvem) e <strong>Backup → Limpar dados</strong> (o que você cadastrou, sem apagar a conta).</td>
 </tr>
 <tr>
 <td>Revogar o consentimento</td>
@@ -414,7 +414,12 @@
 <h2 id="como-apagar-seus-dados">Como apagar seus dados</h2>
 <ul>
 <li><strong>Nuvem:</strong> Conta → Apagar conta. Apaga a conta, o backup, a chave guardada no servidor, o PIN, a lista de aparelhos, o código de emergência, o Premium, os lembretes, as inscrições de notificação, os e-mails parados e os avisos enviados. Se a renovação automática estiver ligada, ela é desligada antes. Ficam só, sem ligação com a conta: os registros de pagamento (obrigação legal) e o código do teste grátis (para evitar abuso). O Mercado Pago mantém os registros dele conforme a política dele.</li>
-<li><strong>Aparelho:</strong> Sobre → Dados do app → Limpar dados deste navegador, com dupla confirmação. Apagar os dados do site nas configurações do navegador também remove tudo.</li>
+<li><strong>O que você cadastrou:</strong> Backup → Limpar dados, digitando LIMPAR para confirmar.<ul>
+<li><strong>Sem conta:</strong> apaga tudo deste aparelho, inclusive as preferências e as roupas ganhas.</li>
+<li><strong>Com conta:</strong> apaga os dados deste aparelho, o backup da nuvem e os lembretes ainda não enviados. Exige internet. Continuam a conta, o login, o plano, as roupas ganhas e as preferências. Com o Premium, os outros aparelhos da conta também são limpos quando abrirem o app com internet; se um deles tiver alterações feitas depois da limpeza, o app pergunta antes. Sem o Premium, os outros aparelhos não mudam.</li>
+</ul>
+</li>
+<li><strong>Aparelho:</strong> apagar os dados do site nas configurações do navegador também remove tudo o que está nele.</li>
 </ul>
 <p>A exclusão não pode ser desfeita. Faça um backup antes, se quiser guardar uma cópia.</p>
 <h2 id="mudancas-nesta-politica">Mudanças nesta política</h2>

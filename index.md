@@ -43,7 +43,7 @@ Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app fun
 - A sincronização entre aparelhos exige conta e é feita pelo backup inteiro: em caso de alteração nos dois lados, o app pergunta qual versão manter.
 - Login com e-mail e senha, código no e-mail ou Google. Num aparelho novo, os dados da nuvem abrem com o login e com o PIN, se houver. Os dados de cada aparelho continuam nele.
 - Os dados no aparelho e o arquivo de backup JSON não são criptografados; só o backup enviado à nuvem é.
-- Limpar os dados do navegador apaga os dados do app.
+- Limpar os dados do navegador apaga os dados do app. Para recomeçar do zero, use **Backup → Limpar dados**: com conta, o login continua e o backup da nuvem também é limpo.
 - Cotações dependem de serviços públicos de terceiros e podem falhar.
 - O app não oferece API própria, SDK, CLI ou servidor MCP. Ele apenas consulta APIs públicas de cotações e taxas (Banco Central do Brasil, AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi e Yahoo Finance), enviando só códigos e datas.
 - Simulações são estimativas e não constituem recomendação de investimento.

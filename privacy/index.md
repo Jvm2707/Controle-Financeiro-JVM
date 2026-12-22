@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 21 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 22 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -21,7 +21,7 @@ Esta política descreve como o **Bufunfa** trata as informações de quem o usa,
 | Armazenamento do navegador | O que guarda |
 |---|---|
 | `localStorage` | Todos os dados financeiros: despesas, receitas, receitas recorrentes, cartões (apelido, final com 4 dígitos, dias de fechamento e vencimento, limite), categorias, orçamentos, metas e aportes, investimentos, aportes e resgates, meta da reserva, exclusões de ocorrências e histórico de importações de extrato. Também guarda preferências (tema, valores ocultos, tela atual, moedas da cotação, roupa e som do Bufunfa), as roupas ganhas, a carta ao Papai Noel e os dias seguidos com registro (que liberam as roupas; ficam neste aparelho, fora do backup e da sincronização; com conta, as roupas ganhas também ficam na conta, como descrito abaixo), a última cotação obtida, imagens de logos que você enviar para os cartões e, se você informar, o token gratuito da Brapi. Com um pagamento do Premium em aberto, guarda o número dele, o plano e a validade, até a confirmação. Com conta, guarda também o e-mail, o nome de exibição, como o Bufunfa te chama, o acabamento do cartão, os tokens de acesso da sessão, a versão e a data da última sincronização, de qual conta são os dados deste navegador (para nunca enviá-los a outra conta sem perguntar) e o identificador e um segredo aleatório deste aparelho (para o servidor reconhecê-lo). Com o Premium, guarda uma cópia do plano, da situação e da validade, só para exibir na tela. Guarda ainda a data da primeira abertura e quando as sugestões de criar conta foram mostradas ou recusadas, para não repeti-las. |
-| `sessionStorage` | A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; e o e-mail da tela "Confirme seu e-mail", até a confirmação. Tudo some ao fechar a aba. |
+| `sessionStorage` | A posição da rolagem da página, por alguns instantes, quando o app é recarregado para aplicar uma atualização; e o e-mail da tela "Confirme seu e-mail", até a confirmação; e, ao limpar os dados, a marca para mostrar o aviso de conclusão. Tudo some ao fechar a aba. |
 | `IndexedDB` | A referência da pasta escolhida para o backup automático e, se você tiver conta, a chave de criptografia da sincronização e, se outra conta entrar neste navegador, uma cópia dos dados da conta anterior, que volta quando ela entrar de novo e é apagada nesse momento ou ao limpar os dados do navegador. |
 | Cache do service worker | Os arquivos do próprio app (para funcionar sem internet) e, se você ativar os lembretes, uma lista com o nome, o valor e a data das contas que vencem nos próximos dias, usada para mostrar as notificações no próprio aparelho. |
 
@@ -34,7 +34,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | O que | Para quê | Até quando | Como apagar |
 |---|---|---|---|
 | E-mail da conta, nome de exibição, como o Bufunfa te chama, acabamento do cartão e a marca de que o tutorial já foi visto | Entrar na conta e mostrar o seu perfil nos aparelhos | Enquanto a conta existir | Editar perfil, Trocar e-mail ou Apagar conta |
-| Backup criptografado (com o vetor de inicialização e o número da versão) | Sincronizar os aparelhos | Enquanto a conta existir | Apagar conta |
+| Backup criptografado (com o vetor de inicialização e o número da versão) | Sincronizar os aparelhos | Enquanto a conta existir. Limpar dados o substitui por um backup vazio, com a data da limpeza | Backup → Limpar dados, ou Apagar conta |
 | Código de emergência: só um verificador (HMAC com segredo do servidor) e uma cópia da chave cifrada com o próprio código | Entrar na conta e abrir os dados sem o e-mail | Enquanto a conta existir; gerar um código novo substitui o anterior, e o link "Não fui eu" apaga o código criado depois que o aparelho entrou | Apagar conta |
 | Chave dos dados, cifrada (AES-GCM) com uma chave que só as funções do servidor têm | Abrir os dados em um aparelho novo, só com o login (e o PIN, se você criar um) | Enquanto a conta existir | Apagar conta |
 | PIN (opcional): só um HMAC do PIN com um valor aleatório, o número de tentativas erradas e o fim do bloqueio. Pedido de PIN novo: só um HMAC do código enviado por e-mail e a validade | Conferir o PIN no servidor e bloquear por 15 minutos depois de 5 erros | Enquanto a conta existir; o código de PIN novo vale 10 minutos | Conta → Acesso → Tirar, ou Apagar conta |
@@ -43,7 +43,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Premium: plano, situação, validade, números do pagamento e da assinatura no Mercado Pago e o tema dos e-mails (claro ou escuro) | Liberar o Premium, avisar antes da renovação e escolher o visual dos e-mails | Enquanto a conta existir | Apagar conta |
 | Pagamentos, inclusive os iniciados e não pagos: número no Mercado Pago, plano, situação, valor e data da aprovação. **Nunca o CPF nem dados do cartão** | Recibos, reembolso e controle financeiro | Pelo prazo exigido por lei; depois de apagar a conta, ficam **sem ligação com ela** | Não são apagados com a conta (obrigação legal) |
 | Teste grátis usado: um código gerado a partir do e-mail (e, com Google, do identificador da conta Google), que não permite descobrir o e-mail | Evitar abuso do teste grátis | Guardado para evitar abuso do teste grátis, **sem ligação com a sua conta** depois de apagada | Não é apagado com a conta |
-| Lembretes agendados: tipo do aviso (por exemplo, "fatura vence"), data e hora do envio, data real da fatura, um rótulo curto que você escolheu (apelido do cartão ou nome da meta) e o canal | Mandar o e-mail ou a notificação na hora certa | Até o envio; os já enviados são apagados **30 dias depois** | Desligar o lembrete ou Apagar conta |
+| Lembretes agendados: tipo do aviso (por exemplo, "fatura vence"), data e hora do envio, data real da fatura, um rótulo curto que você escolheu (apelido do cartão ou nome da meta) e o canal | Mandar o e-mail ou a notificação na hora certa | Até o envio; os já enviados são apagados **30 dias depois** | Desligar o lembrete, Limpar dados (os ainda não enviados) ou Apagar conta |
 | Notificação no celular: o endereço de inscrição do aparelho (Web Push) | Entregar a notificação | Até você desligar a opção, sair da conta neste aparelho ou o navegador cancelar a inscrição | Desligar em Ajustar lembretes, no sino |
 | E-mails parados ("Parar estes lembretes" ou "Parar todos os e-mails") | Não mandar o que você parou | Enquanto a conta existir | Apagar conta |
 | Roupas ganhas nas missões: só o nome da roupa (por exemplo, "papai-noel-falido") e o dia em que foi ganha. A carta e a meta ficam no aparelho | Mostrar as roupas e os temas ganhos em todos os seus aparelhos | Enquanto a conta existir | Apagar conta |
@@ -101,7 +101,7 @@ Pela LGPD (art. 18), você pode, a qualquer momento:
 |---|---|
 | Acessar e baixar os seus dados | **Conta → Baixar meus dados**: gera na hora um arquivo com tudo o que o servidor guarda sobre você (conta, Premium, pagamentos, backup criptografado, lembretes, notificações, e-mails parados, avisos enviados, roupas ganhas, se o código de emergência está ativo, os aparelhos conectados e se a chave e o PIN estão no servidor) e os dados deste aparelho. Chaves e verificadores de segurança não entram no arquivo. |
 | Corrigir | **Conta → Editar perfil** (nome e como o Bufunfa te chama) e **Trocar e-mail**. Os dados financeiros você corrige no próprio app. |
-| Apagar | **Conta → Apagar conta** (nuvem) e **Sobre → Dados do app → Limpar dados deste navegador** (aparelho). |
+| Apagar | **Conta → Apagar conta** (a conta e tudo o que está na nuvem) e **Backup → Limpar dados** (o que você cadastrou, sem apagar a conta). |
 | Revogar o consentimento | Desligar a notificação no celular em **Ajustar lembretes**, no sino, ou usar o descadastro de qualquer e-mail. |
 | Saber com quem compartilhamos e tirar dúvidas | Esta página, ou pelo falecom.bufunfa@gmail.com. |
 
@@ -136,7 +136,10 @@ Os lembretes são opcionais e configurados em **Ajustar lembretes**, no sino. Qu
 ## Como apagar seus dados
 
 - **Nuvem:** Conta → Apagar conta. Apaga a conta, o backup, a chave guardada no servidor, o PIN, a lista de aparelhos, o código de emergência, o Premium, os lembretes, as inscrições de notificação, os e-mails parados e os avisos enviados. Se a renovação automática estiver ligada, ela é desligada antes. Ficam só, sem ligação com a conta: os registros de pagamento (obrigação legal) e o código do teste grátis (para evitar abuso). O Mercado Pago mantém os registros dele conforme a política dele.
-- **Aparelho:** Sobre → Dados do app → Limpar dados deste navegador, com dupla confirmação. Apagar os dados do site nas configurações do navegador também remove tudo.
+- **O que você cadastrou:** Backup → Limpar dados, digitando LIMPAR para confirmar.
+    - **Sem conta:** apaga tudo deste aparelho, inclusive as preferências e as roupas ganhas.
+    - **Com conta:** apaga os dados deste aparelho, o backup da nuvem e os lembretes ainda não enviados. Exige internet. Continuam a conta, o login, o plano, as roupas ganhas e as preferências. Com o Premium, os outros aparelhos da conta também são limpos quando abrirem o app com internet; se um deles tiver alterações feitas depois da limpeza, o app pergunta antes. Sem o Premium, os outros aparelhos não mudam.
+- **Aparelho:** apagar os dados do site nas configurações do navegador também remove tudo o que está nele.
 
 A exclusão não pode ser desfeita. Faça um backup antes, se quiser guardar uma cópia.
 

@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "20.00";
+const VERSAO = "20.01";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -65,11 +65,17 @@ self.addEventListener("install", function(evento) {
                 // Nos demais, um arquivo que faltar não impede a instalação
                 return Promise.all(NUCLEO.filter(function(url) { return ESSENCIAL.indexOf(url) < 0; }).map(function(url) { return cache.add(url).catch(function() {}); }));
             });
-        }).then(function() { return self.skipWaiting(); }, function(erro) {
+        }).catch(function(erro) {
             // o cache vazio de uma instalação que falhou ocuparia o lugar da versão anterior na próxima ativação
             return caches.open(CACHE_APP).then(function(cache) { return cache.keys(); }).then(function(itens) { return itens.length ? false : caches.delete(CACHE_APP); }).then(function() { throw erro; });
         })
     );
+});
+
+// 20.01: a versão nova fica esperando; só assume quando o app manda (botão "Atualizar" do aviso)
+self.addEventListener("message", function(evento) {
+    if (evento.data === "atualizar") self.skipWaiting();
+    else if (evento.data === "versao" && evento.ports[0]) evento.ports[0].postMessage(VERSAO);
 });
 
 self.addEventListener("activate", function(evento) {
@@ -101,21 +107,30 @@ self.addEventListener("fetch", function(evento) {
 
     // App: internet primeiro (pega a versão nova); sem internet, a guardada
     if (pedido.mode === "navigate") {
-        evento.respondWith(
-            fetch(pedido).then(function(resposta) {
+        // A da versão atual: a anterior também está guardada e viria primeiro numa busca em todos os caches
+        const guardada = function() {
+            return caches.open(CACHE_APP).then(function(cache) {
+                return cache.match(pagina, { ignoreSearch: true }).then(function(r) { return r || cache.match("./app/"); });
+            });
+        };
+        const daRede = function() {
+            return fetch(pedido).then(function(resposta) {
                 // Só guarda a página do app quando carregou certo (nunca uma página de erro 404/500)
-                if (resposta.ok) {
-                    const copia = resposta.clone();
-                    caches.open(CACHE_APP).then(function(cache) { cache.put(pagina, copia); });
-                }
-                return resposta;
-            }).catch(function() {
-                // A da versão atual: a anterior também está guardada e viria primeiro numa busca em todos os caches
-                return caches.open(CACHE_APP).then(function(cache) {
-                    return cache.match(pagina, { ignoreSearch: true }).then(function(r) { return r || cache.match("./app/"); });
+                if (!resposta.ok) return resposta;
+                const copia = resposta.clone();
+                return resposta.clone().text().then(function(texto) {
+                    // 20.01: já é a página de outra publicação: a tela segue nesta versão até o toque em "Atualizar"
+                    if (texto.indexOf("?v=" + VERSAO) < 0) {
+                        self.registration.update().catch(function() {});
+                        return guardada().then(function(r) { return r || resposta; });
+                    }
+                    evento.waitUntil(caches.open(CACHE_APP).then(function(cache) { return cache.put(pagina, copia); }));
+                    return resposta;
                 });
-            })
-        );
+            }).catch(guardada);
+        };
+        // Com uma versão nova esperando, a página é a guardada desta
+        evento.respondWith(self.registration.waiting ? guardada().then(function(r) { return r || daRede(); }) : daRede());
         return;
     }
 

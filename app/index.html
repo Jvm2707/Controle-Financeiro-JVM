@@ -741,8 +741,7 @@ header .header-frase h1 span { white-space: nowrap; }
 header .header-frase h1 { white-space: normal; }
 }
 @media (max-width: 1023px) {
-#inicio .painel-cabecalho-texto h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-#inicio .painel-cabecalho-texto:has(.sobretitulo[hidden]) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#inicio .painel-cabecalho-texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 .pilula-mes { height: var(--botao-m); box-sizing: border-box; }
 .botao-redondo { width: var(--botao-m); height: var(--botao-m); }
@@ -1028,8 +1027,6 @@ body { --dist-erro: #BF3F44; --dist-ouro: #F0B93B; --dist-verde: #4CC38A; }
 
             <div class="painel-cabecalho">
                 <div class="painel-cabecalho-texto">
-                    <!-- 19.75: sem "Painel · Resumo do mês"; o sobretítulo só aparece com a saudação (apelido do perfil) -->
-                    <span class="sobretitulo" hidden></span>
                     <h2>Visão geral <em>financeira</em></h2>
                 </div>
 

@@ -2,8 +2,8 @@
 
 Bufunfa (antigo Controle Financeiro JVM): aplicação web gratuita de **controle financeiro pessoal**, em português do Brasil, para organizar despesas, receitas, cartões de crédito, metas, reserva de emergência e investimentos. Funciona no navegador, sem cadastro, e guarda os dados no aparelho de quem usa.
 
-- **Página inicial:** <https://jvm2707.github.io/Controle-Financeiro-JVM/>
-- **Abrir o app:** <https://jvm2707.github.io/Controle-Financeiro-JVM/app/>
+- **Página inicial:** <https://v3-bufunfa.jvmsr07.workers.dev/>
+- **Abrir o app:** <https://v3-bufunfa.jvmsr07.workers.dev/app/>
 - **Versão:** 3.0.0 (novembro de 2026)
 - **Preço:** grátis, sem anúncios. Premium opcional: R$ 14,90 por mês, R$ 94,90 por ano no Pix (R$ 99,90 no cartão) ou vitalício de fundador por R$ 159,90 (pagamento único, 50 vagas em dois lotes de 25), com 7 dias grátis
 - **Idioma e moeda:** português (Brasil), valores em reais (R$)
@@ -36,7 +36,7 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 ## Como os dados são armazenados
 
-Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização**. Com conta, o servidor (Supabase) recebe apenas o e-mail, as roupas ganhas nas missões (nome e dia) a lista de aparelhos conectados, o PIN opcional (só um HMAC) e o backup criptografado no próprio aparelho. A chave desse backup também fica guardada no servidor, protegida, para abrir os dados em um aparelho novo só com o login (a sincronização faz parte do Premium, com 7 dias grátis). Detalhes na [política de privacidade](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/).
+Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização**. Com conta, o servidor (Supabase) recebe apenas o e-mail, as roupas ganhas nas missões (nome e dia) a lista de aparelhos conectados, o PIN opcional (só um HMAC) e o backup criptografado no próprio aparelho. A chave desse backup também fica guardada no servidor, protegida, para abrir os dados em um aparelho novo só com o login (a sincronização faz parte do Premium, com 7 dias grátis). Detalhes na [política de privacidade](https://v3-bufunfa.jvmsr07.workers.dev/privacy/).
 
 ## Limitações
 
@@ -50,9 +50,9 @@ Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app fun
 
 ## Mais informações
 
-- [Sobre o projeto](https://jvm2707.github.io/Controle-Financeiro-JVM/about/)
-- [Documentação](https://jvm2707.github.io/Controle-Financeiro-JVM/docs/)
-- [Política de privacidade](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/)
-- [Contato](https://jvm2707.github.io/Controle-Financeiro-JVM/contact/)
-- [Guia para agentes de IA (llms.txt)](https://jvm2707.github.io/Controle-Financeiro-JVM/llms.txt)
+- [Sobre o projeto](https://v3-bufunfa.jvmsr07.workers.dev/about/)
+- [Documentação](https://v3-bufunfa.jvmsr07.workers.dev/docs/)
+- [Política de privacidade](https://v3-bufunfa.jvmsr07.workers.dev/privacy/)
+- [Contato](https://v3-bufunfa.jvmsr07.workers.dev/contact/)
+- [Guia para agentes de IA (llms.txt)](https://v3-bufunfa.jvmsr07.workers.dev/llms.txt)
 - [Código-fonte no GitHub](https://github.com/jvm2707/Controle-Financeiro-JVM)

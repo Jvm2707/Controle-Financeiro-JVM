@@ -2,10 +2,10 @@
 
 > Bufunfa (formerly "Controle Financeiro JVM") is a free, browser-based personal finance app in Brazilian Portuguese for tracking expenses, income, credit cards, savings goals, an emergency fund and investments. No sign-up required: by default all financial data stays in the user's browser (localStorage); an optional account syncs an encrypted backup between devices (Premium). Built by an independent developer (JVM) and hosted on GitHub Pages.
 
-- Landing page: https://jvm2707.github.io/Controle-Financeiro-JVM/ (presentation, a 12-month yield simulator that runs in the browser with the app's own rate catalog, and a FAQ)
-- App URL: https://jvm2707.github.io/Controle-Financeiro-JVM/app/
-- Sign in: https://jvm2707.github.io/Controle-Financeiro-JVM/entrar/ (optional account for encrypted sync)
-- Create account: https://jvm2707.github.io/Controle-Financeiro-JVM/criar-conta/
+- Landing page: https://v3-bufunfa.jvmsr07.workers.dev/ (presentation, a 12-month yield simulator that runs in the browser with the app's own rate catalog, and a FAQ)
+- App URL: https://v3-bufunfa.jvmsr07.workers.dev/app/
+- Sign in: https://v3-bufunfa.jvmsr07.workers.dev/entrar/ (optional account for encrypted sync)
+- Create account: https://v3-bufunfa.jvmsr07.workers.dev/criar-conta/
 - Version: 3.0.0 (November 2026)
 - Price: free, no ads. Optional Premium: R$ 14.90/month, R$ 99.90/year or a founder lifetime plan (one-time R$ 159.90, 50 spots in two batches of 25), with a 7-day free trial without card
 - Interface language: Portuguese (Brazil). Currency: Brazilian real (BRL, R$)
@@ -61,7 +61,7 @@ The landing page (index.html) presents the app and loads no app code. Returning 
 - Clearing site data deletes the local copy. Local data and exported backup files are unencrypted JSON.
 - Optional Premium (monthly or yearly, each with optional automatic renewal on a credit card, off by default; lifetime as a one-time payment; Pix or card, paid inside the app; 7-day free trial without card; people with unused paid months get a discount on lifetime) is processed by Mercado Pago. Mercado Pago requires the payer's CPF (Brazilian tax ID) and e-mail: Bufunfa asks for the CPF only at payment time, forwards it to Mercado Pago and never stores or logs it. The Mercado Pago SDK loads only when the Card tab is opened. Free covers all of the tracking; seeing and understanding your own data is always free (card bill by category, the next 12 months on the card, on-screen reports and the backup file included). Premium includes device sync, e-mail and phone reminders, the gold, silver and graphite card finishes, report export in PDF, Excel (.xlsx) and CSV for any period, the Premium outfits of the Bufunfa mascot and 8 color themes with their own backgrounds (Royal Amethyst, Ruby, Emerald, Aurora, Sunset, Neon, Sakura, Solar; Dark gold and Light are free). Event themes and outfits (Christmas) are earned by completing an in-app mission during the event (Account > Event missions), never sold, and stay with whoever earned them. Features marked "coming soon" do not exist yet and are not part of the price. Turning renewal off is the only way to cancel; refunds within 7 days of the first purchase take one button. Bufunfa never receives card data; a Supabase Edge Function verifies the Mercado Pago payment before activating Premium.
 - Outbound requests: Supabase only for users with an account (login, encrypted backup, earned mascot outfits as id and date only, account deletion); public quote APIs (Banco Central do Brasil, AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi, Yahoo Finance) receive only ticker/currency codes and dates, never amounts; Web3Forms only when the user sends feedback (message type, text, app version, device type); a Canarytokens "CSS cloned website" image (served through Amazon CloudFront) loaded by the published app and login stylesheets to detect clones of the site on other domains, which receives the visitor IP, browser and the requesting site origin; Sentry error reports from the app (error type and scrubbed message, code file and line, page address without parameters, browser, app version; no amounts, descriptions, email, account id, clicks or stored IP; Sentry keeps only an approximate country and city derived from it, and deletes reports within 90 days).
-- Full policy: https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/
+- Full policy: https://v3-bufunfa.jvmsr07.workers.dev/privacy/
 
 ## Technical limitations
 
@@ -72,14 +72,14 @@ The landing page (index.html) presents the app and loads no app code. Returning 
 
 ## Pages
 
-- [App home (Markdown)](https://jvm2707.github.io/Controle-Financeiro-JVM/index.md): what the app is, features, how to use, storage, limitations
-- [About](https://jvm2707.github.io/Controle-Financeiro-JVM/about/) · [Markdown](https://jvm2707.github.io/Controle-Financeiro-JVM/about/index.md)
-- [Privacy policy](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/) · [Markdown](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/index.md)
-- [Contact](https://jvm2707.github.io/Controle-Financeiro-JVM/contact/) · [Markdown](https://jvm2707.github.io/Controle-Financeiro-JVM/contact/index.md)
-- [Developer documentation](https://jvm2707.github.io/Controle-Financeiro-JVM/docs/) · [Markdown](https://jvm2707.github.io/Controle-Financeiro-JVM/docs/index.md)
-- [Sitemap](https://jvm2707.github.io/Controle-Financeiro-JVM/sitemap.xml)
+- [App home (Markdown)](https://v3-bufunfa.jvmsr07.workers.dev/index.md): what the app is, features, how to use, storage, limitations
+- [About](https://v3-bufunfa.jvmsr07.workers.dev/about/) · [Markdown](https://v3-bufunfa.jvmsr07.workers.dev/about/index.md)
+- [Privacy policy](https://v3-bufunfa.jvmsr07.workers.dev/privacy/) · [Markdown](https://v3-bufunfa.jvmsr07.workers.dev/privacy/index.md)
+- [Contact](https://v3-bufunfa.jvmsr07.workers.dev/contact/) · [Markdown](https://v3-bufunfa.jvmsr07.workers.dev/contact/index.md)
+- [Developer documentation](https://v3-bufunfa.jvmsr07.workers.dev/docs/) · [Markdown](https://v3-bufunfa.jvmsr07.workers.dev/docs/index.md)
+- [Sitemap](https://v3-bufunfa.jvmsr07.workers.dev/sitemap.xml)
 - [Source code](https://github.com/jvm2707/Controle-Financeiro-JVM)
 
 ## Contact
 
-The only verified contact channel is the in-app feedback form (Sobre → Contato e feedback), delivered to the author by email through Web3Forms. There is no company, phone number or public email address. Details: https://jvm2707.github.io/Controle-Financeiro-JVM/contact/
+The only verified contact channel is the in-app feedback form (Sobre → Contato e feedback), delivered to the author by email through Web3Forms. There is no company, phone number or public email address. Details: https://v3-bufunfa.jvmsr07.workers.dev/contact/

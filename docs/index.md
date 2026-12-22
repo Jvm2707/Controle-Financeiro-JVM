@@ -2,7 +2,7 @@
 
 Guia técnico do projeto: tecnologias, estrutura dos arquivos, como executar, como os dados são armazenados e como funcionam o backup e a restauração.
 
-- **Aplicação:** <https://jvm2707.github.io/Controle-Financeiro-JVM/>
+- **Aplicação:** <https://v3-bufunfa.jvmsr07.workers.dev/>
 - **Repositório:** [github.com/jvm2707/Controle-Financeiro-JVM](https://github.com/jvm2707/Controle-Financeiro-JVM)
 - **Versão documentada:** 3.0.0
 
@@ -50,6 +50,7 @@ Para evitar confusão: o projeto **não oferece API própria, SDK, CLI, servidor
 ├── sw.js                   Service worker (cache offline e lembretes)
 ├── manifest.webmanifest    Manifesto do app instalável
 ├── llms.txt                Guia do projeto para agentes de IA
+├── robots.txt              Regras para buscadores e agentes de IA
 ├── sitemap.xml             Páginas indexáveis
 ├── 404.html                Página de erro "não encontrada"
 ├── .nojekyll               Publica os arquivos como estão (sem Jekyll)

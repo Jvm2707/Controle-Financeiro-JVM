@@ -2,13 +2,13 @@
 
 Bufunfa (antigo Controle Financeiro JVM): aplicação web gratuita de **controle financeiro pessoal**, em português do Brasil: despesas, receitas, cartões de crédito, orçamento, metas, reserva de emergência e investimentos. Funciona no navegador, sem cadastro, e guarda os dados no aparelho de quem usa (`localStorage`).
 
-**Acesse:** https://jvm2707.github.io/Controle-Financeiro-JVM/
+**Acesse:** https://v3-bufunfa.jvmsr07.workers.dev/
 
-- [Sobre o projeto](https://jvm2707.github.io/Controle-Financeiro-JVM/about/)
-- [Documentação técnica](https://jvm2707.github.io/Controle-Financeiro-JVM/docs/)
-- [Política de privacidade](https://jvm2707.github.io/Controle-Financeiro-JVM/privacy/)
-- [Contato](https://jvm2707.github.io/Controle-Financeiro-JVM/contact/)
-- [Guia para agentes de IA (llms.txt)](https://jvm2707.github.io/Controle-Financeiro-JVM/llms.txt)
+- [Sobre o projeto](https://v3-bufunfa.jvmsr07.workers.dev/about/)
+- [Documentação técnica](https://v3-bufunfa.jvmsr07.workers.dev/docs/)
+- [Política de privacidade](https://v3-bufunfa.jvmsr07.workers.dev/privacy/)
+- [Contato](https://v3-bufunfa.jvmsr07.workers.dev/contact/)
+- [Guia para agentes de IA (llms.txt)](https://v3-bufunfa.jvmsr07.workers.dev/llms.txt)
 
 ## Em resumo
 
@@ -30,7 +30,7 @@ python -m http.server 8080
 # http://localhost:8080/
 ```
 
-Os detalhes de estrutura, armazenamento, backup e restauração estão na [documentação](https://jvm2707.github.io/Controle-Financeiro-JVM/docs/).
+Os detalhes de estrutura, armazenamento, backup e restauração estão na [documentação](https://v3-bufunfa.jvmsr07.workers.dev/docs/).
 
 ## Contato
 

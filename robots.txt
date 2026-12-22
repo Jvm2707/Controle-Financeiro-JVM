@@ -1,0 +1,8 @@
+# Bufunfa · conteúdo público, liberado para buscadores e agentes de IA.
+# Os dados de cada pessoa ficam no aparelho dela (ou cifrados na conta) e nunca são publicados aqui.
+# O noindex das prévias (*.workers.dev) vai no cabeçalho (_headers): bloquear a leitura aqui esconderia o noindex.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://v3-bufunfa.jvmsr07.workers.dev/sitemap.xml

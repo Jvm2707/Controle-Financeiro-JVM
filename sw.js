@@ -85,6 +85,9 @@ self.addEventListener("activate", function(evento) {
         caches.keys().then(function(nomes) {
             const antigos = nomes.filter(function(n) { return n.startsWith("cf-app-") && n !== CACHE_APP; }).slice(0, -1);
             return Promise.all(antigos.concat("cf-fontes").map(function(n) { return caches.delete(n); }));
+        }).then(function() {
+            // 20.01: a navegação sai junto com o despertar do service worker
+            return self.registration.navigationPreload && self.registration.navigationPreload.enable();
         }).then(function() { return self.clients.claim(); })
     );
 });
@@ -99,11 +102,17 @@ self.addEventListener("fetch", function(evento) {
 
     // Páginas institucionais (Sobre, Contato, Privacidade, Documentação), arquivos .md e .txt:
     // sempre da internet, sem passar pelo cache do app
+    // 20.01: nas navegações, o pedido que o navegador já adiantou (preload); sem ele, o pedido normal
+    const internet = function() { return Promise.resolve(evento.preloadResponse).then(function(r) { return r || fetch(pedido); }); };
     const escopo = new URL(self.registration.scope);
     const rota = url.pathname.slice(escopo.pathname.length);
     const ehApp = /^(app\/)?(index\.html)?$/.test(rota); // v18.56: landing (/) e app (/app/)
     const pagina = "./" + rota.replace(/index\.html$/, "");
-    if (!ehApp && (pedido.mode === "navigate" || /\.(md|txt|xml)$/.test(rota))) return;
+    if (!ehApp && pedido.mode === "navigate") {
+        evento.respondWith(internet()); // usa o adiantado, para a página não ser pedida duas vezes
+        return;
+    }
+    if (!ehApp && /\.(md|txt|xml)$/.test(rota)) return;
 
     // App: internet primeiro (pega a versão nova); sem internet, a guardada
     if (pedido.mode === "navigate") {
@@ -114,7 +123,7 @@ self.addEventListener("fetch", function(evento) {
             });
         };
         const daRede = function() {
-            return fetch(pedido).then(function(resposta) {
+            return internet().then(function(resposta) {
                 // Só guarda a página do app quando carregou certo (nunca uma página de erro 404/500)
                 if (!resposta.ok) return resposta;
                 const copia = resposta.clone();
@@ -130,6 +139,7 @@ self.addEventListener("fetch", function(evento) {
             }).catch(guardada);
         };
         // Com uma versão nova esperando, a página é a guardada desta
+        evento.waitUntil(Promise.resolve(evento.preloadResponse).catch(function() {})); // o adiantado que não for usado
         evento.respondWith(self.registration.waiting ? guardada().then(function(r) { return r || daRede(); }) : daRede());
         return;
     }

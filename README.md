@@ -17,7 +17,7 @@ Bufunfa (antigo Controle Financeiro JVM): aplicação web gratuita de **controle
 | Versão | 3.0.0 |
 | Tecnologias | HTML, CSS e JavaScript puros, service worker (PWA), SVG |
 | Dados | `localStorage` do navegador; sem servidor, conta ou sincronização |
-| Hospedagem | GitHub Pages (site estático) |
+| Hospedagem | Cloudflare Workers (site estático) |
 | API, SDK, CLI, MCP | O app não oferece API própria. Ele consulta APIs públicas de cotações e taxas (BCB, AwesomeAPI, ExchangeRate-API, CoinGecko, Brapi, Yahoo Finance) |
 | Autor | JVM ([@jvm2707](https://github.com/jvm2707)) |
 

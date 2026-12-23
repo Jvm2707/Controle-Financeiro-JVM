@@ -26,7 +26,7 @@ Para evitar confusão: o projeto **não oferece API própria, SDK, CLI, servidor
 | Detecção de cópias | Canarytoken "CSS cloned website" (canarytokens.org): uma imagem invisível pedida pelo CSS publicado do app e das telas de login avisa o responsável se o site for servido em outro domínio. Só na publicação; a pasta de testes não tem |
 | Relatórios de erro | Sentry, SDK oficial servido pelo próprio site (`assets/sentry/`), configurado em `erros.js`: só erros, sem dados pessoais |
 | Fontes | Geist, Geist Mono, Instrument Serif e Space Grotesk (licença OFL), hospedadas no próprio site em `assets/fontes/` |
-| Hospedagem | GitHub Pages, como site estático |
+| Hospedagem | Cloudflare Workers, como site estático. O endereço antigo (`jvm2707.github.io`) fica no GitHub Pages |
 
 ## Estrutura dos arquivos publicados
 

@@ -29,7 +29,7 @@ Planilhas exigem montar fórmulas e manter tudo à mão. Muitos aplicativos de f
 
 ## Tecnologias
 
-HTML, CSS e JavaScript puros, sem framework. Os dados ficam no armazenamento local do navegador (`localStorage`); a conta opcional usa o Supabase. Os gráficos são desenhados em SVG, e o funcionamento offline usa um service worker. O site é hospedado no GitHub Pages. Os detalhes estão na [documentação](../docs/).
+HTML, CSS e JavaScript puros, sem framework. Os dados ficam no armazenamento local do navegador (`localStorage`); a conta opcional usa o Supabase. Os gráficos são desenhados em SVG, e o funcionamento offline usa um service worker. O site é hospedado no Cloudflare Workers. Os detalhes estão na [documentação](../docs/).
 
 ## O que o projeto não é
 

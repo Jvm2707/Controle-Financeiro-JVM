@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 22 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 23 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
 
@@ -56,8 +56,8 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 
 | Serviço | Para quê | O que recebe |
 |---|---|---|
-| Cloudflare (Workers), conforme a [política do Cloudflare](https://www.cloudflare.com/privacypolicy/) | Hospedagem da versão 3 | O pedido dos arquivos do site, como em qualquer página. Pode registrar dados técnicos de acesso, como o endereço IP. |
-| GitHub Pages, conforme a [declaração de privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement) | Hospedagem do endereço atual (`jvm2707.github.io`) | O mesmo que acima. |
+| Cloudflare (Workers), conforme a [política do Cloudflare](https://www.cloudflare.com/privacypolicy/) | Hospedagem do site | O pedido dos arquivos do site, como em qualquer página. Pode registrar dados técnicos de acesso, como o endereço IP. |
+| GitHub Pages, conforme a [declaração de privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement) | Hospedagem do endereço antigo (`jvm2707.github.io`) | O mesmo que acima. |
 | Supabase, conforme a [política do Supabase](https://supabase.com/privacy) | Conta, login, banco e funções do servidor | O que está na tabela da seção anterior. O Supabase envia o código de login ao seu e-mail. |
 | Google (opcional), conforme a [política do Google](https://policies.google.com/privacy) | Entrar com Google | O Google confirma sua identidade e informa ao Supabase o e-mail e o nome da conta Google. A senha da conta Google não passa pelo app. |
 | Mercado Pago (opcional), conforme a [política do Mercado Pago](https://www.mercadopago.com.br/privacidade) | Pagamento do Premium e reembolso | O plano, o valor, um código da sua conta, o e-mail da conta e o CPF de quem paga. No pagamento, o CPF vai do app para a nossa função no servidor, que o repassa ao Mercado Pago **sem guardar nem registrar**; com cartão, ele vai também direto da tela para o Mercado Pago. Número, validade e código de segurança do cartão são digitados em campos do próprio Mercado Pago, dentro da tela, e **não passam pelo Bufunfa**; o nome escrito no cartão vai da tela direto para o Mercado Pago. Pagar com Pix não carrega nada do Mercado Pago no seu navegador. O script dele (`sdk.mercadopago.com`) só é carregado quando você abre a aba Cartão, e pode coletar dados técnicos do aparelho para prevenir fraude. |

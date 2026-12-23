@@ -1,6 +1,6 @@
 # Bufunfa
 
-> Bufunfa (formerly "Controle Financeiro JVM") is a free, browser-based personal finance app in Brazilian Portuguese for tracking expenses, income, credit cards, savings goals, an emergency fund and investments. No sign-up required: by default all financial data stays in the user's browser (localStorage); an optional account syncs an encrypted backup between devices (Premium). Built by an independent developer (JVM) and hosted on GitHub Pages.
+> Bufunfa (formerly "Controle Financeiro JVM") is a free, browser-based personal finance app in Brazilian Portuguese for tracking expenses, income, credit cards, savings goals, an emergency fund and investments. No sign-up required: by default all financial data stays in the user's browser (localStorage); an optional account syncs an encrypted backup between devices (Premium). Built by an independent developer (JVM) and hosted on Cloudflare Workers.
 
 - Landing page: https://v3-bufunfa.jvmsr07.workers.dev/ (presentation, a 12-month yield simulator that runs in the browser with the app's own rate catalog, and a FAQ)
 - App URL: https://v3-bufunfa.jvmsr07.workers.dev/app/
@@ -65,7 +65,7 @@ The landing page (index.html) presents the app and loads no app code. Returning 
 
 ## Technical limitations
 
-- Static site on GitHub Pages: no server-side logic, no custom HTTP headers, no content negotiation by the Accept header. Markdown versions are published as separate .md files (linked below).
+- Static site on Cloudflare Workers: no server-side logic of its own and no content negotiation by the Accept header. Markdown versions are published as separate .md files (linked below).
 - Requires JavaScript. Offline mode, installation and reminders require HTTPS or localhost.
 - Quotes depend on third-party public services and may be unavailable.
 - Projections and rate comparisons are estimates, not investment advice.

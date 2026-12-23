@@ -250,7 +250,7 @@ section[id]{scroll-margin-top:102px}
 .l-sim-produto{font-size:.72em;padding:6px 12px;appearance:auto}
 .l-sim-produto option{background:#111114;color:#EDEBE6}
 .l-sim-res{border-radius:26px;padding:30px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
-@media (max-width:860px){.l-sim{grid-template-columns:1fr}.l-sim-titulo{font-size:30px}}
+@media (max-width:860px){.l-sim{grid-template-columns:minmax(0,1fr)}.l-sim-titulo{font-size:30px}}
 /* Planilha × Bufunfa: a planilha apaga e o app monta conforme a rolagem */
 .l-pxb{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:28px;align-items:center}
 .l-planilha{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#f4f2ec;color:#222;font:13px/1.2 Arial,sans-serif;box-shadow:0 30px 70px rgba(0,0,0,.5)}
@@ -706,7 +706,7 @@ html.escala-pendente .l-hero-celular .l-celular{visibility:hidden}
 </div>
 <div class="l-sim-res" aria-live="polite">
 <div style="color:#B5B1A8;font-size:15px">Em 12 meses, já descontado o IR</div>
-<div class="mono" style="margin-top:8px;font-size:46px;font-weight:500;color:#6fcf97;letter-spacing:-.02em">+R$&nbsp;<span id="sim-liquido">0,00</span></div>
+<div class="mono" style="margin-top:8px;font-size:clamp(26px,8.2vw,46px);overflow-wrap:anywhere;font-weight:500;color:#6fcf97;letter-spacing:-.02em">+R$&nbsp;<span id="sim-liquido">0,00</span></div>
 <div id="sim-detalhe" style="margin-top:10px;color:#B5B1A8;font-size:14px;line-height:1.6"></div>
 <div id="sim-nota" style="margin-top:14px;color:#8a867e;font-size:13px;line-height:1.5"></div>
 <a id="sim-ver" data-vt="cta-simulador" href="criar-conta/?origem=simulador&amp;valor=1000&amp;produto=turbo" style="position:relative;overflow:hidden;display:inline-block;border-radius:999px;background:linear-gradient(145deg,#F3D98A,#C9A13B);color:#1a1408;font-weight:600;text-decoration:none;box-shadow:0 10px 40px rgba(232,199,102,.4);margin-top:22px;padding:14px 26px;font-size:15px">Ver no app<span aria-hidden="true" style="position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);animation:varre 3.5s ease-in-out infinite"></span></a>

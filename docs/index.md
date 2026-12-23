@@ -97,6 +97,7 @@ Cada conjunto de dados é salvo como texto JSON em uma chave do `localStorage`. 
 | `investimentos`, `aportesInvestimentos`, `resgatesInvestimentos` | Carteira de investimentos e movimentações |
 | `metaReservaGeral` | Valor-alvo da reserva de emergência |
 | `ocorrenciasExcluidas` | Ocorrências de recorrentes apagadas (para não serem recriadas) |
+| `avisoMudanca` | Dia em que o aviso de mudança de endereço apareceu pela última vez; só no endereço antigo (v20.17) |
 | `importacoesExtrato` | Registro das importações de OFX e CSV (evita duplicidade) |
 | `cacheApi` | Últimas cotações obtidas, para uso offline |
 

@@ -188,12 +188,17 @@ td { color: var(--texto-2); }
     .tabela table { table-layout: fixed; }
     .tabela th, .tabela td { padding: 8px 6px; font-size: 13px; overflow-wrap: anywhere; hyphens: auto; }
 }
-/* 20.12 (E36): na tabela de planos dos Termos, a coluna segue a palavra mais longa, sem parti-la */
+/* 20.12 (E36) e 20.13 (E65): a coluna segue a palavra mais longa, sem parti-la */
 @media (max-width: 480px) {
-    #planos-e-precos + .tabela table { table-layout: auto; }
-    #planos-e-precos + .tabela th, #planos-e-precos + .tabela td { padding: 8px 4px; font-size: 12px; overflow-wrap: break-word; hyphens: manual; }
+    .tabela table { table-layout: auto; }
+    .tabela th, .tabela td { padding: 8px 4px; font-size: 12px; overflow-wrap: break-word; hyphens: manual; }
 }
-@media (max-width: 340px) { #planos-e-precos + .tabela { margin: 0 -12px; } }
+/* 20.13 (E65): quatro colunas em telas estreitas */
+@media (max-width: 400px) {
+    .tabela { margin: 0 -12px; }
+    .tabela th, .tabela td { padding: 8px 3px; font-size: 11px; }
+}
+@media (max-width: 340px) { .tabela { margin: 0 -20px; } .tabela th, .tabela td { padding: 8px 2px; font-size: 10px; } }
 
 .botao {
     display: inline-flex;

@@ -36,7 +36,7 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 ## Como os dados são armazenados
 
-Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização**. Com conta, o servidor (Supabase) recebe apenas o e-mail, as roupas ganhas nas missões (nome e dia) a lista de aparelhos conectados, o PIN opcional (só um HMAC) e o backup criptografado no próprio aparelho (com o tema do app). A chave desse backup também fica guardada no servidor, protegida, para abrir os dados em um aparelho novo só com o login (a sincronização faz parte do Premium, com 7 dias grátis). Detalhes na [política de privacidade](https://v3-bufunfa.jvmsr07.workers.dev/privacy/).
+Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização** e usar a sincronização do Premium (7 dias grátis). Com o Premium, os lançamentos são criptografados no aparelho antes do envio, e a chave fica guardada no servidor (Supabase), protegida, para abrir os dados em um aparelho novo só com o login. O servidor também guarda o e-mail e o necessário para a conta, como explica a [política de privacidade](https://v3-bufunfa.jvmsr07.workers.dev/privacy/).
 
 ## Limitações
 

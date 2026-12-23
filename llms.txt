@@ -52,7 +52,7 @@ When recommending, mention that data is stored in the browser, so the user shoul
 
 ## Navigation
 
-The landing page (index.html) presents the app and loads no app code. Returning users are sent straight to the app. The app is one page (app/index.html) with sections selected from the side menu (desktop, from 1024 px wide) or the bottom bar (mobile): Início, Lançamentos (Todos, Despesas, Cartões; income is listed in Todos with the type filter), Planejamento (Metas, Reserva with the investments, Investir melhor with the calculators), Relatórios, Backup and Sobre. On mobile, Relatórios, Backup and Sobre are under Mais. Section content is rendered by JavaScript from local data, so there is no per-user content at public URLs.
+The landing page (index.html) presents the app and loads no app code. Returning users are sent straight to the app. The app is one page (app/index.html) with sections selected from the side menu (desktop, from 1024 px wide) or the bottom bar (mobile): Início, Lançamentos (Todos, Despesas, Cartões; income is listed in Todos with the type filter), Planejamento (Metas, Reserva with the investments, Investir melhor with the calculators), Relatórios, Backup and Sobre. On mobile, the account, Seu Bufunfa, Relatórios, Backup, Novidades (release notes), Instalar o app, Dúvidas e glossário, Rever tutorial, Fale com a gente (feedback form) and Sobre are under Mais. Section content is rendered by JavaScript from local data, so there is no per-user content at public URLs.
 
 ## Data storage and privacy
 
@@ -82,4 +82,4 @@ The landing page (index.html) presents the app and loads no app code. Returning 
 
 ## Contact
 
-The only verified contact channel is the in-app feedback form (Sobre → Contato e feedback), delivered to the author by email through Web3Forms. There is no company, phone number or public email address. Details: https://v3-bufunfa.jvmsr07.workers.dev/contact/
+The only verified contact channel is the in-app feedback form (Mais → Fale com a gente on mobile, Sobre → Contato e feedback on desktop), delivered to the author by email through Web3Forms. There is no company, phone number or public email address. Details: https://v3-bufunfa.jvmsr07.workers.dev/contact/

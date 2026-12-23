@@ -100,7 +100,7 @@ Nos 7 dias seguintes à **primeira compra** de um plano (Código de Defesa do Co
 
 ## Mudanças nestes termos
 
-Mudanças relevantes são publicadas nesta página, com a nova data de atualização, e no histórico de versões do app (**Sobre → Novidades e histórico**). Mudanças que afetem quem paga, como preço ou renovação, são avisadas por e-mail aos assinantes antes de valer.
+Mudanças relevantes são publicadas nesta página, com a nova data de atualização, e no histórico de versões do app (no celular, **Mais → Novidades**; no computador, **Sobre → Novidades e histórico**). Mudanças que afetem quem paga, como preço ou renovação, são avisadas por e-mail aos assinantes antes de valer.
 
 ## Contato
 

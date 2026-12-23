@@ -2326,44 +2326,32 @@ body { --dist-erro: #BF3F44; --dist-ouro: #F0B93B; --dist-verde: #4CC38A; }
                 <div class="painel-cabecalho-texto">
                     <span class="sobretitulo">Mais</span>
                     <h2>Mais <em>opções</em></h2>
-                    <p class="subtitulo">Relatórios, backup e informações do app</p>
+                    <p class="subtitulo">Sua conta, o app e ajuda.</p>
                 </div>
             </div>
 
-            <!-- v19.47: Mais num card só, com os ícones de traço do menu do computador (as mesmas linhas do ITENS_MENU) -->
-            <nav class="menu-despesas lista-mais" aria-label="Mais opções">
-                <button type="button" class="item-menu" data-ir="relatorios">
-                    <span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></span>
-                    <span class="item-menu-texto">
-                        <strong>Relatórios</strong>
-                        <span>Evolução, balanço do mês e despesas por categoria.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
-                <button type="button" class="item-menu" data-ir="backup">
-                    <span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg></span>
-                    <span class="item-menu-texto">
-                        <strong>Backup</strong>
-                        <span>Salve e restaure uma cópia dos seus dados.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
-                <button type="button" class="item-menu" data-conta="bufunfa">
-                    <span class="item-menu-icone rosto-bufunfa" aria-hidden="true"><img src="assets/bufunfa/roupa-classico.svg" alt="" width="66" height="64"></span>
-                    <span class="item-menu-texto">
-                        <strong>Seu Bufunfa</strong>
-                        <span>Roupas, temas e missões.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
-                <button type="button" class="item-menu" data-ir="sobre">
-                    <span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
-                    <span class="item-menu-texto">
-                        <strong>Sobre</strong>
-                        <span>Perguntas frequentes, novidades, instalar o app e tutorial.</span>
-                    </span>
-                    <svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg>
-                </button>
+            <!-- 20.20 (E88): cada destino aparece uma vez só. A linha da conta é preenchida por montarBotoesConta. -->
+            <nav aria-label="Mais opções">
+                <div class="menu-despesas lista-mais">
+                    <button type="button" class="item-menu" id="mais-conta" data-conta><span class="avatar-conta" aria-hidden="true"></span><span class="item-menu-texto"><strong></strong><span id="mais-conta-texto"></span></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                </div>
+                <div class="mais-dupla lista-mais">
+                    <button type="button" class="item-menu" data-conta="bufunfa"><span class="item-menu-icone rosto-bufunfa" aria-hidden="true"><img src="assets/bufunfa/roupa-classico.svg" alt="" width="66" height="64"></span><span class="item-menu-texto"><strong>Seu Bufunfa</strong><span>Roupas, temas e missões</span></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                    <button type="button" class="item-menu" data-ir="relatorios"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></span><span class="item-menu-texto"><strong>Relatórios</strong><span id="mais-relatorios">Balanço do mês</span></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                </div>
+                <h3 class="mais-grupo">App</h3>
+                <div class="menu-despesas lista-mais">
+                    <button type="button" class="item-menu" data-ir="backup"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg></span><span class="item-menu-texto"><strong>Backup</strong><span id="mais-backup">Salve e restaure seus dados.</span></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                    <button type="button" class="item-menu" data-ir="sobre:novidades"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-4db147"/></svg></span><span class="item-menu-texto"><strong>Novidades</strong><span>O que mudou no app.</span></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                    <button type="button" class="item-menu" id="mais-instalar"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#instalar"/></svg></span><span class="item-menu-texto"><strong>Instalar o app</strong><span>Abre direto da tela inicial.</span></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                </div>
+                <h3 class="mais-grupo">Ajuda</h3>
+                <div class="menu-despesas lista-mais">
+                    <button type="button" class="item-menu" data-ir="sobre:duvidas"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-ae0d36"/></svg></span><span class="item-menu-texto"><strong>Dúvidas e glossário</strong></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                    <button type="button" class="item-menu" id="mais-tutorial"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#devolver"/></svg></span><span class="item-menu-texto"><strong>Rever tutorial</strong></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                    <button type="button" class="item-menu" data-ir="sobre:contato"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#email"/></svg></span><span class="item-menu-texto"><strong>Fale com a gente</strong></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                    <button type="button" class="item-menu" data-ir="sobre"><span class="item-menu-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span><span class="item-menu-texto"><strong>Sobre o Bufunfa</strong></span><svg class="item-menu-seta" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icones.svg#i-9349ff"/></svg></button>
+                </div>
             </nav>
         </section>
 

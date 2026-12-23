@@ -16,7 +16,7 @@ Para dúvidas, problemas com pagamento, reembolso ou pedidos sobre os seus dados
 
 ## Formulário de sugestões (sem resposta)
 
-No app, em **Mais → Sobre → Contato e feedback**, você pode enviar uma **sugestão**, um **problema** ou um **elogio** (até 1.000 caracteres). A mensagem chega ao responsável por e-mail, pelo serviço [Web3Forms](https://web3forms.com).
+No app, em **Mais → Fale com a gente** (celular) ou **Sobre → Contato e feedback** (computador), você pode enviar uma **sugestão**, um **problema** ou um **elogio** (até 1.000 caracteres). A mensagem chega ao responsável por e-mail, pelo serviço [Web3Forms](https://web3forms.com).
 
 O formulário **não pede nome nem e-mail**, então **não há como responder** por ele. Para receber resposta, use o e-mail acima.
 
@@ -48,7 +48,7 @@ Em **Conta → Apagar conta**. A conta e os backups da nuvem são apagados em de
 
 ## Ao relatar um problema
 
-Informe o que você estava fazendo, o que esperava e o que aconteceu, o navegador e o aparelho (por exemplo, Chrome no Android) e a versão do app, que aparece em **Sobre → Novidades e histórico**.
+Informe o que você estava fazendo, o que esperava e o que aconteceu, o navegador e o aparelho (por exemplo, Chrome no Android) e a versão do app, que aparece no **Sobre**.
 
 ## Código aberto
 

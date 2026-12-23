@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 22 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 23 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -11,7 +11,7 @@ Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o
 ## O que é o Bufunfa
 
 - O Bufunfa é um app web de controle financeiro pessoal: despesas, receitas, cartões, metas, reserva e investimentos.
-- Ele funciona sem cadastro, com os dados guardados no seu aparelho. A conta é opcional e serve para sincronizar aparelhos. Seus dados são guardados criptografados.
+- Ele funciona sem cadastro, com os dados guardados no seu aparelho. A conta é opcional e grátis; com o Premium, seus aparelhos ficam sincronizados. Seus dados são guardados criptografados.
 - O uso grátis não tem prazo e não pede cartão.
 
 ## Idade

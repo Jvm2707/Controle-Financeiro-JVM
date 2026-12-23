@@ -2,7 +2,7 @@
 
 *Última atualização: 23 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
-Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código, que é público e pode ser conferido no [repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM).
+Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código. O código do app que roda no seu aparelho é público, em versão compactada ([repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM)).
 
 **Responsável pelos dados (controlador):** João Victor Monte de Souza Ramos, CPF 141.542.197-82. Contato para privacidade: falecom.bufunfa@gmail.com.
 

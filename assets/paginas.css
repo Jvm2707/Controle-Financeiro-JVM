@@ -154,8 +154,6 @@ strong { color: var(--texto); font-weight: 600; }
 ul, ol { padding-left: 22px; }
 li + li { margin-top: 6px; }
 
-.lead { margin-top: 0; font-size: 18px; color: var(--texto-2); }
-
 code {
     padding: 1px 6px;
     color: var(--texto);

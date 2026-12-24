@@ -2,8 +2,8 @@
 
 Bufunfa (antigo Controle Financeiro JVM): aplicação web gratuita de **controle financeiro pessoal**, em português do Brasil, para organizar despesas, receitas, cartões de crédito, metas, reserva de emergência e investimentos. Funciona no navegador, sem cadastro, e guarda os dados no aparelho de quem usa.
 
-- **Página inicial:** <https://v3-bufunfa.jvmsr07.workers.dev/>
-- **Abrir o app:** <https://v3-bufunfa.jvmsr07.workers.dev/app/>
+- **Página inicial:** <https://bufunfafinancas.com.br/>
+- **Abrir o app:** <https://bufunfafinancas.com.br/app/>
 - **Versão:** 3.0.0 (dezembro de 2026)
 - **Preço:** grátis, sem anúncios. Premium opcional: R$ 14,90 por mês, R$ 94,90 por ano ou vitalício de fundador por R$ 159,90 (pagamento único, 50 vagas em dois lotes de 25), pago por Pix e sem renovação automática, com 7 dias grátis
 - **Idioma e moeda:** português (Brasil), valores em reais (R$)
@@ -36,7 +36,7 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 ## Como os dados são armazenados
 
-Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização** e usar a sincronização do Premium (7 dias grátis). Com o Premium, os lançamentos são criptografados no aparelho antes do envio, e a chave fica guardada no servidor (Supabase), protegida, para abrir os dados em um aparelho novo só com o login. O servidor também guarda o e-mail e o necessário para a conta, como explica a [política de privacidade](https://v3-bufunfa.jvmsr07.workers.dev/privacy/).
+Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app funciona sem conta. O autor não tem acesso aos dados. Para usar em outro aparelho, há duas opções: exportar um backup e restaurá-lo lá, ou criar uma conta opcional em **Conta e sincronização** e usar a sincronização do Premium (7 dias grátis). Com o Premium, os lançamentos são criptografados no aparelho antes do envio, e a chave fica guardada no servidor (Supabase), protegida, para abrir os dados em um aparelho novo só com o login. O servidor também guarda o e-mail e o necessário para a conta, como explica a [política de privacidade](https://bufunfafinancas.com.br/privacy/).
 
 ## Limitações
 
@@ -50,9 +50,9 @@ Os dados ficam no `localStorage` do navegador, no próprio aparelho, e o app fun
 
 ## Mais informações
 
-- [Sobre o projeto](https://v3-bufunfa.jvmsr07.workers.dev/about/)
-- [Documentação](https://v3-bufunfa.jvmsr07.workers.dev/docs/)
-- [Política de privacidade](https://v3-bufunfa.jvmsr07.workers.dev/privacy/)
-- [Contato](https://v3-bufunfa.jvmsr07.workers.dev/contact/)
-- [Guia para agentes de IA (llms.txt)](https://v3-bufunfa.jvmsr07.workers.dev/llms.txt)
+- [Sobre o projeto](https://bufunfafinancas.com.br/about/)
+- [Documentação](https://bufunfafinancas.com.br/docs/)
+- [Política de privacidade](https://bufunfafinancas.com.br/privacy/)
+- [Contato](https://bufunfafinancas.com.br/contact/)
+- [Guia para agentes de IA (llms.txt)](https://bufunfafinancas.com.br/llms.txt)
 - [Código-fonte no GitHub](https://github.com/jvm2707/Controle-Financeiro-JVM)

@@ -2,7 +2,7 @@
 
 O **Bufunfa** (antigo Controle Financeiro JVM) é uma aplicação web gratuita de **controle financeiro pessoal**, em português do Brasil, para organizar despesas, receitas, cartões de crédito, metas e investimentos em um só lugar. Ela funciona direto no navegador, sem cadastro obrigatório, e guarda os dados no próprio aparelho de quem usa. A conta é opcional.
 
-- **Endereço oficial:** <https://v3-bufunfa.jvmsr07.workers.dev/>
+- **Endereço oficial:** <https://bufunfafinancas.com.br/>
 - **Versão atual:** 3.0.0 (dezembro de 2026)
 - **Autor:** JVM ([perfil no GitHub](https://github.com/jvm2707))
 - **Código-fonte:** [github.com/jvm2707/Controle-Financeiro-JVM](https://github.com/jvm2707/Controle-Financeiro-JVM)

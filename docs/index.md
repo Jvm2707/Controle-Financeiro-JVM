@@ -2,7 +2,7 @@
 
 Guia técnico do projeto: tecnologias, estrutura dos arquivos, como executar, como os dados são armazenados e como funcionam o backup e a restauração.
 
-- **Aplicação:** <https://v3-bufunfa.jvmsr07.workers.dev/>
+- **Aplicação:** <https://bufunfafinancas.com.br/>
 - **Repositório:** [github.com/jvm2707/Controle-Financeiro-JVM](https://github.com/jvm2707/Controle-Financeiro-JVM)
 - **Versão documentada:** 3.0.0
 

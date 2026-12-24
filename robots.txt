@@ -5,4 +5,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://v3-bufunfa.jvmsr07.workers.dev/sitemap.xml
+Sitemap: https://bufunfafinancas.com.br/sitemap.xml

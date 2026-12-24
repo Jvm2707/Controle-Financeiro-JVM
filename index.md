@@ -5,7 +5,7 @@ Bufunfa (antigo Controle Financeiro JVM): aplicação web gratuita de **controle
 - **Página inicial:** <https://v3-bufunfa.jvmsr07.workers.dev/>
 - **Abrir o app:** <https://v3-bufunfa.jvmsr07.workers.dev/app/>
 - **Versão:** 3.0.0 (novembro de 2026)
-- **Preço:** grátis, sem anúncios. Premium opcional: R$ 14,90 por mês, R$ 94,90 por ano no Pix (R$ 99,90 no cartão) ou vitalício de fundador por R$ 159,90 (pagamento único, 50 vagas em dois lotes de 25), com 7 dias grátis
+- **Preço:** grátis, sem anúncios. Premium opcional: R$ 14,90 por mês, R$ 94,90 por ano ou vitalício de fundador por R$ 159,90 (pagamento único, 50 vagas em dois lotes de 25), pago por Pix e sem renovação automática, com 7 dias grátis
 - **Idioma e moeda:** português (Brasil), valores em reais (R$)
 - **Autor:** JVM ([github.com/jvm2707](https://github.com/jvm2707))
 

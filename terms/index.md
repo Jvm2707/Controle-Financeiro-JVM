@@ -1,6 +1,6 @@
 # Termos de uso
 
-*Última atualização: 23 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
+*Última atualização: 24 de dezembro de 2026 · válidos para a versão 3.0.0 do app*
 
 Estes termos valem para o uso do **Bufunfa** e do **Bufunfa Premium**. Ao usar o app ou contratar o Premium, você concorda com eles. O tratamento de dados está na [política de privacidade](../privacy/).
 
@@ -29,15 +29,13 @@ Simulações, comparações de taxas, cotações, previsões do mês e respostas
 
 | Plano | Preço | Renova sozinho? | Forma de pagamento |
 |---|---|---|---|
-| Mensal com renovação | R$ 14,90 por mês | Sim, até você desligar | Cartão de crédito |
-| Mensal sem renovação | R$ 14,90 por 1 mês | Não | Pix ou cartão, à vista |
-| Anual com renovação | R$ 99,90 por ano | Sim, até você desligar | Cartão de crédito |
-| Anual sem renovação | R$ 94,90 no Pix ou R$ 99,90 no cartão, por 12 meses | Não | Pix ou cartão, à vista |
-| Vitalício de fundador | R$ 159,90 | Não: pagamento único | Pix ou cartão, à vista |
+| Mensal | R$ 14,90 por 1 mês | Não | Pix |
+| Anual | R$ 94,90 por 12 meses | Não | Pix |
+| Vitalício de fundador | R$ 159,90 | Não: pagamento único | Pix |
+
+Hoje o pagamento do Premium é **só por Pix**, e **nenhum plano renova sozinho**. As regras sobre renovação automática destes termos valem para quem já tiver uma renovação ligada.
 
 O plano vitalício tem 50 vagas no total, em dois lotes de 25, contadas pelo servidor, e vale enquanto o Bufunfa estiver em operação. Quando as vagas do lote aberto terminam, o plano aparece como esgotado até a abertura do próximo lote, se houver. Uma vaga reembolsada volta a ficar disponível. O preço é o da hora em que o pagamento foi criado. Se as vagas acabarem antes de o pagamento ser confirmado, o valor é devolvido inteiro pelo Mercado Pago. Os preços podem mudar para novas contratações. Quem tem renovação automática é avisado por e-mail antes de qualquer reajuste.
-
-A renovação automática vem **desligada**: só existe se você ligar o interruptor na tela de pagamento ou em Conta → Assinatura. Pix nunca renova sozinho.
 
 ### Desconto no vitalício para quem já paga
 
@@ -67,11 +65,11 @@ Recursos marcados como **"Em breve"** ainda não existem e **não entram no pre�
 
 ### Pagamento e ativação
 
-- O pagamento é processado pelo Mercado Pago. O Bufunfa não recebe nem guarda dados de cartão. O Bufunfa pede seu CPF só na hora de pagar, porque o Mercado Pago exige para Pix e cartão. Ele é repassado ao Mercado Pago e não é guardado nem registrado no Bufunfa.
+- O pagamento é feito por Pix e processado pelo Mercado Pago. O Bufunfa não recebe nem guarda dados de cartão. O Bufunfa pede seu CPF só na hora de pagar, porque o Mercado Pago exige para gerar o Pix. Ele é repassado ao Mercado Pago e não é guardado nem registrado no Bufunfa.
 - O Premium é ativado quando o Mercado Pago confirma o pagamento. Pagamentos com Pix podem levar alguns minutos.
 - O código Pix vale por cerca de 30 minutos. Depois disso ele expira e nada é cobrado.
-- Pagar o anual de novo antes do fim soma mais 12 meses. O mês sem renovação também soma ao período que você já tem.
-- Com a renovação automática, o Mercado Pago faz a primeira cobrança em cerca de 1 hora. Se você já tem um período pago, a primeira cobrança só acontece no fim dele.
+- Pagar o anual de novo antes do fim soma mais 12 meses. O mensal também soma ao período que você já tem.
+- Para quem já tem a renovação automática ligada com um período pago, a primeira cobrança só acontece no fim dele.
 - Com a renovação automática ligada, o Premium tem **3 dias de tolerância** depois da data da cobrança, para um atraso do cartão não tirar o seu acesso. Esses dias não são cobrados e não mudam a data da cobrança.
 
 ### Aviso antes de cada renovação
@@ -80,7 +78,7 @@ Antes de cada cobrança automática, você recebe um **e-mail com a data, o valo
 
 ### Cancelar em 2 toques
 
-Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. Sem ligação, formulário, pesquisa ou oferta no caminho. Nada mais é cobrado, e o Premium continua até o fim do período já pago. Os planos sem renovação e o vitalício não precisam ser cancelados. Apagar a conta também desliga a renovação.
+Em **Conta → Assinatura**, desligue **Renovação automática** e confirme (o botão aparece para quem tem a renovação ligada). Sem ligação, formulário, pesquisa ou oferta no caminho. Nada mais é cobrado, e o Premium continua até o fim do período já pago. Os planos sem renovação e o vitalício não precisam ser cancelados. Apagar a conta também desliga a renovação.
 
 ### Reembolso em 7 dias
 

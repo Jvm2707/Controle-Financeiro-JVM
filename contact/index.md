@@ -28,7 +28,7 @@ Nos 7 dias seguintes à primeira compra do plano, abra **Conta → Assinatura** 
 
 ### Como cancelo?
 
-Em **Conta → Assinatura**, desligue **Renovação automática** e confirme. São 2 toques. Nada mais é cobrado e o Premium continua até o fim do período já pago. Os planos sem renovação e o vitalício não precisam ser cancelados.
+Hoje nenhum plano novo renova sozinho. Se você já tem a renovação ligada, vá em **Conta → Assinatura**, desligue **Renovação automática** e confirme. São 2 toques. Nada mais é cobrado e o Premium continua até o fim do período já pago. Quem pagou por Pix não precisa cancelar nada.
 
 ### Perdi o aparelho. E agora?
 

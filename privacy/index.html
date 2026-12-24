@@ -68,7 +68,7 @@
         <article class="cartao">
             <p class="sobretitulo">Privacidade</p>
 <h1 id="politica-de-privacidade">Política de privacidade</h1>
-<p><em>Última atualização: 23 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
+<p><em>Última atualização: 24 de dezembro de 2026 · válida para a versão 3.0.0 do app</em></p>
 <p>Esta política descreve como o <strong>Bufunfa</strong> trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código. O código do app que roda no seu aparelho é público, em versão compactada (<a href="https://github.com/jvm2707/Controle-Financeiro-JVM">repositório do projeto</a>).</p>
 <p><strong>Responsável pelos dados (controlador):</strong> João Victor Monte de Souza Ramos, CPF 141.542.197-82. Contato para privacidade: falecom.bufunfa@gmail.com.</p>
 <nav class="toc" aria-label="Nesta página"><span class="toctitle">Nesta página</span><ul>
@@ -91,7 +91,7 @@
 <ul>
 <li><strong>O app funciona sem cadastro.</strong> Os dados financeiros ficam no seu aparelho. O responsável não recebe, não vê e não guarda esses dados.</li>
 <li><strong>A conta é opcional.</strong> Com ela, o servidor recebe o e-mail e um backup <strong>criptografado no seu aparelho</strong>. <strong>A chave que abre esse backup também fica guardada no nosso servidor</strong>, protegida por outra chave, para você abrir os dados em um aparelho novo só entrando na conta. Por isso o servidor tem meios técnicos de abrir o backup; o código só usa essa chave para entregá-la à sua conta (veja <a href="#seguranca">Segurança</a>).</li>
-<li><strong>O Bufunfa não guarda CPF nem cartão.</strong> O Bufunfa pede seu CPF só na hora de pagar, porque o Mercado Pago exige para Pix e cartão. Ele é repassado ao Mercado Pago e não é guardado nem registrado no Bufunfa. Os dados do cartão vão direto da tela para o Mercado Pago.</li>
+<li><strong>O Bufunfa não guarda CPF nem cartão.</strong> O Bufunfa pede seu CPF só na hora de pagar, porque o Mercado Pago exige para gerar o Pix. Ele é repassado ao Mercado Pago e não é guardado nem registrado no Bufunfa. Hoje o pagamento é só por Pix, e o app não pede dados de cartão.</li>
 <li><strong>Sem anúncios, sem rastreadores, sem cookies de análise e sem venda de dados.</strong> O app não usa Meta Pixel, Google Analytics nem SDKs de rastreio. O único serviço de monitoramento é o Sentry, que recebe só relatórios técnicos de erro (veja <a href="#servicos-externos">Serviços externos</a>).</li>
 <li>Você pode <strong>baixar, corrigir e apagar</strong> os seus dados pelo próprio app, a qualquer momento.</li>
 </ul>
@@ -267,7 +267,7 @@
 <tr>
 <td>Mercado Pago (opcional), conforme a <a href="https://www.mercadopago.com.br/privacidade">política do Mercado Pago</a></td>
 <td>Pagamento do Premium e reembolso</td>
-<td>O plano, o valor, um código da sua conta, o e-mail da conta e o CPF de quem paga. No pagamento, o CPF vai do app para a nossa função no servidor, que o repassa ao Mercado Pago <strong>sem guardar nem registrar</strong>; com cartão, ele vai também direto da tela para o Mercado Pago. Número, validade e código de segurança do cartão são digitados em campos do próprio Mercado Pago, dentro da tela, e <strong>não passam pelo Bufunfa</strong>; o nome escrito no cartão vai da tela direto para o Mercado Pago. Pagar com Pix não carrega nada do Mercado Pago no seu navegador. O script dele (<code>sdk.<wbr>mercadopago.<wbr>com</code>) só é carregado quando você abre a aba Cartão, e pode coletar dados técnicos do aparelho para prevenir fraude.</td>
+<td>O plano, o valor, um código da sua conta, o e-mail da conta e o CPF de quem paga. No pagamento, o CPF vai do app para a nossa função no servidor, que o repassa ao Mercado Pago <strong>sem guardar nem registrar</strong>. Hoje o pagamento é só por Pix, que não carrega nada do Mercado Pago no seu navegador. Para quem já tiver uma renovação automática ligada, os dados do cartão ficam no Mercado Pago, nunca no Bufunfa.</td>
 </tr>
 <tr>
 <td>Resend, conforme a <a href="https://resend.com/legal/privacy-policy">política do Resend</a></td>

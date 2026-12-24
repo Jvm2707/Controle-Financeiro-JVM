@@ -1,6 +1,6 @@
 # Contato e suporte
 
-*Última atualização: 22 de dezembro de 2026*
+*Última atualização: 24 de dezembro de 2026*
 
 O Bufunfa é mantido por um desenvolvedor independente. Não há central de atendimento nem telefone. Os canais abaixo são os que realmente existem.
 

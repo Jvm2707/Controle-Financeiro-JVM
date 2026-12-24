@@ -4,7 +4,7 @@ Bufunfa (antigo Controle Financeiro JVM): aplicação web gratuita de **controle
 
 - **Página inicial:** <https://v3-bufunfa.jvmsr07.workers.dev/>
 - **Abrir o app:** <https://v3-bufunfa.jvmsr07.workers.dev/app/>
-- **Versão:** 3.0.0 (novembro de 2026)
+- **Versão:** 3.0.0 (dezembro de 2026)
 - **Preço:** grátis, sem anúncios. Premium opcional: R$ 14,90 por mês, R$ 94,90 por ano ou vitalício de fundador por R$ 159,90 (pagamento único, 50 vagas em dois lotes de 25), pago por Pix e sem renovação automática, com 7 dias grátis
 - **Idioma e moeda:** português (Brasil), valores em reais (R$)
 - **Autor:** JVM ([github.com/jvm2707](https://github.com/jvm2707))
@@ -17,7 +17,7 @@ Para quem quer acompanhar o próprio dinheiro mês a mês: quanto entrou, quanto
 
 - **Início:** saldo total (conta, investimentos e metas) com o detalhe de onde está o dinheiro, receitas e despesas do mês, previsão de saldo no fim do mês, vencimentos em linha do tempo, orçamento por categoria, metas, cotação de moedas e últimos lançamentos.
 - **Despesas:** únicas, recorrentes (com pausa) ou parceladas; Pix, débito, dinheiro, boleto ou cartão de crédito; categorias com limite de orçamento e aviso quando uma categoria passa o total do mês anterior; excluir categoria movendo os lançamentos para outra; busca pelo nome em Lançamentos; edição e exclusão em série; seleção múltipla; importação de extratos OFX e CSV.
-- **Cartões de crédito:** fatura atual, limite usado, melhor dia de compra, próximas faturas e pagamento da fatura inteira.
+- **Cartões de crédito:** fatura atual, limite usado, melhor dia de compra, próximas faturas e pagamento da fatura, inteira ou em parte.
 - **Receitas:** receitas do mês e recorrentes com reajuste.
 - **Metas:** objetivos com valor, prazo, aportes e valor mensal sugerido.
 - **Reserva e investimentos:** reserva de emergência, simulador de evolução, comparação de taxas de bancos, cadastro por banco e produto (com faixas de rendimento, como "115% do CDI até R$ 5 mil"), carteira com cotações públicas, resgates com data escolhida e estimativa de IR e IOF, comparação com a poupança no simulador (taxa do Banco Central), aviso quando a soma numa instituição passa da garantia do FGC e a calculadora "Quanto preciso investir?" (quanto ter aplicado em renda fixa para o rendimento líquido pagar um valor por mês, com CDI do Banco Central, IR por prazo e limites de cada produto; simulação, não recomendação).

@@ -3,7 +3,7 @@
 O **Bufunfa** (antigo Controle Financeiro JVM) é uma aplicação web gratuita de **controle financeiro pessoal**, em português do Brasil, para organizar despesas, receitas, cartões de crédito, metas e investimentos em um só lugar. Ela funciona direto no navegador, sem cadastro obrigatório, e guarda os dados no próprio aparelho de quem usa. A conta é opcional.
 
 - **Endereço oficial:** <https://v3-bufunfa.jvmsr07.workers.dev/>
-- **Versão atual:** 3.0.0 (novembro de 2026)
+- **Versão atual:** 3.0.0 (dezembro de 2026)
 - **Autor:** JVM ([perfil no GitHub](https://github.com/jvm2707))
 - **Código-fonte:** [github.com/jvm2707/Controle-Financeiro-JVM](https://github.com/jvm2707/Controle-Financeiro-JVM)
 
@@ -19,7 +19,7 @@ Planilhas exigem montar fórmulas e manter tudo à mão. Muitos aplicativos de f
 
 - **Início:** saldo total (conta, investimentos e metas) com o detalhe de onde está o dinheiro, receitas e despesas do mês, previsão de saldo no fim do mês, vencimentos em linha do tempo, orçamento por categoria, metas, cotação de moedas e últimos lançamentos.
 - **Despesas:** cadastro de despesas únicas, recorrentes (com pausa e retomada) e parceladas; forma de pagamento (Pix, débito, dinheiro, boleto ou cartão de crédito); categorias com limite de orçamento; edição e exclusão em série; seleção de várias despesas de uma vez; importação de extratos OFX e CSV.
-- **Cartões:** fatura atual, limite usado e disponível, melhor dia de compra, próximas faturas e pagamento da fatura inteira.
+- **Cartões:** fatura atual, limite usado e disponível, melhor dia de compra, próximas faturas e pagamento da fatura, inteira ou em parte.
 - **Receitas:** receitas do mês e receitas recorrentes com reajuste de valor.
 - **Metas:** objetivos com valor e prazo, aportes e plano de quanto guardar por mês.
 - **Reserva e investimentos:** reserva de emergência, simulador de evolução, comparação de taxas ("Onde render mais"), cadastro por banco e produto com faixas de rendimento, investimentos com cotações públicas, resgates com estimativa de IR e IOF e a calculadora "Quanto preciso investir?" (quanto ter aplicado para o rendimento pagar um valor por mês).

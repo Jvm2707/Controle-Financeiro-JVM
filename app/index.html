@@ -757,6 +757,14 @@ header .header-frase h1 { white-space: normal; }
 .app-conteudo main > section:not(#conta) :is(.hero-valor-caixa, .sensivel, .linha-titulo, .filtro-rotulo, .mov-col, .ev-resumo-rotulo, .rosca3-rotulo, .cat-comp-nome, .rel-maiores-textos > strong, .chave-bloco > span, .painel-cabecalho-texto > h2) { filter: var(--halo-filtro); }
 body { --erro-barra: #BF3F44; --erro-suave: color-mix(in srgb, var(--erro) 10%, transparent); }
 body { --dist-erro: #BF3F44; --dist-ouro: #F0B93B; --dist-verde: #4CC38A; }
+@media (max-width: 1023px) {
+#gaveta-novo .item-menu-seta { display: none; }
+.barra-abas { transition: transform 0.32s var(--curva); }
+html { scroll-padding-top: calc(64px + env(safe-area-inset-top)); }
+}
+@media (prefers-reduced-motion: reduce) {
+.barra-abas, .barra-abas .ic-mais, .notificacoes, #gaveta-novo, #gaveta-novo .modal-caixa { transition: none; }
+}
 </style>
     <link rel="icon" type="image/svg+xml" href="assets/icones/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icones/favicon-32.png">

@@ -1,6 +1,6 @@
 // Controle Financeiro · service worker
 // REGRA 3: ao subir o ?v= no HTML, subir também a VERSAO abaixo (com o mesmo número).
-const VERSAO = "20.24";
+const VERSAO = "20.26";
 const CACHE_APP = "cf-app-" + VERSAO;
 const CACHE_LEMBRETES = "cf-lembretes";
 
@@ -186,8 +186,8 @@ async function verificarLembretes() {
     let mudou = false;
     for (const item of dados.itens) {
         if (dados.avisados[item.id] === hoje) continue;
-        let titulo = null, corpo = item.valorTexto;
-        if (item.data < hoje) { titulo = item.titulo + " está atrasada"; corpo = item.valorTexto + " · venceu em " + dataBR(item.data); }
+        let titulo = null, corpo = "Abra o Bufunfa para ver o valor."; // E97: nunca o valor
+        if (item.data < hoje) { titulo = item.titulo + " está atrasada"; corpo = "Venceu em " + dataBR(item.data) + ". " + corpo; }
         else if (item.data === hoje) titulo = item.titulo + " vence hoje";
         else if (item.data === amanha) titulo = item.titulo + " vence amanhã";
         if (!titulo) continue;

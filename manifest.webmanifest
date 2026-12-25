@@ -13,9 +13,9 @@
   "theme_color": "#09090B",
   "categories": ["finance", "productivity"],
   "icons": [
-    { "src": "assets/icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "assets/icones/natal-icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icones/natal-icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icones/natal-icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "screenshots": [
     { "src": "assets/telas/celular-inicio.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Início: saldo e distribuição da receita" },
@@ -23,6 +23,6 @@
     { "src": "assets/telas/computador-inicio.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Visão geral financeira no computador" }
   ],
   "shortcuts": [
-    { "name": "Nova despesa", "url": "./app/#nova-despesa", "icons": [{ "src": "assets/icones/icone-192.png", "sizes": "192x192" }] }
+    { "name": "Nova despesa", "url": "./app/#nova-despesa", "icons": [{ "src": "assets/icones/natal-icone-192.png", "sizes": "192x192" }] }
   ]
 }

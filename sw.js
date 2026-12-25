@@ -42,12 +42,13 @@ const NUCLEO = [
     "./assets/fundo-liquid-claro.webp",
     "./assets/fundo-liquid-escuro-retrato.webp", // v18.37: fundo do celular em pé
     "./assets/fundo-liquid-claro-retrato.webp",
-    "./assets/icones/icone-192.png",
-    "./assets/icones/icone-512.png",
-    "./assets/icones/apple-touch-icon.png",
-    "./assets/icones/favicon.svg", // v18.97: ícone novo (aba do navegador)
-    "./assets/icones/favicon-32.png",
-    "./assets/icones/favicon-16.png",
+    "./assets/icones/icone-192.png", // logo das notificações, do PDF e das telas de entrar
+    "./assets/icones/natal-icone-192.png", // 20.27 (E106): ícone de Natal; em 07/01 os seis voltam sem "natal-"
+    "./assets/icones/natal-icone-512.png",
+    "./assets/icones/natal-apple-touch-icon.png",
+    "./assets/icones/natal-favicon.svg", // v18.97: ícone novo (aba do navegador)
+    "./assets/icones/natal-favicon-32.png",
+    "./assets/icones/natal-favicon-16.png",
     "./assets/bandeiras/visa.png",
     "./assets/bandeiras/mastercard.png",
     "./assets/bandeiras/elo.png",

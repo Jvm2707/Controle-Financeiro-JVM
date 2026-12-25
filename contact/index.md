@@ -1,6 +1,6 @@
 # Contato e suporte
 
-*Última atualização: 24 de dezembro de 2026*
+*Última atualização: 25 de dezembro de 2026*
 
 O Bufunfa é mantido por um desenvolvedor independente. Não há central de atendimento nem telefone. Os canais abaixo são os que realmente existem.
 
@@ -12,7 +12,7 @@ Para dúvidas, problemas com pagamento, reembolso ou pedidos sobre os seus dados
 
 - **Prazo de resposta:** até 2 dias úteis. Pedidos sobre os seus dados pela LGPD são respondidos em até 15 dias.
 - Use, se possível, o mesmo e-mail da sua conta. Assim fica mais fácil encontrar a assinatura.
-- **Não envie** senhas, o código de emergência, números completos de cartão, extratos ou o arquivo de backup. O suporte não precisa deles e não tem como abrir os seus dados.
+- **Não envie** senhas, o código de emergência, números completos de cartão, extratos ou o arquivo de backup. O suporte não precisa deles e nunca abre os seus dados.
 
 ## Formulário de sugestões (sem resposta)
 

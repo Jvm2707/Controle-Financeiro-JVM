@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 24 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 25 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código. O código do app que roda no seu aparelho é público, em versão compactada ([repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM)).
 
@@ -57,6 +57,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Serviço | Para quê | O que recebe |
 |---|---|---|
 | Cloudflare (Workers), conforme a [política do Cloudflare](https://www.cloudflare.com/privacypolicy/) | Hospedagem do site | O pedido dos arquivos do site, como em qualquer página. Pode registrar dados técnicos de acesso, como o endereço IP. |
+| Cloudflare Turnstile, conforme a [política do Turnstile](https://www.cloudflare.com/turnstile-privacy-policy/) | Barrar robôs ao entrar e criar conta | O endereço IP e dados técnicos do navegador, só nas páginas de entrar e criar conta, quando você envia o formulário. Não recebe o seu e-mail, a sua senha nem nada do que você cadastra no app. |
 | GitHub Pages, conforme a [declaração de privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement) | Hospedagem do endereço antigo (`jvm2707.github.io`) | O mesmo que acima. |
 | Supabase, conforme a [política do Supabase](https://supabase.com/privacy) | Conta, login, banco e funções do servidor | O que está na tabela da seção anterior. O Supabase envia o código de login ao seu e-mail. |
 | Google (opcional), conforme a [política do Google](https://policies.google.com/privacy) | Entrar com Google | O Google confirma sua identidade e informa ao Supabase o e-mail e o nome da conta Google. A senha da conta Google não passa pelo app. |
@@ -76,6 +77,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | Conta, sincronização, lembretes e Premium | Execução do contrato que você aceita ao usar esses recursos (inciso V) |
 | Registros de pagamento | Cumprimento de obrigação legal (inciso II) |
 | Proteção contra abuso do teste grátis e contra tentativas de acesso | Legítimo interesse (inciso IX), com dados reduzidos a códigos que não revelam o e-mail |
+| Barrar robôs ao entrar e criar conta (Cloudflare Turnstile) | Legítimo interesse (inciso IX): impedir contas falsas em massa e tentativas automáticas de acesso, só com o IP e dados técnicos do navegador |
 | Detecção de cópias do site (Canarytokens) | Legítimo interesse (inciso IX): proteger quem usa o app contra páginas falsas que imitam o Bufunfa, só com os dados técnicos de qualquer pedido de imagem |
 | Relatórios de erro (Sentry) | Legítimo interesse (inciso IX): manter o app funcionando, só com dados técnicos e sem dados financeiros ou de identificação |
 | Notificação no celular e formulário de sugestões | Consentimento (inciso I): você liga ou envia, e pode desligar quando quiser |

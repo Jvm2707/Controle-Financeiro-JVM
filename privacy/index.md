@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 25 de dezembro de 2026 · válida para a versão 3.0.0 do app*
+*Última atualização: 27 de dezembro de 2026 · válida para a versão 3.0.0 do app*
 
 Esta política descreve como o **Bufunfa** trata as informações de quem o usa, conforme a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). Ela foi escrita a partir do funcionamento real do código. O código do app que roda no seu aparelho é público, em versão compactada ([repositório do projeto](https://github.com/jvm2707/Controle-Financeiro-JVM)).
 
@@ -34,7 +34,7 @@ O servidor do Bufunfa é o Supabase (`qlstbdvlofczlgkjeqbe.supabase.co`). Cada p
 | O que | Para quê | Até quando | Como apagar |
 |---|---|---|---|
 | E-mail da conta, nome de exibição, acabamento do cartão, o apelido de quem o informou antes de 22/12/2026 (o campo não existe mais, e salvar o perfil apaga o que ficou) e a marca de que o tutorial já foi visto | Entrar na conta e mostrar o seu perfil nos aparelhos | Enquanto a conta existir | Editar perfil, Trocar e-mail ou Apagar conta |
-| Backup criptografado, com o que você cadastrou, o tema do app e a hora em que ele foi escolhido (mais o vetor de inicialização e o número da versão) | Sincronizar os aparelhos | Enquanto a conta existir. Limpar dados o substitui por um backup vazio, com a data da limpeza | Backup → Limpar dados, ou Apagar conta |
+| Backup criptografado, com o que você cadastrou, o tema do app, a configuração dos lembretes e a hora em que foram escolhidos (mais o vetor de inicialização e o número da versão) | Sincronizar os aparelhos | Enquanto a conta existir. Limpar dados o substitui por um backup vazio, com a data da limpeza | Backup → Limpar dados, ou Apagar conta |
 | Código de emergência: só um verificador (HMAC com segredo do servidor) e uma cópia da chave cifrada com o próprio código | Entrar na conta e abrir os dados sem o e-mail | Enquanto a conta existir; gerar um código novo substitui o anterior, e o link "Não fui eu" apaga o código criado depois que o aparelho entrou | Apagar conta |
 | Chave dos dados, cifrada (AES-GCM) com uma chave que só as funções do servidor têm | Abrir os dados em um aparelho novo, só com o login (e o PIN, se você criar um) | Enquanto a conta existir | Apagar conta |
 | PIN (opcional): só um HMAC do PIN com um valor aleatório, o número de tentativas erradas e o fim do bloqueio. Pedido de PIN novo: só um HMAC do código enviado por e-mail e a validade | Conferir o PIN no servidor e bloquear por 15 minutos depois de 5 erros | Enquanto a conta existir; o código de PIN novo vale 10 minutos | Conta → Acesso → Tirar, ou Apagar conta |
